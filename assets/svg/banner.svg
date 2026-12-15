@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="300" viewBox="0 0 850 300" role="img" aria-label="YUEL free proxy collector banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/>
+      <stop offset="0.55" stop-color="#0e1729"/>
+      <stop offset="1" stop-color="#101b2e"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#a78bfa;#f472b6;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#f472b6;#38bdf8;#a78bfa" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#f472b6">
+        <animate attributeName="stop-color" values="#f472b6;#38bdf8;#a78bfa;#f472b6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#22304a" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="850" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="850" height="300" fill="url(#bg)"/>
+    <rect width="850" height="300" fill="url(#grid)" opacity="0.5"/>
+    <rect width="850" height="4" fill="url(#topline)" opacity="0.9"/>
+
+    <!-- ambient glows -->
+    <circle cx="140" cy="70" r="95" fill="url(#glowCyan)">
+      <animate attributeName="opacity" values="0.85;0.4;0.85" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="735" cy="235" r="115" fill="url(#glowViolet)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- network constellation, right side -->
+    <g fill="none" stroke="#38bdf8" stroke-width="1.2">
+      <path d="M612 84 C 655 110, 680 120, 716 138" stroke-dasharray="5 7" stroke-opacity="0.55">
+        <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M716 138 C 745 130, 770 118, 792 100" stroke-dasharray="5 7" stroke-opacity="0.45" stroke="#a78bfa">
+        <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M716 138 C 736 165, 748 182, 760 204" stroke-dasharray="5 7" stroke-opacity="0.5" stroke="#f472b6">
+        <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.7s" begin="0.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M760 204 C 720 210, 690 206, 660 196" stroke-dasharray="5 7" stroke-opacity="0.4" stroke="#34d399">
+        <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.9s" begin="0.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g>
+      <circle cx="612" cy="84" r="5" fill="#38bdf8">
+        <animate attributeName="r" values="4;6;4" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="716" cy="138" r="6.5" fill="#a78bfa">
+        <animate attributeName="r" values="5.5;7.5;5.5" dur="3.1s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="792" cy="100" r="4.5" fill="#f472b6">
+        <animate attributeName="r" values="3.5;5.5;3.5" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="204" r="5" fill="#34d399">
+        <animate attributeName="r" values="4;6;4" dur="2.4s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="660" cy="196" r="4" fill="#38bdf8" opacity="0.8">
+        <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- light sweep -->
+    <rect x="-270" y="0" width="270" height="300" fill="url(#sweep)">
+      <animate attributeName="x" values="-270;850" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- title -->
+    <text x="63" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="10" fill="#38bdf8" filter="url(#soft)" opacity="0.45">YUEL</text>
+    <text x="63" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="10" fill="url(#titleGrad)">YUEL</text>
+
+    <text x="66" y="188" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="700" letter-spacing="3.5" fill="#e8eef7">FREE PROXY COLLECTOR &amp; PUBLISHER</text>
+    <text x="66" y="213" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#94a3b8">collected, validated, geo-tagged and refreshed automatically every 6 hours</text>
+
+    <!-- protocol chips -->
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">
+      <g opacity="0">
+        <rect x="64" y="236" width="80" height="32" rx="16" fill="#0f1626" stroke="#22304a"/>
+        <text x="104" y="257" fill="#38bdf8">HTTP</text>
+        <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.25s" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.25s" fill="freeze"/>
+      </g>
+      <g opacity="0">
+        <rect x="156" y="236" width="92" height="32" rx="16" fill="#0f1626" stroke="#22304a"/>
+        <text x="202" y="257" fill="#34d399">HTTPS</text>
+        <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.4s" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.4s" fill="freeze"/>
+      </g>
+      <g opacity="0">
+        <rect x="260" y="236" width="98" height="32" rx="16" fill="#0f1626" stroke="#22304a"/>
+        <text x="309" y="257" fill="#fbbf24">SOCKS4</text>
+        <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.55s" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze"/>
+      </g>
+      <g opacity="0">
+        <rect x="370" y="236" width="98" height="32" rx="16" fill="#0f1626" stroke="#22304a"/>
+        <text x="419" y="257" fill="#a78bfa">SOCKS5</text>
+        <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.7s" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.7s" fill="freeze"/>
+      </g>
+    </g>
+
+    <text x="818" y="272" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">github actions &#183; cron 0 */6 * * *</text>
+  </g>
+  <rect width="849" height="299" x="0.5" y="0.5" rx="17.5" fill="none" stroke="#22304a" stroke-opacity="0.9"/>
+</svg>

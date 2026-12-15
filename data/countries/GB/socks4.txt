@@ -1,0 +1,5 @@
+# YUEL | type: socks4 | updated: 2026-12-15T11:13:53Z | count: 3
+# format: socks4://ip:port | source: github.com/EPODONIOSz/YUEL
+socks4://31.77.134.91:1080
+socks4://5.157.64.213:1080
+socks4://92.5.160.32:1080

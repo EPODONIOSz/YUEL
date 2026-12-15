@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YUEL — Free Proxy Lists: HTTP, HTTPS, SOCKS4, SOCKS5</title>
+<meta name="description" content="Fresh free proxy lists updated every 6 hours. Filter and copy HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country tags and latency. Powered by a GitHub Actions pipeline.">
+<meta property="og:title" content="YUEL — Free Proxy Lists">
+<meta property="og:description" content="HTTP · HTTPS · SOCKS4 · SOCKS5 lists refreshed every 6 hours by GitHub Actions.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<div class="bg" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="grid-layer"></div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="var(--surface-alt)" stroke="var(--border)"/>
+        <path d="M21 25 L43 21 L37 43 Z" fill="none" stroke="var(--primary)" stroke-width="2.5"/>
+        <circle cx="21" cy="25" r="6" fill="var(--primary)"/>
+        <circle cx="43" cy="21" r="5" fill="var(--accent)"/>
+        <circle cx="37" cy="43" r="5" fill="var(--success)"/>
+      </svg>
+      <span>YUEL</span>
+    </a>
+    <nav class="nav">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#browse">Browse</a>
+      <a href="#countries">Countries</a>
+      <a href="#usage">Quick start</a>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="https://github.com/EPODONIOSz/YUEL" target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <div class="chip chip-live">
+      <span class="dot"></span>
+      auto-refreshed every 6 hours
+    </div>
+    <h1>Free proxies,<br><span class="grad">always fresh.</span></h1>
+    <p class="hero-sub">
+      HTTP, HTTPS, SOCKS4 and SOCKS5 lists collected from public feeds, validated,
+      deduplicated and geo-tagged by a scheduled GitHub Actions pipeline — then served
+      here as JSON and plain text. No signup, no rate limits, no backend.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#browse">Browse proxies</a>
+      <a class="btn btn-ghost" href="#usage">How to use</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-total">0</div>
+        <div class="stat-label">proxies in database</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-countries">0</div>
+        <div class="stat-label">countries tagged</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-latency">—</div>
+        <div class="stat-label">median latency, ms</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">4</div>
+        <div class="stat-label">protocols supported</div>
+      </div>
+    </div>
+
+    <div class="hero-meta" id="hero-updated">waiting for first pipeline run…</div>
+  </section>
+
+  <!-- ============ DASHBOARD ============ -->
+  <section id="dashboard" class="wrap section reveal">
+    <div class="sec-head">
+      <h2>Live dashboard</h2>
+      <p>Counts come straight from the latest pipeline commit — the same data this page fetches.</p>
+    </div>
+    <div class="type-grid" id="type-grid">
+      <div class="type-card" data-type="http" style="--p-card: var(--p-http)">
+        <div class="type-top"><span class="type-name">HTTP</span><span class="type-count" id="count-http">0</span></div>
+        <div class="type-bar"><i id="bar-http"></i></div>
+        <a class="type-link" href="https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/http.txt" target="_blank" rel="noopener">download http.txt</a>
+      </div>
+      <div class="type-card" data-type="https" style="--p-card: var(--p-https)">
+        <div class="type-top"><span class="type-name">HTTPS</span><span class="type-count" id="count-https">0</span></div>
+        <div class="type-bar"><i id="bar-https"></i></div>
+        <a class="type-link" href="https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/https.txt" target="_blank" rel="noopener">download https.txt</a>
+      </div>
+      <div class="type-card" data-type="socks4" style="--p-card: var(--p-socks4)">
+        <div class="type-top"><span class="type-name">SOCKS4</span><span class="type-count" id="count-socks4">0</span></div>
+        <div class="type-bar"><i id="bar-socks4"></i></div>
+        <a class="type-link" href="https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/socks4.txt" target="_blank" rel="noopener">download socks4.txt</a>
+      </div>
+      <div class="type-card" data-type="socks5" style="--p-card: var(--p-socks5)">
+        <div class="type-top"><span class="type-name">SOCKS5</span><span class="type-count" id="count-socks5">0</span></div>
+        <div class="type-bar"><i id="bar-socks5"></i></div>
+        <a class="type-link" href="https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/socks5.txt" target="_blank" rel="noopener">download socks5.txt</a>
+      </div>
+    </div>
+    <div class="dash-note" id="dash-note">loading pipeline info…</div>
+  </section>
+
+  <!-- ============ BROWSE ============ -->
+  <section id="browse" class="wrap section reveal">
+    <div class="sec-head">
+      <h2>Browse proxies</h2>
+      <p>Filter, search and copy any proxy as <code>type://ip:port</code>. Latency is a plain-text TCP connect sample.</p>
+    </div>
+
+    <div class="panel">
+      <div class="filterbar">
+        <div class="chips" id="type-chips">
+          <button class="chip active" data-type="all">all</button>
+          <button class="chip" data-type="http">http</button>
+          <button class="chip" data-type="https">https</button>
+          <button class="chip" data-type="socks4">socks4</button>
+          <button class="chip" data-type="socks5">socks5</button>
+        </div>
+        <div class="filter-fields">
+          <select id="country-sel" aria-label="Country filter">
+            <option value="all">all countries</option>
+          </select>
+          <input id="search" type="search" placeholder="search ip or country…" autocomplete="off">
+          <select id="per-sel" aria-label="Rows per page">
+            <option value="25">25 / page</option>
+            <option value="50" selected>50 / page</option>
+            <option value="100">100 / page</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tbl-wrap">
+        <table class="tbl" id="tbl">
+          <thead>
+            <tr><th>protocol</th><th>address</th><th>country</th><th>latency</th><th></th></tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="error-panel" id="error-panel" hidden>
+        <div class="err-title">Data failed to load</div>
+        <p class="err-msg" id="err-msg"></p>
+        <p class="err-hint">
+          If the pipeline has not run yet, the first data commit appears after
+          <a href="https://github.com/EPODONIOSz/YUEL/actions/workflows/pipeline.yml" target="_blank" rel="noopener">a pipeline run</a>.
+        </p>
+        <button class="btn btn-primary btn-sm" id="retry-btn">Retry</button>
+      </div>
+
+      <div class="pager">
+        <button class="btn btn-ghost btn-sm" id="prev-btn">&#8592; prev</button>
+        <span id="page-info">—</span>
+        <button class="btn btn-ghost btn-sm" id="next-btn">next &#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COUNTRIES ============ -->
+  <section id="countries" class="wrap section reveal">
+    <div class="sec-head">
+      <h2>Per-country lists</h2>
+      <p>Static split files under <code>data/countries/&lt;CC&gt;/&lt;type&gt;.txt</code> — link straight to them, no API needed.</p>
+    </div>
+    <div class="country-grid" id="country-grid"></div>
+  </section>
+
+  <!-- ============ USAGE ============ -->
+  <section id="usage" class="wrap section reveal">
+    <div class="sec-head">
+      <h2>Quick start</h2>
+      <p>Everything is plain files on <code>raw.githubusercontent.com</code> — curl, Python, Go, anything that can read a URL.</p>
+    </div>
+
+    <div class="code-block">
+      <div class="code-head"><span>fetch a whole list</span><button class="copy-btn js-copy" data-copy="curl -O https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/socks5.txt">copy</button></div>
+      <pre><code>curl -O https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/socks5.txt</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-head"><span>load JSON with Python</span><button class="copy-btn js-copy" data-copy='import requests
+
+data = requests.get(
+    "https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/proxies.json",
+    timeout=30,
+).json()
+
+print("total:", data["total"], "updated:", data["updated_at"])
+for p in data["proxies"][:10]:
+    print(p["type"] + "://" + p["ip"] + ":" + str(p["port"]))'>copy</button></div>
+      <pre><code>import requests
+
+data = requests.get(
+    "https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/proxies.json",
+    timeout=30,
+).json()
+
+print("total:", data["total"], "updated:", data["updated_at"])
+for p in data["proxies"][:10]:
+    print(p["type"] + "://" + p["ip"] + ":" + str(p["port"]))</code></pre>
+    </div>
+
+    <div class="code-block">
+      <div class="code-head"><span>per-country split</span><button class="copy-btn js-copy" data-copy="curl -O https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/countries/US/http.txt">copy</button></div>
+      <pre><code>curl -O https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/countries/US/http.txt</code></pre>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-brand">YUEL</div>
+    <p class="ftr-note">
+      Aggregated from public sources for research and education. Free proxies are
+      operated by third parties — never send credentials through them.
+    </p>
+    <div class="ftr-links">
+      <a href="https://github.com/EPODONIOSz/YUEL" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/EPODONIOSz/YUEL/actions/workflows/pipeline.yml" target="_blank" rel="noopener">Pipeline</a>
+      <a href="https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/proxies.json" target="_blank" rel="noopener">proxies.json</a>
+      <a href="LICENSE" target="_blank" rel="noopener">MIT License</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+ "updated_at": "2026-12-15T11:13:53Z",
+ "total": 12511,
+ "counts": {
+  "http": 4319,
+  "https": 761,
+  "socks4": 776,
+  "socks5": 6655
+ },
+ "countries_count": 145,
+ "latency_checked": 97,
+ "latency_median_ms": 191,
+ "sources_ok": 4,
+ "sources_total": 4
+}
