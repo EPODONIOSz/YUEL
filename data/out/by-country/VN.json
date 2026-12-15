@@ -1,0 +1,122 @@
+[
+  {
+    "ip": "14.232.166.150",
+    "port": 5678,
+    "type": "socks4",
+    "country": "VN",
+    "score": 88.05,
+    "tier": "gold",
+    "latency": 228,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "171.247.247.254",
+    "port": 1080,
+    "type": "socks4",
+    "country": "VN",
+    "score": 87.93,
+    "tier": "gold",
+    "latency": 229,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "103.28.37.131",
+    "port": 3128,
+    "type": "http",
+    "country": "VN",
+    "score": 87.39,
+    "tier": "gold",
+    "latency": 202,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "23.141.116.9",
+    "port": 9000,
+    "type": "socks5",
+    "country": "VN",
+    "score": 84.91,
+    "tier": "gold",
+    "latency": 256,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "171.232.69.145",
+    "port": 8080,
+    "type": "http",
+    "country": "VN",
+    "score": 83.59,
+    "tier": "gold",
+    "latency": 235,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "14.241.182.44",
+    "port": 5678,
+    "type": "socks4",
+    "country": "VN",
+    "score": 83.14,
+    "tier": "gold",
+    "latency": 281,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "14.241.241.185",
+    "port": 4145,
+    "type": "socks4",
+    "country": "VN",
+    "score": 81.14,
+    "tier": "gold",
+    "latency": 254,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "42.96.15.210",
+    "port": 60000,
+    "type": "http",
+    "country": "VN",
+    "score": 78.16,
+    "tier": "silver",
+    "latency": 284,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "180.93.102.159",
+    "port": 40016,
+    "type": "http",
+    "country": "VN",
+    "score": 45.54,
+    "tier": "bronze",
+    "latency": 1453,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "113.176.118.255",
+    "port": 7654,
+    "type": "http",
+    "country": "VN",
+    "score": 44.7,
+    "tier": "bronze",
+    "latency": 4336,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

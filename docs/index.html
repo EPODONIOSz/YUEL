@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YUEL — Live Proxies</title>
+  <meta name="description" content="Browse, filter and copy alive plain proxies — socks5, socks4, http — scored, tiered and mapped to countries with flags. Refreshed every 30 minutes.">
+  <link rel="icon" href="brand/yuel-mark-color.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var t = localStorage.getItem("yuel4-theme");
+      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <div class="ghost-word" aria-hidden="true">YUEL</div>
+
+  <nav class="bar">
+    <img class="bar-logo" src="brand/yuel-mark-color.png" alt="YUEL" width="34" height="38">
+    <a class="bar-link" href="#list">Proxies</a>
+    <a class="bar-link" href="#countries">Countries</a>
+    <a class="bar-link" href="https://github.com/EPODONIOSz/YUEL" target="_blank" rel="noopener">GitHub</a>
+    <span class="bar-spacer"></span>
+    <span class="beacon"><i></i><b id="beacon-count">···</b> alive</span>
+    <button class="theme-btn" id="theme-toggle" aria-label="Toggle theme"><span></span></button>
+    <a class="bar-cta" href="#list">View live list</a>
+  </nav>
+
+  <header class="hero">
+    <p class="hero-stamp" id="run-stamp">loading latest run…</p>
+    <h1 class="hero-title"><span class="line-1">Live</span> <span class="line-2">Proxies</span></h1>
+    <div class="hero-meta">
+      <span class="meta-item">Run <i class="dash"></i> <span id="meta-run">—</span></span>
+      <span class="meta-item mid"><b id="meta-total">—</b> unique items, checked &amp; scored for you</span>
+      <span class="meta-item right">UPT <i class="dash"></i> <span id="meta-up">—</span></span>
+    </div>
+  </header>
+
+  <section class="figures">
+    <div class="figure"><b id="f-alive">—</b><span>alive now</span></div>
+    <div class="figure gold"><b id="f-gold">—</b><span>gold tier</span></div>
+    <div class="figure"><b id="f-countries">—</b><span>countries</span></div>
+    <div class="figure"><b id="f-tested">—</b><span>tested</span></div>
+    <div class="figure"><b id="f-sources">—</b><span>sources</span></div>
+  </section>
+
+  <section class="countries" id="countries">
+    <h2 class="section-label">By country <i class="dash"></i> with flags</h2>
+    <div class="flag-wall" id="flag-wall"></div>
+  </section>
+
+  <main class="sheet" id="list">
+    <div class="controls">
+      <label class="field search">
+        <input id="q" type="search" placeholder="Search IP…" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>Country</span>
+        <select id="country"><option value="">All</option></select>
+      </label>
+      <label class="field">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="score">Score</option>
+          <option value="latency">Latency</option>
+          <option value="country">Country</option>
+        </select>
+      </label>
+      <label class="field lat">
+        <span>Max latency <output id="lat-out">any</output></span>
+        <input id="lat" type="range" min="0" max="3000" step="100" value="0">
+      </label>
+      <div class="chips" data-kind="type" role="group" aria-label="Protocol">
+        <button class="chip is-on" data-v="socks5">socks5</button>
+        <button class="chip is-on" data-v="socks4">socks4</button>
+        <button class="chip is-on" data-v="http">http</button>
+      </div>
+      <div class="chips" data-kind="tier" role="group" aria-label="Tier">
+        <button class="chip is-on" data-v="gold">gold</button>
+        <button class="chip is-on" data-v="silver">silver</button>
+        <button class="chip is-on" data-v="bronze">bronze</button>
+      </div>
+      <button class="chip reset" id="reset">Reset</button>
+      <div class="views">
+        <button id="mode-grid" aria-pressed="true">Rows</button>
+        <button id="mode-text" aria-pressed="false">Text</button>
+      </div>
+    </div>
+
+    <p class="count-line" id="count-line">…</p>
+
+    <div id="flash-loading" class="flash">Loading the live list…</div>
+    <div id="flash-error" class="flash is-error" hidden>
+      <p id="flash-error-msg"></p>
+      <button id="retry" class="chip">Retry</button>
+    </div>
+    <div id="flash-empty" class="flash" hidden>Nothing matches these filters — try widening them.</div>
+
+    <section class="rows" id="grid"></section>
+    <pre id="rawlist" class="rawlist" hidden></pre>
+
+    <div class="pager" id="pager" hidden>
+      <button id="prev">←</button>
+      <span id="page-label">1 / 1</span>
+      <button id="next">→</button>
+      <button id="reset2" class="chip">Clear filters</button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>YUEL — alive proxies on a platter, refreshed every 30 minutes.</span>
+    <a href="https://github.com/EPODONIOSz/YUEL" target="_blank" rel="noopener">GitHub ↗</a>
+  </footer>
+
+  <div class="dock" id="dock" hidden>
+    <span><b id="dock-n">0</b> picked</span>
+    <button id="dock-copy" class="chip">Copy</button>
+    <button id="dock-dl" class="chip">Download .txt</button>
+    <button id="dock-clear" class="chip">Clear</button>
+  </div>
+
+  <div id="snack" class="snack" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

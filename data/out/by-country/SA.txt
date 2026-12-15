@@ -1,0 +1,3 @@
+# YUEL · SA · 2 proxies · generated 2026-11-23T13:07:57 UTC
+http://143.246.138.227:80
+http://45.91.248.107:80

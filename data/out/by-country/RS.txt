@@ -1,0 +1,2 @@
+# YUEL · RS · 1 proxies · generated 2026-11-23T13:07:57 UTC
+socks4://109.245.110.145:4145

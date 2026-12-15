@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+  <style>.m-fade{animation:vf .7s ease-out both}.m-grow{transform-box:fill-box;transform-origin:left center;animation:vg .9s cubic-bezier(.2,.7,.2,1) both}.m-dash{animation:vm 26s linear infinite}.m-beat{animation:vb 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes vf{from{opacity:0}to{opacity:1}}@keyframes vg{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes vm{to{stroke-dashoffset:-320}}@keyframes vb{0%,86%,100%{transform:scale(1)}90%{transform:scale(1.05)}95%{transform:scale(1.01)}}@media (prefers-reduced-motion:reduce){.m-fade,.m-grow,.m-dash,.m-beat{animation:none}}</style>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="26" fill="#1E0D2F" stroke="#645676" stroke-width="1.5"/>
+
+  <g class="m-fade" style="animation-delay:0.00s">
+  <text x="48" y="50" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">QUALITY TIERS — SCORED, HANDSHAKE-CHECKED</text>
+  <text x="1152" y="50" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="end" fill="#CCC5D5">GOLD ≥ 80 · SILVER ≥ 50 · BRONZE ≥ 20</text>
+  </g>
+  <g class="m-fade" style="animation-delay:0.10s">
+  <rect x="48" y="76" width="344" height="188" rx="18" fill="#4F3F62" fill-opacity="0.3" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="76" cy="110" r="5" fill="#FC671F"/>
+  <text x="92" y="114" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#F7F6F9">GOLD</text>
+  <text x="76" y="178" font-size="56" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#FC671F">559</text>
+  <text x="76" y="210" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">SCORE ≥ 80 · 28.9% OF ALIVE</text>
+  <rect x="76" y="228" width="288" height="6" rx="3" fill="#645676" fill-opacity="0.65"/>
+  <rect class="m-grow" style="animation-delay:0.30s" x="76" y="228" width="83.3" height="6" rx="3" fill="#FC671F"/>
+  </g>
+  <g class="m-fade" style="animation-delay:0.24s">
+  <rect x="428" y="76" width="344" height="188" rx="18" fill="#4F3F62" fill-opacity="0.3" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="456" cy="110" r="5" fill="#6574C9"/>
+  <text x="472" y="114" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#F7F6F9">SILVER</text>
+  <text x="456" y="178" font-size="56" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#6574C9">823</text>
+  <text x="456" y="210" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">SCORE ≥ 50 · 42.6% OF ALIVE</text>
+  <rect x="456" y="228" width="288" height="6" rx="3" fill="#645676" fill-opacity="0.65"/>
+  <rect class="m-grow" style="animation-delay:0.44s" x="456" y="228" width="122.7" height="6" rx="3" fill="#6574C9"/>
+  </g>
+  <g class="m-fade" style="animation-delay:0.38s">
+  <rect x="808" y="76" width="344" height="188" rx="18" fill="#4F3F62" fill-opacity="0.3" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="836" cy="110" r="5" fill="#ED4A3B"/>
+  <text x="852" y="114" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#F7F6F9">BRONZE</text>
+  <text x="836" y="178" font-size="56" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#ED4A3B">550</text>
+  <text x="836" y="210" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">SCORE ≥ 20 · 28.5% OF ALIVE</text>
+  <rect x="836" y="228" width="288" height="6" rx="3" fill="#645676" fill-opacity="0.65"/>
+  <rect class="m-grow" style="animation-delay:0.58s" x="836" y="228" width="82.0" height="6" rx="3" fill="#ED4A3B"/>
+  </g>
+</svg>

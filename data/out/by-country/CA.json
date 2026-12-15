@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "172.93.42.71",
+    "port": 3128,
+    "type": "http",
+    "country": "CA",
+    "score": 97.18,
+    "tier": "gold",
+    "latency": 80,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "23.132.28.60",
+    "port": 3129,
+    "type": "http",
+    "country": "CA",
+    "score": 56.89,
+    "tier": "silver",
+    "latency": 1566,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

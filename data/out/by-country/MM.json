@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "154.18.220.190",
+    "port": 5678,
+    "type": "socks4",
+    "country": "MM",
+    "score": 78.42,
+    "tier": "silver",
+    "latency": 282,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.133.213.86",
+    "port": 8074,
+    "type": "http",
+    "country": "MM",
+    "score": 73.64,
+    "tier": "silver",
+    "latency": 358,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

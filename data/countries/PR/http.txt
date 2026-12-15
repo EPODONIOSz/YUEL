@@ -1,7 +1,0 @@
-# YUEL | type: http | updated: 2026-12-15T11:20:36Z | count: 5
-# format: http://ip:port | source: github.com/EPODONIOSz/YUEL
-http://172.99.187.33:4145
-http://192.203.0.118:999
-http://192.203.0.210:999
-http://192.203.0.78:999
-http://204.77.11.13:999

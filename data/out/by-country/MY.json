@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "175.138.231.145",
+    "port": 80,
+    "type": "http",
+    "country": "MY",
+    "score": 84.07,
+    "tier": "gold",
+    "latency": 232,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

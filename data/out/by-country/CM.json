@@ -1,0 +1,110 @@
+[
+  {
+    "ip": "102.244.78.61",
+    "port": 8084,
+    "type": "http",
+    "country": "CM",
+    "score": 80.53,
+    "tier": "gold",
+    "latency": 327,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8089,
+    "type": "http",
+    "country": "CM",
+    "score": 75.97,
+    "tier": "silver",
+    "latency": 462,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8082,
+    "type": "http",
+    "country": "CM",
+    "score": 75.92,
+    "tier": "silver",
+    "latency": 464,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8083,
+    "type": "http",
+    "country": "CM",
+    "score": 75.86,
+    "tier": "silver",
+    "latency": 465,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8081,
+    "type": "http",
+    "country": "CM",
+    "score": 75.8,
+    "tier": "silver",
+    "latency": 469,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8085,
+    "type": "http",
+    "country": "CM",
+    "score": 75.77,
+    "tier": "silver",
+    "latency": 470,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8086,
+    "type": "http",
+    "country": "CM",
+    "score": 75.51,
+    "tier": "silver",
+    "latency": 489,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8090,
+    "type": "http",
+    "country": "CM",
+    "score": 69.31,
+    "tier": "silver",
+    "latency": 465,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.244.78.61",
+    "port": 8087,
+    "type": "http",
+    "country": "CM",
+    "score": 69.24,
+    "tier": "silver",
+    "latency": 468,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

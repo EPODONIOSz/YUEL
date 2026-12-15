@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Pipeline stage output. data/out/ is the PUBLISHED contract (stage 6) and is
+# committed by the automation workflow on every successful run, so consumers
+# can fetch stable URLs like
+#   https://raw.githubusercontent.com/EPODONIOSz/YUEL/main/data/out/all.json
+# Everything else under data/ is intermediate state and stays private.
+data/*
+!data/out/
+data/.out_staging/
+data/.out_prev/
+data/cache/
+data/history/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

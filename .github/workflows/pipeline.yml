@@ -1,39 +1,92 @@
-name: Proxy Pipeline
+name: pipeline
+
+# Runs the full YUEL pipeline (collect → normalize → validate → score →
+# geo → publish) on a schedule and commits the published contract
+# (data/out/) so consumers can read stable raw.githubusercontent URLs.
+#
+# Fail-loud: the pipeline exits non-zero on the FIRST failing stage and the
+# sanity-check step below re-verifies the published output, so any failure
+# shows up as a red run in the Actions tab — never as silently-stale data.
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
-
-concurrency:
-  group: proxy-pipeline
-  cancel-in-progress: false
+    # every 30 minutes. See README "Automation" for the honest runtime math:
+    # a full run takes ~30-45 min, so with the serialization below the
+    # effective cadence is "one run at a time, back-to-back".
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {} # manual trigger from the Actions tab / `gh workflow run`
 
 permissions:
-  contents: write
+  contents: write # required to commit data/out/ back to the repository
+
+concurrency:
+  group: yuel-pipeline
+  cancel-in-progress: false # serialize runs; never kill a run mid-publish
 
 jobs:
-  collect:
+  run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history so the commit steps can rebase safely
 
-      - uses: actions/setup-python@v5
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Collect, validate and publish proxy lists
-        run: python scripts/collect.py
+      - name: Run the full pipeline
+        # exits 1 on the first failing stage → red run in the Actions tab
+        run: python3 -m yuel.pipeline run
 
-      - name: Commit refreshed data
+      - name: Sanity-check the published output
         run: |
-          git config user.name "yuel-pipeline"
-          git config user.email "yuel-pipeline@users.noreply.github.com"
-          git add data
+          test -s data/out/all.json
+          test -s data/out/run-summary.json
+          # plain-text siblings are part of the contract — at least the
+          # combined country lists must exist
+          ls data/out/by-country/*.txt | head -1 | grep -q .
+          python3 - <<'EOF'
+          import json
+          summary = json.load(open("data/out/run-summary.json"))
+          published = summary["totals"]["published_records"]
+          assert published > 0, f"empty publish (published_records={published})"
+          print(f"published {published} records, "
+                f"{summary['totals']['countries']} country files")
+          EOF
+
+      - name: Commit published output
+        run: |
+          git config user.name "yuel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/out
           if git diff --cached --quiet; then
-            echo "No changes to commit"
+            echo "published output unchanged — nothing to commit"
           else
-            git commit -m "chore(data): refresh proxy lists [skip ci]"
+            git commit -m "publish: pipeline output $(date -u +%FT%TZ) [skip ci]"
+            # rebase over anything pushed while this run was executing
+            # (manual commits landing mid-run must not kill the publish)
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Render README brand assets
+        # regenerates assets/<light|dark>/*.svg from the just-published output
+        # (stdlib only — no extra dependencies needed)
+        run: python3 scripts/render_assets.py
+
+      - name: Commit rendered assets
+        run: |
+          git config user.name "yuel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/light assets/dark README.md
+          if git diff --cached --quiet; then
+            echo "rendered assets unchanged — nothing to commit"
+          else
+            git commit -m "render: brand assets + country grid $(date -u +%FT%TZ) [skip ci]"
+            git pull --rebase origin main
             git push
           fi

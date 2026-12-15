@@ -1,0 +1,110 @@
+[
+  {
+    "ip": "103.63.190.84",
+    "port": 8080,
+    "type": "http",
+    "country": "KH",
+    "score": 86.94,
+    "tier": "gold",
+    "latency": 209,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "116.212.156.72",
+    "port": 1080,
+    "type": "socks4",
+    "country": "KH",
+    "score": 83.32,
+    "tier": "gold",
+    "latency": 277,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "103.197.242.106",
+    "port": 1080,
+    "type": "socks4",
+    "country": "KH",
+    "score": 80.57,
+    "tier": "gold",
+    "latency": 258,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "36.37.244.41",
+    "port": 5678,
+    "type": "socks4",
+    "country": "KH",
+    "score": 79.86,
+    "tier": "silver",
+    "latency": 264,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "175.100.103.170",
+    "port": 1256,
+    "type": "http",
+    "country": "KH",
+    "score": 79.83,
+    "tier": "silver",
+    "latency": 340,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "103.118.47.205",
+    "port": 8080,
+    "type": "http",
+    "country": "KH",
+    "score": 79.29,
+    "tier": "silver",
+    "latency": 269,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "203.95.196.188",
+    "port": 8080,
+    "type": "http",
+    "country": "KH",
+    "score": 74.88,
+    "tier": "silver",
+    "latency": 330,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "96.9.94.69",
+    "port": 8080,
+    "type": "http",
+    "country": "KH",
+    "score": 35.3,
+    "tier": "bronze",
+    "latency": 2280,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "36.37.147.34",
+    "port": 8080,
+    "type": "http",
+    "country": "KH",
+    "score": 34.81,
+    "tier": "bronze",
+    "latency": 2416,
+    "last_checked": "2026-11-23T13:02:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
