@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:13:53Z",
+ "updated_at": "2026-12-15T11:20:36Z",
  "total": 12511,
  "counts": {
   "http": 4319,
@@ -8,8 +8,8 @@
   "socks5": 6655
  },
  "countries_count": 145,
- "latency_checked": 97,
- "latency_median_ms": 191,
+ "latency_checked": 81,
+ "latency_median_ms": 109,
  "sources_ok": 4,
  "sources_total": 4
 }

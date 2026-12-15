@@ -1,4 +1,4 @@
-# YUEL | type: http | updated: 2026-12-15T11:13:53Z | count: 104
+# YUEL | type: http | updated: 2026-12-15T11:20:36Z | count: 104
 # format: http://ip:port | source: github.com/EPODONIOSz/YUEL
 http://109.194.34.246:8082
 http://134.19.149.8:1080
