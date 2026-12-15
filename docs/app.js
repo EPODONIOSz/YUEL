@@ -121,38 +121,158 @@ async function boot() {
   }
 }
 
+function countTo(el, target) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    el.textContent = fmt(target);
+    return;
+  }
+  const dur = 900;
+  const t0 = performance.now();
+  (function step(now) {
+    const p = Math.min(1, (now - t0) / dur);
+    const eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt(Math.round(target * eased));
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+
 function fillSummary() {
   const t = state.summary.totals;
   const stamp = new Date(state.summary.generated_utc).toISOString().slice(0, 16).replace("T", " ");
-  $("#beacon-count").textContent = fmt(t.validated_alive);
+  countTo($("#beacon-count"), t.validated_alive);
   $("#run-stamp").textContent = `YUEL — run of ${stamp} UTC`;
   $("#meta-run").textContent = stamp;
   $("#meta-up").textContent = `${fmt(t.validated_alive)} up`;
   $("#meta-total").textContent = fmt(t.published_records);
-  $("#f-alive").textContent = fmt(t.validated_alive);
-  $("#f-gold").textContent = fmt((state.summary.by_tier || {}).gold ?? 0);
-  $("#f-countries").textContent = fmt(t.countries);
-  $("#f-tested").textContent = fmt(t.tested);
-  $("#f-sources").textContent = fmt(t.sources_used);
+  countTo($("#f-alive"), t.validated_alive);
+  countTo($("#f-gold"), (state.summary.by_tier || {}).gold ?? 0);
+  countTo($("#f-countries"), t.countries);
+  countTo($("#f-tested"), t.tested);
+  countTo($("#f-sources"), t.sources_used);
 }
 
-function fillCountrySelect() {
-  const sel = $("#country");
-  for (const [cc, n] of countsByCountry()) {
-    const opt = document.createElement("option");
-    opt.value = cc;
-    opt.textContent = `${placeName(cc)} (${fmt(n)})`;
-    sel.prepend(flagImg(cc, "sel-flag"));
-    sel.appendChild(opt);
+/* ----- custom dropdowns (ported look from Vengeance UI, vanilla JS) ----- */
+
+function makeSelect(root, onChange) {
+  const btn = root.querySelector(".select-btn");
+  const face = root.querySelector(".select-face");
+  const panel = root.querySelector(".select-panel");
+  let items = [];
+  let value = "";
+
+  function paintFace() {
+    const it = items.find((i) => i.value === value);
+    face.replaceChildren();
+    if (it && it.flag) face.appendChild(flagImg(it.flag, "sel-flag"));
+    const label = document.createElement("span");
+    label.textContent = it ? it.label : "";
+    face.appendChild(label);
   }
+
+  function render() {
+    panel.replaceChildren();
+    for (const it of items) {
+      const opt = document.createElement("button");
+      opt.type = "button";
+      opt.className = "select-opt";
+      opt.setAttribute("role", "option");
+      opt.setAttribute("aria-selected", String(it.value === value));
+      opt.dataset.value = it.value;
+      if (it.flag) opt.appendChild(flagImg(it.flag, "sel-flag"));
+      const name = document.createElement("span");
+      name.className = "opt-name";
+      name.textContent = it.label;
+      opt.appendChild(name);
+      if (it.count != null) {
+        const n = document.createElement("span");
+        n.className = "opt-n";
+        n.textContent = fmt(it.count);
+        opt.appendChild(n);
+      }
+      const check = document.createElement("span");
+      check.className = "opt-check";
+      opt.appendChild(check);
+      opt.addEventListener("click", () => { setValue(it.value); close(); });
+      panel.appendChild(opt);
+    }
+  }
+
+  function open() {
+    root.classList.add("is-open");
+    btn.setAttribute("aria-expanded", "true");
+    panel.hidden = false;
+    render();
+    requestAnimationFrame(() => panel.classList.add("in"));
+    const cur = panel.querySelector('.select-opt[aria-selected="true"]') || panel.firstElementChild;
+    if (cur) cur.focus({ preventScroll: true });
+  }
+
+  function close() {
+    root.classList.remove("is-open");
+    btn.setAttribute("aria-expanded", "false");
+    panel.classList.remove("in");
+    setTimeout(() => { if (!root.classList.contains("is-open")) panel.hidden = true; }, 180);
+    btn.focus({ preventScroll: true });
+  }
+
+  function setValue(v, opts) {
+    value = v;
+    paintFace();
+    if (!(opts && opts.silent)) onChange(v);
+  }
+
+  btn.addEventListener("click", () => (root.classList.contains("is-open") ? close() : open()));
+  root.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && root.classList.contains("is-open")) { e.preventDefault(); close(); return; }
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!root.classList.contains("is-open")) { open(); return; }
+      const opts = [...panel.querySelectorAll(".select-opt")];
+      const i = opts.indexOf(document.activeElement);
+      const next = e.key === "ArrowDown" ? Math.min(opts.length - 1, i + 1) : Math.max(0, i - 1);
+      if (opts[next]) opts[next].focus();
+    }
+  });
+  document.addEventListener("click", (e) => {
+    if (!root.contains(e.target) && root.classList.contains("is-open")) close();
+  });
+
+  return {
+    setItems(list) { items = list; paintFace(); },
+    setValue,
+    get value() { return value; },
+  };
+}
+
+const countrySelect = makeSelect($("#country-select"), (v) => { state.country = v; run(); });
+const sortSelect = makeSelect($("#sort-select"), (v) => { state.sort = v; run(); });
+sortSelect.setItems([
+  { value: "score", label: "Score" },
+  { value: "latency", label: "Latency" },
+  { value: "country", label: "Country" },
+]);
+sortSelect.setValue("score", { silent: true });
+
+function fillCountrySelect() {
+  const items = [{ value: "", label: "All countries", count: state.records.length }];
+  for (const [cc, n] of countsByCountry()) items.push({ value: cc, label: placeName(cc), flag: cc, count: n });
+  countrySelect.setItems(items);
+  countrySelect.setValue(state.country || "", { silent: true });
+}
+
+function setCountry(v) {
+  state.country = v;
+  countrySelect.setValue(v, { silent: true });
 }
 
 function paintFlagWall() {
   const wall = $("#flag-wall");
   wall.replaceChildren();
+  let i = 0;
   for (const [cc, n] of countsByCountry()) {
     const b = document.createElement("button");
     b.className = "flag-card";
+    b.style.setProperty("--i", Math.min(i++, 40));
     b.title = `Filter by ${placeName(cc)}`;
     b.appendChild(flagImg(cc, "card-flag"));
     const name = document.createElement("span");
@@ -164,7 +284,7 @@ function paintFlagWall() {
     b.append(name, count);
     b.addEventListener("click", () => {
       state.country = state.country === cc ? "" : cc;
-      $("#country").value = state.country;
+      setCountry(state.country);
       run();
       $("#list").scrollIntoView({ behavior: "smooth" });
     });
@@ -218,10 +338,12 @@ function paint() {
 function paintRows(rows) {
   const grid = $("#grid");
   grid.replaceChildren();
+  let i = 0;
   for (const r of rows) {
     const key = conn(r);
     const row = document.createElement("article");
     row.className = "proxy" + (state.picked.has(key) ? " picked" : "");
+    row.style.setProperty("--i", Math.min(i++, 12));
 
     const fl = flagImg(r.country, "row-flag");
     fl.title = placeName(r.country);
@@ -259,7 +381,9 @@ function paintRows(rows) {
     const meter = document.createElement("span");
     meter.className = "meter";
     const fill = document.createElement("i");
-    fill.style.width = `${Math.max(3, Math.min(100, r.score))}%`;
+    const target = `${Math.max(3, Math.min(100, r.score))}%`;
+    fill.style.width = "0%";
+    requestAnimationFrame(() => { fill.style.width = target; });
     meter.appendChild(fill);
     const score = document.createElement("span");
     score.textContent = `${r.score.toFixed(1)} score`;
@@ -274,14 +398,17 @@ function paintRows(rows) {
     when.textContent = ago(r.last_checked);
     when.title = new Date(r.last_checked).toLocaleString("en");
 
-    const pick = document.createElement("input");
-    pick.type = "checkbox";
+    const pick = document.createElement("button");
+    pick.type = "button";
     pick.className = "pick";
-    pick.checked = state.picked.has(key);
+    pick.setAttribute("role", "checkbox");
+    pick.setAttribute("aria-checked", String(state.picked.has(key)));
     pick.setAttribute("aria-label", `Pick ${key}`);
-    pick.addEventListener("change", () => {
-      pick.checked ? state.picked.add(key) : state.picked.delete(key);
-      row.classList.toggle("picked", pick.checked);
+    pick.addEventListener("click", () => {
+      const on = pick.getAttribute("aria-checked") !== "true";
+      pick.setAttribute("aria-checked", String(on));
+      on ? state.picked.add(key) : state.picked.delete(key);
+      row.classList.toggle("picked", on);
       syncDock();
     });
 
@@ -341,14 +468,21 @@ $("#dock-clear").addEventListener("click", () => {
 /* ----- controls ----------------------------------------------------------- */
 
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; run(); });
-$("#country").addEventListener("change", (e) => { state.country = e.target.value; run(); });
-$("#sort").addEventListener("change", (e) => { state.sort = e.target.value; run(); });
+
+function paintRangeFill() {
+  const el = $("#lat");
+  const max = Number(el.max) || 3000;
+  const pct = Math.max(0, Math.min(100, (Number(el.value) / max) * 100));
+  el.style.setProperty("--fill", `${pct}%`);
+}
 
 $("#lat").addEventListener("input", (e) => {
   state.maxLat = Number(e.target.value);
   $("#lat-out").textContent = state.maxLat === 0 ? "any" : `${fmt(state.maxLat)} ms`;
+  paintRangeFill();
   run();
 });
+paintRangeFill();
 
 for (const group of document.querySelectorAll(".chips")) {
   group.addEventListener("click", (e) => {
@@ -367,9 +501,12 @@ function clearAll() {
   state.q = ""; state.country = ""; state.maxLat = 0; state.sort = "score";
   state.types = new Set(["socks5", "socks4", "http"]);
   state.tiers = new Set(["gold", "silver", "bronze"]);
-  $("#q").value = ""; $("#country").value = ""; $("#sort").value = "score";
+  $("#q").value = "";
+  setCountry("");
+  sortSelect.setValue("score", { silent: true });
   $("#lat").value = "0";
   $("#lat-out").textContent = "any";
+  paintRangeFill();
   for (const b of document.querySelectorAll(".chips .chip")) b.classList.add("is-on");
   run();
 }
@@ -385,6 +522,7 @@ for (const [id, mode] of [["mode-grid", "grid"], ["mode-text", "text"]]) {
   $("#" + id).addEventListener("click", () => {
     $("#mode-grid").setAttribute("aria-pressed", String(mode === "grid"));
     $("#mode-text").setAttribute("aria-pressed", String(mode === "text"));
+    $(".views").dataset.mode = mode;
     $("#grid").hidden = mode !== "grid";
     $("#rawlist").hidden = mode !== "text";
   });

@@ -58,18 +58,26 @@
       <label class="field search">
         <input id="q" type="search" placeholder="Search IP…" autocomplete="off" spellcheck="false">
       </label>
-      <label class="field">
+      <div class="field">
         <span>Country</span>
-        <select id="country"><option value="">All</option></select>
-      </label>
-      <label class="field">
+        <div class="select" id="country-select">
+          <button class="select-btn" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="select-face">All countries</span>
+            <i class="select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="select-panel" role="listbox" aria-label="Country" hidden></div>
+        </div>
+      </div>
+      <div class="field">
         <span>Sort</span>
-        <select id="sort">
-          <option value="score">Score</option>
-          <option value="latency">Latency</option>
-          <option value="country">Country</option>
-        </select>
-      </label>
+        <div class="select select-sort" id="sort-select">
+          <button class="select-btn" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="select-face">Score</span>
+            <i class="select-caret" aria-hidden="true"></i>
+          </button>
+          <div class="select-panel" role="listbox" aria-label="Sort" hidden></div>
+        </div>
+      </div>
       <label class="field lat">
         <span>Max latency <output id="lat-out">any</output></span>
         <input id="lat" type="range" min="0" max="3000" step="100" value="0">
@@ -85,7 +93,7 @@
         <button class="chip is-on" data-v="bronze">bronze</button>
       </div>
       <button class="chip reset" id="reset">Reset</button>
-      <div class="views">
+      <div class="views" data-mode="grid">
         <button id="mode-grid" aria-pressed="true">Rows</button>
         <button id="mode-text" aria-pressed="false">Text</button>
       </div>
