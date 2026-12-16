@@ -5,69 +5,69 @@
 
   <g class="m-fade" style="animation-delay:0.00s">
   <text x="48" y="50" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#545242">WHERE THE ALIVE EXITS LIVE</text>
-  <text x="1152" y="50" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="end" fill="#545242">68 COUNTRIES · IP-GEOLOCATION VIA THE IPAPI TABLE</text>
+  <text x="1152" y="50" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="end" fill="#545242">76 COUNTRIES · IP-GEOLOCATION VIA THE IPAPI TABLE</text>
   </g>
   <g class="m-fade" style="animation-delay:0.05s">
   <text x="48" y="94" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">CN</text>
   <rect class="m-grow" style="animation-delay:0.15s" x="130" y="84" width="890.0" height="10" rx="5" fill="url(#brand-light)" fill-opacity="1.00"/>
-  <text x="1152" y="94" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">681</text>
+  <text x="1152" y="94" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">798</text>
   </g>
   <g class="m-fade" style="animation-delay:0.10s">
   <text x="48" y="122" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">US</text>
-  <rect class="m-grow" style="animation-delay:0.20s" x="130" y="112" width="886.1" height="10" rx="5" fill="#4854A6" fill-opacity="0.79"/>
-  <text x="1152" y="122" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">678</text>
+  <rect class="m-grow" style="animation-delay:0.20s" x="130" y="112" width="702.6" height="10" rx="5" fill="#4854A6" fill-opacity="0.79"/>
+  <text x="1152" y="122" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">630</text>
   </g>
   <g class="m-fade" style="animation-delay:0.15s">
   <text x="48" y="150" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">ID</text>
-  <rect class="m-grow" style="animation-delay:0.25s" x="130" y="140" width="75.8" height="10" rx="5" fill="#4854A6" fill-opacity="0.74"/>
-  <text x="1152" y="150" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">58</text>
+  <rect class="m-grow" style="animation-delay:0.25s" x="130" y="140" width="91.5" height="10" rx="5" fill="#4854A6" fill-opacity="0.74"/>
+  <text x="1152" y="150" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">82</text>
   </g>
   <g class="m-fade" style="animation-delay:0.20s">
   <text x="48" y="178" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">DE</text>
-  <rect class="m-grow" style="animation-delay:0.30s" x="130" y="168" width="37.9" height="10" rx="5" fill="#4854A6" fill-opacity="0.68"/>
+  <rect class="m-grow" style="animation-delay:0.30s" x="130" y="168" width="32.3" height="10" rx="5" fill="#4854A6" fill-opacity="0.68"/>
   <text x="1152" y="178" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">29</text>
   </g>
   <g class="m-fade" style="animation-delay:0.25s">
-  <text x="48" y="206" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">GB</text>
-  <rect class="m-grow" style="animation-delay:0.35s" x="130" y="196" width="32.7" height="10" rx="5" fill="#4854A6" fill-opacity="0.63"/>
-  <text x="1152" y="206" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">25</text>
+  <text x="48" y="206" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">BR</text>
+  <rect class="m-grow" style="animation-delay:0.35s" x="130" y="196" width="29.0" height="10" rx="5" fill="#4854A6" fill-opacity="0.63"/>
+  <text x="1152" y="206" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">26</text>
   </g>
   <g class="m-fade" style="animation-delay:0.30s">
-  <text x="48" y="234" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">RU</text>
-  <rect class="m-grow" style="animation-delay:0.40s" x="130" y="224" width="28.8" height="10" rx="5" fill="#4854A6" fill-opacity="0.57"/>
-  <text x="1152" y="234" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">22</text>
+  <text x="48" y="234" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">GB</text>
+  <rect class="m-grow" style="animation-delay:0.40s" x="130" y="224" width="29.0" height="10" rx="5" fill="#4854A6" fill-opacity="0.57"/>
+  <text x="1152" y="234" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">26</text>
   </g>
   <g class="m-fade" style="animation-delay:0.35s">
-  <text x="48" y="262" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">ZW</text>
-  <rect class="m-grow" style="animation-delay:0.45s" x="130" y="252" width="28.8" height="10" rx="5" fill="#4854A6" fill-opacity="0.52"/>
-  <text x="1152" y="262" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">22</text>
+  <text x="48" y="262" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">RU</text>
+  <rect class="m-grow" style="animation-delay:0.45s" x="130" y="252" width="27.9" height="10" rx="5" fill="#4854A6" fill-opacity="0.52"/>
+  <text x="1152" y="262" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">25</text>
   </g>
   <g class="m-fade" style="animation-delay:0.40s">
-  <text x="48" y="290" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">VN</text>
-  <rect class="m-grow" style="animation-delay:0.50s" x="130" y="280" width="27.4" height="10" rx="5" fill="#4854A6" fill-opacity="0.46"/>
-  <text x="1152" y="290" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">21</text>
+  <text x="48" y="290" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">IN</text>
+  <rect class="m-grow" style="animation-delay:0.50s" x="130" y="280" width="26.8" height="10" rx="5" fill="#4854A6" fill-opacity="0.46"/>
+  <text x="1152" y="290" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">24</text>
   </g>
   <g class="m-fade" style="animation-delay:0.45s">
-  <text x="48" y="318" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">HK</text>
-  <rect class="m-grow" style="animation-delay:0.55s" x="130" y="308" width="24.8" height="10" rx="5" fill="#4854A6" fill-opacity="0.41"/>
-  <text x="1152" y="318" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">19</text>
+  <text x="48" y="318" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">ZW</text>
+  <rect class="m-grow" style="animation-delay:0.55s" x="130" y="308" width="25.7" height="10" rx="5" fill="#4854A6" fill-opacity="0.41"/>
+  <text x="1152" y="318" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">23</text>
   </g>
   <g class="m-fade" style="animation-delay:0.50s">
-  <text x="48" y="346" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">BD</text>
-  <rect class="m-grow" style="animation-delay:0.60s" x="130" y="336" width="18.3" height="10" rx="5" fill="#4854A6" fill-opacity="0.35"/>
-  <text x="1152" y="346" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">14</text>
+  <text x="48" y="346" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">PK</text>
+  <rect class="m-grow" style="animation-delay:0.60s" x="130" y="336" width="24.5" height="10" rx="5" fill="#4854A6" fill-opacity="0.35"/>
+  <text x="1152" y="346" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">22</text>
   </g>
   <g class="m-fade" style="animation-delay:0.55s">
-  <text x="48" y="374" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">FR</text>
-  <rect class="m-grow" style="animation-delay:0.65s" x="130" y="364" width="18.3" height="10" rx="5" fill="#4854A6" fill-opacity="0.30"/>
-  <text x="1152" y="374" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">14</text>
+  <text x="48" y="374" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">TH</text>
+  <rect class="m-grow" style="animation-delay:0.65s" x="130" y="364" width="22.3" height="10" rx="5" fill="#4854A6" fill-opacity="0.30"/>
+  <text x="1152" y="374" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">20</text>
   </g>
   <g class="m-fade" style="animation-delay:0.60s">
-  <text x="48" y="402" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">KH</text>
-  <rect class="m-grow" style="animation-delay:0.70s" x="130" y="392" width="13.1" height="10" rx="5" fill="#4854A6" fill-opacity="0.30"/>
-  <text x="1152" y="402" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">10</text>
+  <text x="48" y="402" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.5" fill="#080806">CO</text>
+  <rect class="m-grow" style="animation-delay:0.70s" x="130" y="392" width="16.7" height="10" rx="5" fill="#4854A6" fill-opacity="0.30"/>
+  <text x="1152" y="402" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="end" fill="#080806">15</text>
   </g>
   <g class="m-fade" style="animation-delay:0.75s">
-  <text x="48" y="444" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#545242">+ 56 MORE COUNTRIES IN DATA/OUT/BY-COUNTRY/&lt;CC>.JSON</text>
+  <text x="48" y="444" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#545242">+ 64 MORE COUNTRIES IN DATA/OUT/BY-COUNTRY/&lt;CC>.JSON</text>
   </g>
 </svg>
