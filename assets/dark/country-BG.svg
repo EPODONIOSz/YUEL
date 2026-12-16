@@ -6,7 +6,7 @@
   <image x="24" y="24" width="48" height="36" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAMAAAB2Mu6sAAAA21BMVEVHcEyYFQqVEgfT09PU1NTX19eoHA2bFQmfFwvU1NTT09OkGwuXFAimGgzW1tbJycnV1dWLFwDS0tLPz8/////LGwwAmnTSIQ8AkWjUJBDOHg0AlGwBnXcAmHAAjWX39/cFh2PWKBLW1tYAimIAn3mOPicAg164Fwq/Hg2rOyMIlm8AaErx8fGvIA7o6OjMzMzE596tGArt7e2UEQfg8u1dvKOjFwrBGAq24tZPbEyr39JWWz2b1MWDUjYbe1a1Khfg4OCbEwh6yLQwrIzR6+QWqYeiw7t4JRWOraQccu1YAAAAFHRSTlMAI75vu9XA0qenyF1y5icTVQvo5PRfe7EAAADxSURBVBjTfZHHQoNQFAUvvaTZ6Aj4gMREIJAEYnqx/v8XeSEoysJZzpzdAegzksxxHCsxV/0BXBgwMrDkmMyiaJYkR0LIjcxKEns7JVMg7l2DWw6SJHLdVmgW/4dFul4/p4s/4RPe87cgCGxbVe2X/LzFwWu6zSdP4Nm1v0cmlmXpuu44QwxqW6P3q1D7Ul/mvu9hGKp2e+57VfBWuzES7jarvVNq9PvNB4QPJQaiIYdxiByU5QniX1rTTERBlnOIjcab3/4SDPOxQvnRijLCEGc9XhR5oVcURZaNSrLTnAa+Q9XvXFOdrkgLgkCLXQq+AGkKMMIf3IxhAAAAAElFTkSuQmCC"/>
   <text x="86" y="46" font-size="17" font-weight="700" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">Bulgaria</text>
   <text x="86" y="66" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">BG</text>
-  <text x="24" y="112" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">10</text>
-  <text x="87.6" y="112" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">ALIVE</text>
+  <text x="24" y="112" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">8</text>
+  <text x="62.8" y="112" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">ALIVE</text>
   <rect x="24" y="122" width="28" height="3" rx="1.5" fill="url(#brand-dark)" opacity="0.35"/>
 </svg>
