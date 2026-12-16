@@ -1,6 +1,7 @@
-# YUEL · BD · socks4 · 5 proxies · generated 2026-12-16T16:48:22 UTC
+# YUEL · BD · socks4 · 6 proxies · generated 2026-12-16T23:29:20 UTC
 socks4://43.231.22.146:1080
 socks4://165.99.90.2:1080
 socks4://103.140.83.101:4145
+socks4://103.42.202.190:1080
 socks4://202.5.50.151:1080
-socks4://165.99.90.3:1080
+socks4://103.114.97.59:80

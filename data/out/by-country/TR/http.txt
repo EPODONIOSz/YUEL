@@ -1,5 +1,5 @@
-# YUEL · TR · http · 4 proxies · generated 2026-12-16T16:48:22 UTC
-http://178.244.245.162:808
+# YUEL · TR · http · 4 proxies · generated 2026-12-16T23:29:20 UTC
 http://31.210.37.198:3310
+http://193.255.128.5:80
+http://193.255.128.76:80
 http://185.195.254.72:5432
-http://193.255.128.91:80

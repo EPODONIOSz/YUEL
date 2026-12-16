@@ -1,13 +1,13 @@
 [
   {
-    "ip": "152.230.215.123",
-    "port": 80,
+    "ip": "200.111.104.59",
+    "port": 3128,
     "type": "http",
     "country": "CL",
-    "score": 38.25,
+    "score": 27.4,
     "tier": "bronze",
-    "latency": 1845,
-    "last_checked": "2026-12-16T16:43:38+00:00",
+    "latency": 6790,
+    "last_checked": "2026-12-16T23:24:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

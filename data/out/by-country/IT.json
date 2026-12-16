@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "5.249.145.235",
+    "port": 3200,
+    "type": "http",
+    "country": "IT",
+    "score": 30.5,
+    "tier": "bronze",
+    "latency": 3337,
+    "last_checked": "2026-12-16T23:24:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

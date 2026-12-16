@@ -1,2 +1,5 @@
-# YUEL · JP · 1 proxies · generated 2026-12-16T16:48:22 UTC
+# YUEL · JP · 4 proxies · generated 2026-12-16T23:29:20 UTC
+http://116.80.96.100:3172
 http://116.80.96.104:3172
+http://116.80.96.107:3172
+http://150.95.26.146:7080

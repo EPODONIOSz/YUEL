@@ -1,3 +1,0 @@
-# YUEL · AE · socks5 · 2 proxies · generated 2026-12-16T16:48:22 UTC
-socks5://104.252.175.210:1080
-socks5://212.118.41.183:1080

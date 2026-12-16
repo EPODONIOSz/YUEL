@@ -1,13 +1,13 @@
 [
   {
-    "ip": "103.153.202.201",
-    "port": 8181,
+    "ip": "103.23.134.130",
+    "port": 8080,
     "type": "http",
     "country": "MM",
-    "score": 28.61,
+    "score": 38.52,
     "tier": "bronze",
-    "latency": 4754,
-    "last_checked": "2026-12-16T16:43:38+00:00",
+    "latency": 1126,
+    "last_checked": "2026-12-16T23:24:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,2 @@
+# YUEL · BW · 1 proxies · generated 2026-12-16T23:29:20 UTC
+socks4://83.143.24.29:5678

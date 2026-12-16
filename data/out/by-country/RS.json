@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "82.117.211.42",
+    "port": 8085,
+    "type": "http",
+    "country": "RS",
+    "score": 86.14,
+    "tier": "gold",
+    "latency": 132,
+    "last_checked": "2026-12-16T23:24:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

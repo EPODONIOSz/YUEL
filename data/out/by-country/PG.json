@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "202.165.201.74",
+    "port": 3128,
+    "type": "http",
+    "country": "PG",
+    "score": 39.0,
+    "tier": "bronze",
+    "latency": 1033,
+    "last_checked": "2026-12-16T23:24:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

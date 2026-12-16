@@ -1,2 +1,0 @@
-# YUEL · BG · socks5 · 1 proxies · generated 2026-12-16T16:48:22 UTC
-socks5://31.13.239.6:1080

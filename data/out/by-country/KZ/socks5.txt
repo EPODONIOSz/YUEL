@@ -1,3 +1,0 @@
-# YUEL · KZ · socks5 · 2 proxies · generated 2026-12-16T16:48:22 UTC
-socks5://37.208.45.30:1080
-socks5://31.169.30.214:1080

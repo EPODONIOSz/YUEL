@@ -1,0 +1,2 @@
+# YUEL · PA · socks4 · 1 proxies · generated 2026-12-16T23:29:20 UTC
+socks4://200.108.50.254:1080

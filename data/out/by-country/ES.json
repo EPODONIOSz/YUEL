@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "ES",
-    "score": 68.84,
+    "score": 50.66,
     "tier": "silver",
-    "latency": 873,
-    "last_checked": "2026-12-16T16:43:38+00:00",
+    "latency": 1784,
+    "last_checked": "2026-12-16T23:24:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "45.13.185.217",
+    "port": 3128,
+    "type": "http",
+    "country": "ES",
+    "score": 39.93,
+    "tier": "bronze",
+    "latency": 1009,
+    "last_checked": "2026-12-16T23:24:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
