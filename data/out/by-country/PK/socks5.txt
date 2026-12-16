@@ -1,0 +1,2 @@
+# YUEL · PK · socks5 · 1 proxies · generated 2026-12-16T16:48:22 UTC
+socks5://175.107.30.110:1080

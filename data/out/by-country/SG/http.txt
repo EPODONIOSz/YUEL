@@ -1,6 +1,6 @@
-# YUEL · SG · http · 5 proxies · generated 2026-12-16T05:40:41 UTC
+# YUEL · SG · http · 5 proxies · generated 2026-12-16T16:48:22 UTC
 http://139.162.185.210:3128
 http://139.162.78.109:3128
-http://139.162.46.62:3128
 http://217.217.254.94:80
 http://143.42.66.91:80
+http://139.162.46.62:3128

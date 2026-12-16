@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "37.26.86.206",
+    "port": 4145,
+    "type": "socks4",
+    "country": "AL",
+    "score": 79.82,
+    "tier": "silver",
+    "latency": 193,
+    "last_checked": "2026-12-16T16:43:38+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,3 +1,0 @@
-# YUEL · PS · http · 2 proxies · generated 2026-12-16T05:40:41 UTC
-http://213.6.240.211:19000
-http://213.6.249.37:19000

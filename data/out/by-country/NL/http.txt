@@ -1,5 +1,4 @@
-# YUEL · NL · http · 4 proxies · generated 2026-12-16T05:40:41 UTC
+# YUEL · NL · http · 3 proxies · generated 2026-12-16T16:48:22 UTC
 http://95.211.198.233:3128
 http://145.220.227.28:8080
 http://145.220.227.2:3128
-http://62.84.245.79:80
