@@ -1,3 +1,2 @@
-# YUEL · HN · 2 proxies · generated 2026-11-23T13:07:57 UTC
-http://45.190.13.12:999
-http://131.108.232.201:8080
+# YUEL · HN · 1 proxies · generated 2026-12-16T05:40:41 UTC
+socks4://45.190.13.12:1080

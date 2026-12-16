@@ -1,3 +1,2 @@
-# YUEL · GH · 2 proxies · generated 2026-11-23T13:07:57 UTC
+# YUEL · GH · 1 proxies · generated 2026-12-16T05:40:41 UTC
 http://41.204.63.118:80
-http://156.38.112.11:80
