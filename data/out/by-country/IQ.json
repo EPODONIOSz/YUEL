@@ -4,10 +4,34 @@
     "port": 80,
     "type": "http",
     "country": "IQ",
-    "score": 74.63,
+    "score": 72.9,
     "tier": "silver",
-    "latency": 291,
-    "last_checked": "2026-12-17T16:52:01+00:00",
+    "latency": 303,
+    "last_checked": "2026-12-17T20:59:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "109.224.12.170",
+    "port": 52015,
+    "type": "socks4",
+    "country": "IQ",
+    "score": 69.13,
+    "tier": "silver",
+    "latency": 265,
+    "last_checked": "2026-12-17T20:59:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "130.255.95.177",
+    "port": 4080,
+    "type": "socks5",
+    "country": "IQ",
+    "score": 67.5,
+    "tier": "silver",
+    "latency": 280,
+    "last_checked": "2026-12-17T20:59:52+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

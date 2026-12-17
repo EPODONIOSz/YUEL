@@ -1,25 +1,13 @@
 [
   {
-    "ip": "176.62.237.44",
-    "port": 1080,
-    "type": "socks4",
+    "ip": "85.207.11.133",
+    "port": 3128,
+    "type": "http",
     "country": "CZ",
-    "score": 86.84,
+    "score": 85.89,
     "tier": "gold",
-    "latency": 115,
-    "last_checked": "2026-12-17T16:52:01+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "176.62.237.51",
-    "port": 1080,
-    "type": "socks5",
-    "country": "CZ",
-    "score": 83.95,
-    "tier": "gold",
-    "latency": 153,
-    "last_checked": "2026-12-17T16:52:01+00:00",
+    "latency": 150,
+    "last_checked": "2026-12-17T20:59:52+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

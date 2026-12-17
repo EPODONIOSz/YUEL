@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "ip": "109.248.20.105",
+    "port": 1080,
+    "type": "socks5",
+    "country": "unclassified",
+    "score": 69.47,
+    "tier": "silver",
+    "latency": 623,
+    "last_checked": "2026-12-17T20:59:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

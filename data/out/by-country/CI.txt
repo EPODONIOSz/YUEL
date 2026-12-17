@@ -1,0 +1,2 @@
+# YUEL · CI · 1 proxies · generated 2026-12-17T21:06:48 UTC
+socks4://160.155.90.26:1080

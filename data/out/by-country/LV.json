@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "77.38.244.214",
+    "port": 80,
+    "type": "http",
+    "country": "LV",
+    "score": 80.58,
+    "tier": "gold",
+    "latency": 189,
+    "last_checked": "2026-12-17T20:59:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "195.13.182.212",
+    "port": 20612,
+    "type": "http",
+    "country": "LV",
+    "score": 70.08,
+    "tier": "silver",
+    "latency": 554,
+    "last_checked": "2026-12-17T20:59:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
