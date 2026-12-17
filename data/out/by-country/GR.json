@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "150.140.148.235",
+    "port": 80,
+    "type": "http",
+    "country": "GR",
+    "score": 46.73,
+    "tier": "bronze",
+    "latency": 2693,
+    "last_checked": "2026-12-17T03:29:47+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

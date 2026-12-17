@@ -1,2 +1,2 @@
-# YUEL · NP · http · 1 proxies · generated 2026-12-16T23:29:20 UTC
-http://110.34.1.178:7777
+# YUEL · NP · http · 1 proxies · generated 2026-12-17T03:35:11 UTC
+http://103.167.229.147:8080

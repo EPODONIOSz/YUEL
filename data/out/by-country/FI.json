@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "194.34.134.239",
+    "port": 8118,
+    "type": "http",
+    "country": "FI",
+    "score": 64.07,
+    "tier": "silver",
+    "latency": 322,
+    "last_checked": "2026-12-17T03:29:47+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

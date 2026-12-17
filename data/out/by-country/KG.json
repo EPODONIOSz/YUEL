@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KG",
-    "score": 84.08,
-    "tier": "gold",
-    "latency": 165,
-    "last_checked": "2026-12-16T23:24:39+00:00",
+    "score": 71.54,
+    "tier": "silver",
+    "latency": 228,
+    "last_checked": "2026-12-17T03:29:47+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "109.72.100.113",
+    "port": 48293,
+    "type": "socks4",
+    "country": "ME",
+    "score": 74.99,
+    "tier": "silver",
+    "latency": 206,
+    "last_checked": "2026-12-17T03:29:47+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
