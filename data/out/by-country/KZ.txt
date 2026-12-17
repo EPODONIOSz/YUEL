@@ -1,4 +1,3 @@
-# YUEL · KZ · 3 proxies · generated 2026-12-17T10:27:37 UTC
+# YUEL · KZ · 2 proxies · generated 2026-12-17T16:57:30 UTC
 http://72.56.73.23:80
-socks4://109.248.131.121:1080
-socks4://95.182.107.210:1080
+http://77.245.102.106:3128

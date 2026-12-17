@@ -1,2 +1,0 @@
-# YUEL · HR · 1 proxies · generated 2026-12-17T10:27:37 UTC
-socks5://91.208.100.76:1080

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "89.28.16.242",
+    "port": 1080,
+    "type": "socks5",
+    "country": "MD",
+    "score": 84.83,
+    "tier": "gold",
+    "latency": 176,
+    "last_checked": "2026-12-17T16:52:01+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
