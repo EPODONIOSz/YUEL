@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "GH",
-    "score": 68.27,
-    "tier": "silver",
-    "latency": 254,
-    "last_checked": "2026-12-17T03:29:47+00:00",
+    "score": 82.42,
+    "tier": "gold",
+    "latency": 168,
+    "last_checked": "2026-12-17T10:22:07+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 4145,
     "type": "socks4",
     "country": "GH",
-    "score": 60.55,
+    "score": 62.47,
     "tier": "silver",
-    "latency": 469,
-    "last_checked": "2026-12-17T03:29:47+00:00",
+    "latency": 400,
+    "last_checked": "2026-12-17T10:22:07+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

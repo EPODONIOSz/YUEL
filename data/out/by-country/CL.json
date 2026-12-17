@@ -1,13 +1,13 @@
 [
   {
-    "ip": "190.102.247.122",
-    "port": 999,
+    "ip": "152.230.215.123",
+    "port": 80,
     "type": "http",
     "country": "CL",
-    "score": 76.25,
-    "tier": "silver",
-    "latency": 199,
-    "last_checked": "2026-12-17T03:29:47+00:00",
+    "score": 36.81,
+    "tier": "bronze",
+    "latency": 1201,
+    "last_checked": "2026-12-17T10:22:07+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

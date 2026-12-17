@@ -1,3 +1,2 @@
-# YUEL · BD · socks5 · 2 proxies · generated 2026-12-17T03:35:11 UTC
+# YUEL · BD · socks5 · 1 proxies · generated 2026-12-17T10:27:37 UTC
 socks5://103.85.159.201:1080
-socks5://103.138.145.204:1999

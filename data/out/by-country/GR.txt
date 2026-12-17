@@ -1,2 +1,2 @@
-# YUEL · GR · 1 proxies · generated 2026-12-17T03:35:11 UTC
-http://150.140.148.235:80
+# YUEL · GR · 1 proxies · generated 2026-12-17T10:27:37 UTC
+socks4://62.103.186.66:4153
