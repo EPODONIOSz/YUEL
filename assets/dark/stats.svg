@@ -4,35 +4,35 @@
   <rect x="0.75" y="0.75" width="1198.5" height="188.5" rx="26" fill="#1E0D2F" stroke="#645676" stroke-width="1.5"/>
 
   <g class="m-fade" style="animation-delay:0.00s">
-  <text x="48" y="46" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">LAST RUN — 2026-12-17 · 10:27 UTC</text>
+  <text x="48" y="46" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">LAST RUN — 2026-12-17 · 16:57 UTC</text>
   <text x="1152" y="46" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="end" fill="#FC671F">PLAIN SOCKS4 / SOCKS5 / HTTP</text>
   </g>
   <g class="m-fade" style="animation-delay:0.10s">
   <text x="158.4" y="94" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">VALIDATED ALIVE</text>
-  <text class="m-beat" x="158.4" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="url(#brand-dark)">2,144</text>
+  <text class="m-beat" x="158.4" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="url(#brand-dark)">1,939</text>
   <rect x="143.4" y="158" width="30" height="3" rx="1.5" fill="url(#brand-dark)" opacity="1.0"/>
   </g>
   <g class="m-fade" style="animation-delay:0.22s">
   <text x="379.20000000000005" y="94" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">COLLECTED</text>
-  <text x="379.20000000000005" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">76,163</text>
+  <text x="379.20000000000005" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">73,797</text>
   <rect x="369.20000000000005" y="158" width="20" height="3" rx="1.5" fill="#645676" opacity="0.65"/>
   </g>
   <line x1="268.8" y1="72" x2="268.8" y2="158" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round"/>
   <g class="m-fade" style="animation-delay:0.34s">
   <text x="600.0" y="94" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">UNIQUE</text>
-  <text x="600.0" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">58,677</text>
+  <text x="600.0" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">57,976</text>
   <rect x="590.0" y="158" width="20" height="3" rx="1.5" fill="#645676" opacity="0.65"/>
   </g>
   <line x1="489.6" y1="72" x2="489.6" y2="158" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round"/>
   <g class="m-fade" style="animation-delay:0.46s">
   <text x="820.8000000000001" y="94" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">HANDSHAKE-TESTED</text>
-  <text x="820.8000000000001" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">42,995</text>
+  <text x="820.8000000000001" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">42,870</text>
   <rect x="810.8000000000001" y="158" width="20" height="3" rx="1.5" fill="#645676" opacity="0.65"/>
   </g>
   <line x1="710.4000000000001" y1="72" x2="710.4000000000001" y2="158" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round"/>
   <g class="m-fade" style="animation-delay:0.58s">
   <text x="1041.6" y="94" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">COUNTRIES</text>
-  <text x="1041.6" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">74</text>
+  <text x="1041.6" y="144" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">66</text>
   <rect x="1031.6" y="158" width="20" height="3" rx="1.5" fill="#645676" opacity="0.65"/>
   </g>
   <line x1="931.2" y1="72" x2="931.2" y2="158" stroke="#645676" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round"/>
