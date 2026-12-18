@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "89.239.8.172",
+    "port": 1080,
+    "type": "socks5",
+    "country": "CZ",
+    "score": 87.8,
+    "tier": "gold",
+    "latency": 115,
+    "last_checked": "2026-12-18T11:59:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "176.62.237.107",
+    "port": 1080,
+    "type": "socks4",
+    "country": "CZ",
+    "score": 85.71,
+    "tier": "gold",
+    "latency": 152,
+    "last_checked": "2026-12-18T11:59:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

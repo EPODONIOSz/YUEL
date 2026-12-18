@@ -1,2 +1,0 @@
-# YUEL · AR · socks5 · 1 proxies · generated 2026-12-18T05:55:42 UTC
-socks5://192.141.22.14:1080

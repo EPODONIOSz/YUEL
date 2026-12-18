@@ -1,3 +1,0 @@
-# YUEL · PY · http · 2 proxies · generated 2026-12-18T05:55:42 UTC
-http://181.94.197.37:8080
-http://170.245.132.83:999

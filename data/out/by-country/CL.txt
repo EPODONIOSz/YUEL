@@ -1,4 +1,2 @@
-# YUEL · CL · 3 proxies · generated 2026-12-18T05:55:42 UTC
-http://38.7.206.186:999
-http://45.4.0.12:999
-http://200.111.104.59:3128
+# YUEL · CL · 1 proxies · generated 2026-12-18T12:06:25 UTC
+http://45.186.151.186:999

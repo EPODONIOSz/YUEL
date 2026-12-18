@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "83.229.73.225",
+    "port": 13554,
+    "type": "http",
+    "country": "IL",
+    "score": 33.81,
+    "tier": "bronze",
+    "latency": 2162,
+    "last_checked": "2026-12-18T11:59:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

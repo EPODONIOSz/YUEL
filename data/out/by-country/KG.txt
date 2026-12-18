@@ -1,3 +1,4 @@
-# YUEL · KG · 2 proxies · generated 2026-12-18T05:55:42 UTC
+# YUEL · KG · 3 proxies · generated 2026-12-18T12:06:25 UTC
 http://176.126.164.213:80
-socks5://212.112.115.242:1080
+socks5://85.113.24.224:1080
+socks5://212.112.106.79:1080

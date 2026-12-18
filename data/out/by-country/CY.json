@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "93.127.163.52",
+    "port": 80,
+    "type": "http",
+    "country": "CY",
+    "score": 93.23,
+    "tier": "gold",
+    "latency": 82,
+    "last_checked": "2026-12-18T11:59:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "141.136.42.164",
+    "port": 80,
+    "type": "http",
+    "country": "CY",
+    "score": 92.64,
+    "tier": "gold",
+    "latency": 84,
+    "last_checked": "2026-12-18T11:59:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

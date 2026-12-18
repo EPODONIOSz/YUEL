@@ -1,4 +1,2 @@
-# YUEL · BG · socks4 · 3 proxies · generated 2026-12-18T05:55:42 UTC
-socks4://78.128.124.108:5678
-socks4://217.145.94.124:1080
-socks4://85.187.5.66:48293
+# YUEL · BG · socks4 · 1 proxies · generated 2026-12-18T12:06:25 UTC
+socks4://77.238.79.111:5678

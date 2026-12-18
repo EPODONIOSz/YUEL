@@ -1,4 +1,2 @@
-# YUEL · unclassified · 3 proxies · generated 2026-12-18T05:55:42 UTC
-http://163.52.215.250:8080
-socks4://102.0.44.46:1080
-http://185.222.30.155:31623
+# YUEL · unclassified · 1 proxies · generated 2026-12-18T12:06:25 UTC
+socks4://103.181.122.37:1080

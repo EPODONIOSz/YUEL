@@ -1,61 +1,13 @@
 [
   {
-    "ip": "165.225.66.42",
-    "port": 11588,
-    "type": "http",
-    "country": "CH",
-    "score": 82.59,
-    "tier": "gold",
-    "latency": 176,
-    "last_checked": "2026-12-18T05:49:22+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "194.182.187.78",
-    "port": 3128,
-    "type": "http",
-    "country": "CH",
-    "score": 82.39,
-    "tier": "gold",
-    "latency": 178,
-    "last_checked": "2026-12-18T05:49:22+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "185.85.111.18",
-    "port": 80,
-    "type": "http",
-    "country": "CH",
-    "score": 81.14,
-    "tier": "gold",
-    "latency": 182,
-    "last_checked": "2026-12-18T05:49:22+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "165.225.66.43",
     "port": 11588,
     "type": "http",
     "country": "CH",
-    "score": 63.23,
+    "score": 59.17,
     "tier": "silver",
-    "latency": 329,
-    "last_checked": "2026-12-18T05:49:22+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "165.225.66.42",
-    "port": 11589,
-    "type": "http",
-    "country": "CH",
-    "score": 56.98,
-    "tier": "silver",
-    "latency": 895,
-    "last_checked": "2026-12-18T05:49:22+00:00",
+    "latency": 913,
+    "last_checked": "2026-12-18T11:59:58+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,2 +1,4 @@
-# YUEL · EC · http · 1 proxies · generated 2026-12-18T05:55:42 UTC
-http://45.4.200.67:999
+# YUEL · EC · http · 3 proxies · generated 2026-12-18T12:06:25 UTC
+http://190.12.150.244:999
+http://45.229.17.17:999
+http://186.5.94.207:999
