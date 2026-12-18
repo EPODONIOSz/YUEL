@@ -1,5 +1,2 @@
-# YUEL · LY · 4 proxies · generated 2026-12-17T21:06:48 UTC
-http://154.73.29.65:8080
-http://41.254.48.188:1970
-http://102.38.7.110:1972
-http://102.38.29.36:8080
+# YUEL · LY · 1 proxies · generated 2026-12-18T00:18:32 UTC
+socks4://102.38.13.135:1080

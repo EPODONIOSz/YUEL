@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.196.178.238",
+    "port": 60606,
+    "type": "socks4",
+    "country": "AT",
+    "score": 87.31,
+    "tier": "gold",
+    "latency": 122,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

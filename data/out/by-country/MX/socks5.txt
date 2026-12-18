@@ -1,5 +1,3 @@
-# YUEL · MX · socks5 · 4 proxies · generated 2026-12-17T21:06:48 UTC
-socks5://148.230.242.66:1080
-socks5://148.230.146.98:1080
-socks5://148.230.244.96:1080
-socks5://148.230.206.119:1080
+# YUEL · MX · socks5 · 2 proxies · generated 2026-12-18T00:18:32 UTC
+socks5://148.230.168.184:1080
+socks5://148.230.196.100:1080

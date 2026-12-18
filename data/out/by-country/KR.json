@@ -1,37 +1,61 @@
 [
   {
-    "ip": "220.116.142.217",
-    "port": 80,
-    "type": "http",
-    "country": "KR",
-    "score": 86.18,
-    "tier": "gold",
-    "latency": 149,
-    "last_checked": "2026-12-17T20:59:52+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "121.169.46.116",
-    "port": 1090,
-    "type": "socks5",
-    "country": "KR",
-    "score": 85.24,
-    "tier": "gold",
-    "latency": 181,
-    "last_checked": "2026-12-17T20:59:52+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "183.106.215.208",
     "port": 1080,
     "type": "socks5",
     "country": "KR",
-    "score": 84.54,
+    "score": 81.25,
     "tier": "gold",
-    "latency": 192,
-    "last_checked": "2026-12-17T20:59:52+00:00",
+    "latency": 195,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "220.116.142.217",
+    "port": 80,
+    "type": "http",
+    "country": "KR",
+    "score": 80.86,
+    "tier": "gold",
+    "latency": 166,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "121.139.218.165",
+    "port": 43295,
+    "type": "socks4",
+    "country": "KR",
+    "score": 75.65,
+    "tier": "silver",
+    "latency": 200,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "175.210.254.155",
+    "port": 80,
+    "type": "http",
+    "country": "KR",
+    "score": 67.77,
+    "tier": "silver",
+    "latency": 229,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "221.153.92.39",
+    "port": 80,
+    "type": "http",
+    "country": "KR",
+    "score": 67.05,
+    "tier": "silver",
+    "latency": 235,
+    "last_checked": "2026-12-18T00:12:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

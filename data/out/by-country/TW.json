@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "TW",
-    "score": 82.29,
-    "tier": "gold",
-    "latency": 171,
-    "last_checked": "2026-12-17T20:59:52+00:00",
+    "score": 75.92,
+    "tier": "silver",
+    "latency": 197,
+    "last_checked": "2026-12-18T00:12:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "27.147.28.73",
+    "port": 8080,
+    "type": "http",
+    "country": "TW",
+    "score": 31.06,
+    "tier": "bronze",
+    "latency": 2640,
+    "last_checked": "2026-12-18T00:12:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
