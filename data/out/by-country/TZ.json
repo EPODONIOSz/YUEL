@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "41.93.63.66",
+    "port": 8080,
+    "type": "http",
+    "country": "TZ",
+    "score": 63.96,
+    "tier": "silver",
+    "latency": 434,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "41.78.170.178",
+    "port": 8040,
+    "type": "http",
+    "country": "TZ",
+    "score": 61.35,
+    "tier": "silver",
+    "latency": 696,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

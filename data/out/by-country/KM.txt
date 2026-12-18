@@ -1,2 +1,3 @@
-# YUEL · KM · 1 proxies · generated 2026-12-18T17:29:36 UTC
+# YUEL · KM · 2 proxies · generated 2026-12-18T21:28:16 UTC
 socks5://102.223.120.77:1080
+socks5://102.207.176.52:1080

@@ -4,10 +4,22 @@
     "port": 1080,
     "type": "socks4",
     "country": "NG",
-    "score": 63.25,
+    "score": 67.25,
     "tier": "silver",
-    "latency": 334,
-    "last_checked": "2026-12-18T17:23:17+00:00",
+    "latency": 288,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "155.93.96.210",
+    "port": 8080,
+    "type": "http",
+    "country": "NG",
+    "score": 65.9,
+    "tier": "silver",
+    "latency": 310,
+    "last_checked": "2026-12-18T21:21:23+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

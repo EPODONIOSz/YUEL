@@ -1,2 +1,3 @@
-# YUEL · HN · 1 proxies · generated 2026-12-18T17:29:36 UTC
+# YUEL · HN · 2 proxies · generated 2026-12-18T21:28:16 UTC
+http://45.170.34.154:999
 http://192.141.165.131:999

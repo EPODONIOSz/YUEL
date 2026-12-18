@@ -1,2 +1,2 @@
-# YUEL · unclassified · 1 proxies · generated 2026-12-18T17:29:36 UTC
-http://131.222.213.79:8080
+# YUEL · unclassified · 1 proxies · generated 2026-12-18T21:28:16 UTC
+http://185.222.30.155:31623

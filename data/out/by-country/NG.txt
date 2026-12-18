@@ -1,2 +1,3 @@
-# YUEL · NG · 1 proxies · generated 2026-12-18T17:29:36 UTC
+# YUEL · NG · 2 proxies · generated 2026-12-18T21:28:16 UTC
 socks4://102.36.231.77:1080
+http://155.93.96.210:8080

@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "193.181.35.199",
+    "port": 8118,
+    "type": "http",
+    "country": "SE",
+    "score": 83.32,
+    "tier": "gold",
+    "latency": 119,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "194.14.207.87",
+    "port": 80,
+    "type": "http",
+    "country": "SE",
+    "score": 44.29,
+    "tier": "bronze",
+    "latency": 4320,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

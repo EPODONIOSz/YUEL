@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "94.60.14.97",
+    "port": 3128,
+    "type": "http",
+    "country": "PT",
+    "score": 77.57,
+    "tier": "silver",
+    "latency": 199,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

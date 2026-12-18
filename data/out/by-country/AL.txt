@@ -1,2 +1,4 @@
-# YUEL · AL · 1 proxies · generated 2026-12-18T17:29:36 UTC
-socks4://80.78.74.66:65530
+# YUEL · AL · 3 proxies · generated 2026-12-18T21:28:16 UTC
+socks4://82.114.68.218:1080
+socks4://79.106.170.158:4145
+http://79.106.229.208:8989

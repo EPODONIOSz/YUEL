@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "62.162.197.140",
+    "port": 1080,
+    "type": "socks5",
+    "country": "MK",
+    "score": 81.81,
+    "tier": "gold",
+    "latency": 138,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "62.162.199.120",
+    "port": 1080,
+    "type": "socks5",
+    "country": "MK",
+    "score": 66.88,
+    "tier": "silver",
+    "latency": 296,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

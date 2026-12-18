@@ -1,3 +1,2 @@
-# YUEL · MM · 2 proxies · generated 2026-12-18T17:29:36 UTC
-http://103.233.207.34:8080
-http://203.81.81.226:8055
+# YUEL · MM · 1 proxies · generated 2026-12-18T21:28:16 UTC
+socks4://136.228.163.150:5678

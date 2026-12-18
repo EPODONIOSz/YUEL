@@ -4,22 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "GH",
-    "score": 69.0,
-    "tier": "silver",
-    "latency": 250,
-    "last_checked": "2026-12-18T17:23:17+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "102.204.144.59",
-    "port": 1080,
-    "type": "socks5",
-    "country": "GH",
-    "score": 60.33,
-    "tier": "silver",
-    "latency": 582,
-    "last_checked": "2026-12-18T17:23:17+00:00",
+    "score": 80.03,
+    "tier": "gold",
+    "latency": 165,
+    "last_checked": "2026-12-18T21:21:23+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "196.223.129.21",
+    "port": 80,
+    "type": "http",
+    "country": "ZA",
+    "score": 78.27,
+    "tier": "silver",
+    "latency": 248,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "160.226.220.30",
+    "port": 1080,
+    "type": "socks4",
+    "country": "ZA",
+    "score": 73.74,
+    "tier": "silver",
+    "latency": 231,
+    "last_checked": "2026-12-18T21:21:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
