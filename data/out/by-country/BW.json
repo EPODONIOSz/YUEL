@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "83.143.29.225",
+    "port": 80,
+    "type": "http",
+    "country": "BW",
+    "score": 63.48,
+    "tier": "silver",
+    "latency": 326,
+    "last_checked": "2026-12-18T05:49:22+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "129.205.244.185",
+    "port": 5678,
+    "type": "socks4",
+    "country": "BW",
+    "score": 63.46,
+    "tier": "silver",
+    "latency": 326,
+    "last_checked": "2026-12-18T05:49:22+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

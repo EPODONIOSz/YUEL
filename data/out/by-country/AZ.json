@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "85.132.42.228",
+    "port": 1080,
+    "type": "socks5",
+    "country": "AZ",
+    "score": 68.24,
+    "tier": "silver",
+    "latency": 579,
+    "last_checked": "2026-12-18T05:49:22+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.43.189.253",
+    "port": 3629,
+    "type": "socks4",
+    "country": "AZ",
+    "score": 65.66,
+    "tier": "silver",
+    "latency": 290,
+    "last_checked": "2026-12-18T05:49:22+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

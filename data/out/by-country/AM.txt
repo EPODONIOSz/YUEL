@@ -1,6 +1,2 @@
-# YUEL · AM · 5 proxies · generated 2026-12-18T00:18:32 UTC
+# YUEL · AM · 1 proxies · generated 2026-12-18T05:55:42 UTC
 socks5://178.160.199.30:1080
-socks4://185.215.53.193:3629
-socks4://37.186.66.36:3629
-socks4://130.193.123.34:5678
-socks4://81.16.9.222:3629
