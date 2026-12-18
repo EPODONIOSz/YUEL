@@ -4,10 +4,10 @@
 
   <g class="m-fade" style="animation-delay:0.10s">
   <circle cx="330" cy="188" r="95" fill="none" stroke="#645676" stroke-opacity="0.26" stroke-width="26"/>
-  <circle cx="330" cy="188" r="95" fill="none" stroke="#FC671F" stroke-width="26" stroke-dasharray="338.2 258.7" stroke-dashoffset="-0.0" transform="rotate(-90 330 188)"/>
-  <circle cx="330" cy="188" r="95" fill="none" stroke="#6574C9" stroke-width="26" stroke-dasharray="203.1 393.8" stroke-dashoffset="-342.2" transform="rotate(-90 330 188)"/>
-  <circle cx="330" cy="188" r="95" fill="none" stroke="#ED4A3B" stroke-width="26" stroke-dasharray="43.6 553.3" stroke-dashoffset="-549.3" transform="rotate(-90 330 188)"/>
-  <text x="330" y="186" font-size="44" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">2,721</text>
+  <circle cx="330" cy="188" r="95" fill="none" stroke="#FC671F" stroke-width="26" stroke-dasharray="351.3 245.6" stroke-dashoffset="-0.0" transform="rotate(-90 330 188)"/>
+  <circle cx="330" cy="188" r="95" fill="none" stroke="#6574C9" stroke-width="26" stroke-dasharray="192.9 404.0" stroke-dashoffset="-355.3" transform="rotate(-90 330 188)"/>
+  <circle cx="330" cy="188" r="95" fill="none" stroke="#ED4A3B" stroke-width="26" stroke-dasharray="40.7 556.2" stroke-dashoffset="-552.2" transform="rotate(-90 330 188)"/>
+  <text x="330" y="186" font-size="44" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle" fill="#F7F6F9">2,844</text>
   <text x="330" y="214" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" text-anchor="middle" fill="#CCC5D5">ALIVE</text>
   </g>
   <text x="560" y="96" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">PROTOCOL MIX — MEASURED BY REAL HANDSHAKE</text>
@@ -15,19 +15,19 @@
   <g class="m-fade" style="animation-delay:0.25s">
   <rect x="560" y="134" width="12" height="12" rx="4" fill="#FC671F"/>
   <text x="588" y="148" font-size="19" font-weight="700" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" letter-spacing="1.2" fill="#F7F6F9">HTTP</text>
-  <text x="588" y="172" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">1,560 · 57.3%</text>
+  <text x="588" y="172" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">1,693 · 59.5%</text>
   <line x1="560" y1="188" x2="1152" y2="188" stroke="#645676" stroke-opacity="0.325" stroke-width="1.2" stroke-linecap="round"/>
   </g>
   <g class="m-fade" style="animation-delay:0.39s">
   <rect x="560" y="190" width="12" height="12" rx="4" fill="#6574C9"/>
   <text x="588" y="204" font-size="19" font-weight="700" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" letter-spacing="1.2" fill="#F7F6F9">SOCKS5</text>
-  <text x="588" y="228" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">944 · 34.7%</text>
+  <text x="588" y="228" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">938 · 33.0%</text>
   <line x1="560" y1="244" x2="1152" y2="244" stroke="#645676" stroke-opacity="0.325" stroke-width="1.2" stroke-linecap="round"/>
   </g>
   <g class="m-fade" style="animation-delay:0.53s">
   <rect x="560" y="246" width="12" height="12" rx="4" fill="#ED4A3B"/>
   <text x="588" y="260" font-size="19" font-weight="700" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" letter-spacing="1.2" fill="#F7F6F9">SOCKS4</text>
-  <text x="588" y="284" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">217 · 8.0%</text>
+  <text x="588" y="284" font-size="11.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" fill="#CCC5D5">213 · 7.5%</text>
   <line x1="560" y1="300" x2="1152" y2="300" stroke="#645676" stroke-opacity="0.325" stroke-width="1.2" stroke-linecap="round"/>
   </g>
 </svg>
