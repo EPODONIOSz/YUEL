@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "AU",
-    "score": 80.46,
-    "tier": "gold",
-    "latency": 198,
-    "last_checked": "2026-12-18T11:59:58+00:00",
+    "score": 76.6,
+    "tier": "silver",
+    "latency": 188,
+    "last_checked": "2026-12-18T17:23:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "103.199.83.239",
+    "port": 8080,
+    "type": "http",
+    "country": "AU",
+    "score": 36.06,
+    "tier": "bronze",
+    "latency": 1478,
+    "last_checked": "2026-12-18T17:23:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

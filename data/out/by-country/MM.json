@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "103.233.207.34",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 49.71,
+    "tier": "bronze",
+    "latency": 1499,
+    "last_checked": "2026-12-18T17:23:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "203.81.81.226",
+    "port": 8055,
+    "type": "http",
+    "country": "MM",
+    "score": 36.48,
+    "tier": "bronze",
+    "latency": 1062,
+    "last_checked": "2026-12-18T17:23:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

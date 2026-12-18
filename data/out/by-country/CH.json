@@ -1,13 +1,25 @@
 [
   {
-    "ip": "165.225.66.43",
+    "ip": "165.225.66.42",
+    "port": 11589,
+    "type": "http",
+    "country": "CH",
+    "score": 33.89,
+    "tier": "bronze",
+    "latency": 2098,
+    "last_checked": "2026-12-18T17:23:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "165.225.66.42",
     "port": 11588,
     "type": "http",
     "country": "CH",
-    "score": 59.17,
-    "tier": "silver",
-    "latency": 913,
-    "last_checked": "2026-12-18T11:59:58+00:00",
+    "score": 33.61,
+    "tier": "bronze",
+    "latency": 2134,
+    "last_checked": "2026-12-18T17:23:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

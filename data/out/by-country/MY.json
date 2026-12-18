@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "MY",
-    "score": 70.6,
+    "score": 72.13,
     "tier": "silver",
-    "latency": 246,
-    "last_checked": "2026-12-18T11:59:58+00:00",
+    "latency": 220,
+    "last_checked": "2026-12-18T17:23:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "113.23.230.90",
+    "port": 8080,
+    "type": "http",
+    "country": "MY",
+    "score": 27.58,
+    "tier": "bronze",
+    "latency": 5543,
+    "last_checked": "2026-12-18T17:23:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,49 +1,25 @@
 [
   {
-    "ip": "109.224.22.36",
-    "port": 51372,
-    "type": "socks4",
-    "country": "IQ",
-    "score": 80.58,
-    "tier": "gold",
-    "latency": 196,
-    "last_checked": "2026-12-18T11:59:58+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "62.201.233.59",
-    "port": 4145,
-    "type": "socks4",
-    "country": "IQ",
-    "score": 78.25,
-    "tier": "silver",
-    "latency": 204,
-    "last_checked": "2026-12-18T11:59:58+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "185.135.69.34",
     "port": 80,
     "type": "http",
     "country": "IQ",
-    "score": 75.61,
+    "score": 72.33,
     "tier": "silver",
-    "latency": 257,
-    "last_checked": "2026-12-18T11:59:58+00:00",
+    "latency": 304,
+    "last_checked": "2026-12-18T17:23:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
   {
-    "ip": "159.255.164.163",
+    "ip": "31.7.86.35",
     "port": 1080,
     "type": "socks4",
     "country": "IQ",
-    "score": 71.35,
+    "score": 63.11,
     "tier": "silver",
-    "latency": 238,
-    "last_checked": "2026-12-18T11:59:58+00:00",
+    "latency": 340,
+    "last_checked": "2026-12-18T17:23:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

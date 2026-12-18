@@ -1,3 +1,4 @@
-# YUEL · PL · 2 proxies · generated 2026-12-18T12:06:25 UTC
-http://79.110.202.131:8081
+# YUEL · PL · 3 proxies · generated 2026-12-18T17:29:36 UTC
 http://83.168.74.163:8080
+http://79.110.202.131:8081
+socks4://77.65.50.118:34159

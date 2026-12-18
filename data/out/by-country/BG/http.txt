@@ -1,2 +1,5 @@
-# YUEL · BG · http · 1 proxies · generated 2026-12-18T12:06:25 UTC
+# YUEL · BG · http · 4 proxies · generated 2026-12-18T17:29:36 UTC
+http://93.123.16.101:80
 http://93.123.16.23:80
+http://213.169.52.101:8185
+http://93.123.16.69:80
