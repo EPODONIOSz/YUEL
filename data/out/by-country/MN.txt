@@ -1,0 +1,2 @@
+# YUEL · MN · 1 proxies · generated 2026-12-19T01:01:22 UTC
+socks4://49.0.156.20:32000

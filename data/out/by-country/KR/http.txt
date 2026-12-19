@@ -1,2 +1,2 @@
-# YUEL · KR · http · 1 proxies · generated 2026-12-18T21:28:16 UTC
-http://220.116.142.217:80
+# YUEL · KR · http · 1 proxies · generated 2026-12-19T01:01:22 UTC
+http://175.210.254.155:80

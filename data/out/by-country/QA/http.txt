@@ -1,2 +1,2 @@
-# YUEL · QA · http · 1 proxies · generated 2026-12-18T21:28:16 UTC
-http://176.202.183.113:8080
+# YUEL · QA · http · 1 proxies · generated 2026-12-19T01:01:22 UTC
+http://176.202.16.185:8080

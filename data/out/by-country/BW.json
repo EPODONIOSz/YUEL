@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "129.205.244.185",
+    "port": 5678,
+    "type": "socks4",
+    "country": "BW",
+    "score": 64.61,
+    "tier": "silver",
+    "latency": 328,
+    "last_checked": "2026-12-19T00:54:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

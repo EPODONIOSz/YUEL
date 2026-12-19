@@ -1,2 +1,2 @@
-# YUEL · TW · 1 proxies · generated 2026-12-18T21:28:16 UTC
-http://27.147.28.73:8080
+# YUEL · TW · 1 proxies · generated 2026-12-19T01:01:22 UTC
+http://182.155.254.159:80

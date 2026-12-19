@@ -1,4 +1,4 @@
-# YUEL · NP · http · 3 proxies · generated 2026-12-18T21:28:16 UTC
-http://43.245.93.193:53805
-http://139.5.75.83:8080
-http://43.245.95.178:53805
+# YUEL · NP · http · 3 proxies · generated 2026-12-19T01:01:22 UTC
+http://110.34.8.110:8080
+http://110.44.115.83:8080
+http://36.253.25.10:8181
