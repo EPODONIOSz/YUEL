@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "202.179.2.250",
+    "port": 8080,
+    "type": "http",
+    "country": "MN",
+    "score": 62.57,
+    "tier": "silver",
+    "latency": 736,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

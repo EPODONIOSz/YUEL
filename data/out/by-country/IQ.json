@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "IQ",
-    "score": 72.28,
+    "score": 77.94,
     "tier": "silver",
-    "latency": 306,
-    "last_checked": "2026-12-19T19:45:26+00:00",
+    "latency": 282,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "31.24.252.97",
+    "port": 8080,
+    "type": "http",
+    "country": "IQ",
+    "score": 70.16,
+    "tier": "silver",
+    "latency": 298,
+    "last_checked": "2026-12-19T22:49:58+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

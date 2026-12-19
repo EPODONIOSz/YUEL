@@ -1,13 +1,85 @@
 [
   {
+    "ip": "45.229.17.1",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 90.9,
+    "tier": "gold",
+    "latency": 124,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "177.234.211.175",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 90.68,
+    "tier": "gold",
+    "latency": 126,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "200.63.104.131",
+    "port": 8089,
+    "type": "http",
+    "country": "EC",
+    "score": 89.42,
+    "tier": "gold",
+    "latency": 150,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "181.224.175.240",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 62.18,
+    "tier": "silver",
+    "latency": 795,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
     "ip": "190.12.150.244",
     "port": 999,
     "type": "http",
     "country": "EC",
-    "score": 28.03,
+    "score": 38.19,
     "tier": "bronze",
-    "latency": 4822,
-    "last_checked": "2026-12-19T19:45:26+00:00",
+    "latency": 1496,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "45.4.202.146",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 32.37,
+    "tier": "bronze",
+    "latency": 2318,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "186.5.94.207",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 30.63,
+    "tier": "bronze",
+    "latency": 3240,
+    "last_checked": "2026-12-19T22:49:58+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

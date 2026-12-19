@@ -1,2 +1,2 @@
-# YUEL · CR · 1 proxies · generated 2026-12-19T19:52:19 UTC
-http://186.15.187.158:999
+# YUEL · CR · 1 proxies · generated 2026-12-19T22:57:47 UTC
+http://38.210.160.159:8080

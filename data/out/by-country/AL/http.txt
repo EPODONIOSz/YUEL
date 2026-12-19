@@ -1,2 +1,2 @@
-# YUEL · AL · http · 1 proxies · generated 2026-12-19T19:52:19 UTC
-http://84.22.42.41:8080
+# YUEL · AL · http · 1 proxies · generated 2026-12-19T22:57:47 UTC
+http://188.164.218.209:8080

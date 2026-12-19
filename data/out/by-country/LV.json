@@ -4,10 +4,10 @@
     "port": 443,
     "type": "socks5",
     "country": "LV",
-    "score": 83.03,
+    "score": 91.47,
     "tier": "gold",
-    "latency": 186,
-    "last_checked": "2026-12-19T19:45:26+00:00",
+    "latency": 154,
+    "last_checked": "2026-12-19T22:49:58+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 8080,
     "type": "socks5",
     "country": "LV",
-    "score": 76.23,
-    "tier": "silver",
-    "latency": 197,
-    "last_checked": "2026-12-19T19:45:26+00:00",
+    "score": 89.22,
+    "tier": "gold",
+    "latency": 152,
+    "last_checked": "2026-12-19T22:49:58+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

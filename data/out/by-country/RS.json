@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "212.200.223.89",
+    "port": 8080,
+    "type": "http",
+    "country": "RS",
+    "score": 85.11,
+    "tier": "gold",
+    "latency": 199,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "95.140.113.74",
+    "port": 6666,
+    "type": "http",
+    "country": "RS",
+    "score": 31.81,
+    "tier": "bronze",
+    "latency": 2620,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "104.238.232.210",
+    "port": 999,
+    "type": "http",
+    "country": "PR",
+    "score": 94.43,
+    "tier": "gold",
+    "latency": 86,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

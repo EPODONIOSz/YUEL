@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "200.125.44.242",
+    "port": 1080,
+    "type": "socks5",
+    "country": "UY",
+    "score": 83.77,
+    "tier": "gold",
+    "latency": 215,
+    "last_checked": "2026-12-19T22:49:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
