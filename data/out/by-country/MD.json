@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "46.55.3.113",
+    "port": 1080,
+    "type": "socks4",
+    "country": "MD",
+    "score": 81.4,
+    "tier": "gold",
+    "latency": 216,
+    "last_checked": "2026-12-19T16:05:12+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

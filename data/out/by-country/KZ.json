@@ -4,22 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 92.1,
+    "score": 88.37,
     "tier": "gold",
-    "latency": 145,
-    "last_checked": "2026-12-19T11:30:12+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "46.235.83.76",
-    "port": 1080,
-    "type": "socks5",
-    "country": "KZ",
-    "score": 73.35,
-    "tier": "silver",
-    "latency": 300,
-    "last_checked": "2026-12-19T11:30:12+00:00",
+    "latency": 134,
+    "last_checked": "2026-12-19T16:05:12+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

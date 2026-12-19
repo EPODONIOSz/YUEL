@@ -1,25 +1,13 @@
 [
   {
-    "ip": "102.0.37.16",
+    "ip": "102.0.22.222",
     "port": 1080,
     "type": "socks5",
     "country": "KE",
-    "score": 63.85,
+    "score": 61.09,
     "tier": "silver",
-    "latency": 345,
-    "last_checked": "2026-12-19T11:30:12+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "102.0.42.232",
-    "port": 8090,
-    "type": "http",
-    "country": "KE",
-    "score": 62.72,
-    "tier": "silver",
-    "latency": 439,
-    "last_checked": "2026-12-19T11:30:12+00:00",
+    "latency": 739,
+    "last_checked": "2026-12-19T16:05:12+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -28,34 +16,10 @@
     "port": 80,
     "type": "http",
     "country": "KE",
-    "score": 62.41,
-    "tier": "silver",
-    "latency": 487,
-    "last_checked": "2026-12-19T11:30:12+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "102.0.30.170",
-    "port": 8090,
-    "type": "http",
-    "country": "KE",
-    "score": 62.22,
-    "tier": "silver",
-    "latency": 521,
-    "last_checked": "2026-12-19T11:30:12+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "102.0.5.116",
-    "port": 1080,
-    "type": "socks4",
-    "country": "KE",
-    "score": 62.07,
-    "tier": "silver",
-    "latency": 545,
-    "last_checked": "2026-12-19T11:30:12+00:00",
+    "score": 33.82,
+    "tier": "bronze",
+    "latency": 2211,
+    "last_checked": "2026-12-19T16:05:12+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

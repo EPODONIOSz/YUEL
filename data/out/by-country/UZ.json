@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "89.104.102.209",
+    "port": 58080,
+    "type": "http",
+    "country": "UZ",
+    "score": 27.49,
+    "tier": "bronze",
+    "latency": 6668,
+    "last_checked": "2026-12-19T16:05:12+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

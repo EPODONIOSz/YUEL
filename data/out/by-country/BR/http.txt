@@ -1,5 +1,4 @@
-# YUEL · BR · http · 4 proxies · generated 2026-12-19T11:37:15 UTC
-http://45.71.15.1:9292
+# YUEL · BR · http · 3 proxies · generated 2026-12-19T16:12:40 UTC
 http://45.175.144.79:4080
-http://179.43.10.233:8874
-http://177.10.202.115:35452
+http://206.84.38.164:3128
+http://201.28.86.18:61804
