@@ -11,31 +11,31 @@
   <text x="48" y="101" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">COLLECTED</text>
   <rect x="250" y="86" width="700" height="22" rx="11" fill="#645676" fill-opacity="0.29250000000000004"/>
   <rect  x="250" y="86" width="700.0" height="22" rx="11" fill="#6574C9" fill-opacity="0.85"/>
-  <text x="978" y="103" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">77,548</text>
+  <text x="978" y="103" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">81,627</text>
   <text x="978" y="122" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">100.0% OF COLLECTED</text>
   </g>
   <g class="m-fade" style="animation-delay:0.22s">
   <text x="48" y="157" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">UNIQUE</text>
   <rect x="250" y="142" width="700" height="22" rx="11" fill="#645676" fill-opacity="0.29250000000000004"/>
-  <rect  x="250" y="142" width="544.6" height="22" rx="11" fill="#6574C9" fill-opacity="0.77"/>
-  <text x="978" y="159" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">60,327</text>
-  <text x="978" y="178" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">77.8% OF COLLECTED</text>
+  <rect  x="250" y="142" width="528.5" height="22" rx="11" fill="#6574C9" fill-opacity="0.77"/>
+  <text x="978" y="159" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">61,632</text>
+  <text x="978" y="178" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">75.5% OF COLLECTED</text>
   </g>
   <g class="m-fade" style="animation-delay:0.36s">
   <text x="48" y="213" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">HANDSHAKE-TESTED</text>
   <rect x="250" y="198" width="700" height="22" rx="11" fill="#645676" fill-opacity="0.29250000000000004"/>
-  <rect  x="250" y="198" width="399.5" height="22" rx="11" fill="#6574C9" fill-opacity="0.69"/>
-  <text x="978" y="215" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">44,254</text>
-  <text x="978" y="234" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">57.1% OF COLLECTED</text>
+  <rect  x="250" y="198" width="383.1" height="22" rx="11" fill="#6574C9" fill-opacity="0.69"/>
+  <text x="978" y="215" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#F7F6F9">44,675</text>
+  <text x="978" y="234" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">54.7% OF COLLECTED</text>
   </g>
   <g class="m-fade" style="animation-delay:0.50s">
   <text x="48" y="269" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">ALIVE</text>
   <rect x="250" y="254" width="700" height="22" rx="11" fill="#645676" fill-opacity="0.29250000000000004"/>
-  <rect class="m-grow" style="animation-delay:0.72s" x="250" y="254" width="24.0" height="22" rx="11" fill="url(#brand-dark)" fill-opacity="1.00"/>
-  <text class="m-beat" x="978" y="271" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="url(#brand-dark)">2,655</text>
-  <text x="978" y="290" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">3.4% OF COLLECTED</text>
+  <rect class="m-grow" style="animation-delay:0.72s" x="250" y="254" width="22.3" height="22" rx="11" fill="url(#brand-dark)" fill-opacity="1.00"/>
+  <text class="m-beat" x="978" y="271" font-size="20" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="url(#brand-dark)">2,599</text>
+  <text x="978" y="290" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#CCC5D5">3.2% OF COLLECTED</text>
   </g>
   <g class="m-fade" style="animation-delay:0.70s">
-  <text x="48" y="314" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#FC671F">2,655 OF 44,254 TESTED SURVIVE — 6.0% END-TO-END</text>
+  <text x="48" y="314" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#FC671F">2,599 OF 44,675 TESTED SURVIVE — 5.8% END-TO-END</text>
   </g>
 </svg>
