@@ -1,13 +1,13 @@
 [
   {
-    "ip": "182.155.254.159",
-    "port": 80,
+    "ip": "122.116.125.115",
+    "port": 8888,
     "type": "http",
     "country": "TW",
-    "score": 85.86,
+    "score": 85.19,
     "tier": "gold",
-    "latency": 162,
-    "last_checked": "2026-12-19T00:54:03+00:00",
+    "latency": 172,
+    "last_checked": "2026-12-19T05:59:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

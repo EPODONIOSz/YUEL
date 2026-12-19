@@ -1,2 +1,0 @@
-# YUEL · LU · socks5 · 1 proxies · generated 2026-12-19T01:01:22 UTC
-socks5://202.78.167.58:9050

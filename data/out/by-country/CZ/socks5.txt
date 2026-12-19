@@ -1,2 +1,0 @@
-# YUEL · CZ · socks5 · 1 proxies · generated 2026-12-19T01:01:22 UTC
-socks5://31.192.68.194:1080

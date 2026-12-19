@@ -1,0 +1,2 @@
+# YUEL · MD · socks4 · 1 proxies · generated 2026-12-19T06:08:06 UTC
+socks4://46.55.3.113:1080

@@ -1,2 +1,2 @@
-# YUEL · RO · socks5 · 1 proxies · generated 2026-12-19T01:01:22 UTC
-socks5://86.122.55.7:1080
+# YUEL · RO · socks5 · 1 proxies · generated 2026-12-19T06:08:06 UTC
+socks5://89.121.205.186:1080

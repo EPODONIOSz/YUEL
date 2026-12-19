@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "218.100.23.130",
+    "port": 8080,
+    "type": "http",
+    "country": "NZ",
+    "score": 82.34,
+    "tier": "gold",
+    "latency": 193,
+    "last_checked": "2026-12-19T05:59:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

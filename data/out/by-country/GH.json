@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "196.29.231.1",
+    "port": 4145,
+    "type": "socks4",
+    "country": "GH",
+    "score": 62.62,
+    "tier": "silver",
+    "latency": 339,
+    "last_checked": "2026-12-19T05:59:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,3 +1,0 @@
-# YUEL · HR · http · 2 proxies · generated 2026-12-19T01:01:22 UTC
-http://178.254.186.1:6666
-http://188.129.8.242:81

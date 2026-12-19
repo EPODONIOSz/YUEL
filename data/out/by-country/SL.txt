@@ -1,2 +1,2 @@
-# YUEL · SL · 1 proxies · generated 2026-12-19T01:01:22 UTC
+# YUEL · SL · 1 proxies · generated 2026-12-19T06:08:06 UTC
 http://102.223.154.177:8080
