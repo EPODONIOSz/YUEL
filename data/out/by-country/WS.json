@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "202.87.210.20",
+    "port": 57833,
+    "type": "socks4",
+    "country": "WS",
+    "score": 70.45,
+    "tier": "silver",
+    "latency": 244,
+    "last_checked": "2026-12-19T19:45:26+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

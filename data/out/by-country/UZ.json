@@ -1,13 +1,13 @@
 [
   {
-    "ip": "89.104.102.209",
-    "port": 58080,
+    "ip": "195.158.8.123",
+    "port": 3128,
     "type": "http",
     "country": "UZ",
-    "score": 27.49,
-    "tier": "bronze",
-    "latency": 6668,
-    "last_checked": "2026-12-19T16:05:12+00:00",
+    "score": 57.51,
+    "tier": "silver",
+    "latency": 718,
+    "last_checked": "2026-12-19T19:45:26+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

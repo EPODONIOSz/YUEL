@@ -1,2 +1,2 @@
-# YUEL · AF · 1 proxies · generated 2026-12-19T16:12:40 UTC
-socks5://103.96.233.10:1080
+# YUEL · AF · 1 proxies · generated 2026-12-19T19:52:19 UTC
+socks5://125.213.206.74:1080

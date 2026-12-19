@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "185.193.25.181",
+    "port": 9050,
+    "type": "socks5",
+    "country": "LT",
+    "score": 59.84,
+    "tier": "silver",
+    "latency": 534,
+    "last_checked": "2026-12-19T19:45:26+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "84.55.46.85",
+    "port": 8080,
+    "type": "http",
+    "country": "LT",
+    "score": 31.15,
+    "tier": "bronze",
+    "latency": 2882,
+    "last_checked": "2026-12-19T19:45:26+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

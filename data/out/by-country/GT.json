@@ -4,22 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "GT",
-    "score": 97.44,
+    "score": 92.45,
     "tier": "gold",
-    "latency": 54,
-    "last_checked": "2026-12-19T16:05:12+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "200.119.141.114",
-    "port": 999,
-    "type": "http",
-    "country": "GT",
-    "score": 84.53,
-    "tier": "gold",
-    "latency": 171,
-    "last_checked": "2026-12-19T16:05:12+00:00",
+    "latency": 86,
+    "last_checked": "2026-12-19T19:45:26+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

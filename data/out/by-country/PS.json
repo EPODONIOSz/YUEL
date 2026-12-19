@@ -1,13 +1,13 @@
 [
   {
-    "ip": "82.213.29.53",
-    "port": 19000,
-    "type": "http",
+    "ip": "213.6.193.90",
+    "port": 1080,
+    "type": "socks5",
     "country": "PS",
-    "score": 88.59,
+    "score": 81.82,
     "tier": "gold",
-    "latency": 129,
-    "last_checked": "2026-12-19T16:05:12+00:00",
+    "latency": 194,
+    "last_checked": "2026-12-19T19:45:26+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

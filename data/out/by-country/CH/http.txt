@@ -1,3 +1,5 @@
-# YUEL · CH · http · 2 proxies · generated 2026-12-19T16:12:40 UTC
+# YUEL · CH · http · 4 proxies · generated 2026-12-19T19:52:19 UTC
 http://165.225.66.43:11588
 http://165.225.66.42:11589
+http://165.225.66.40:11588
+http://165.225.66.38:11588
