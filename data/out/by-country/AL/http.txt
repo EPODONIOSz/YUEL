@@ -1,3 +1,0 @@
-# YUEL · AL · http · 2 proxies · generated 2026-12-19T06:08:06 UTC
-http://79.106.165.246:8989
-http://188.164.218.209:8080

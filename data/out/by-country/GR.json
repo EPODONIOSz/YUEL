@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "81.31.228.10",
+    "port": 1090,
+    "type": "http",
+    "country": "GR",
+    "score": 27.43,
+    "tier": "bronze",
+    "latency": 6446,
+    "last_checked": "2026-12-19T11:30:12+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

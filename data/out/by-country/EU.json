@@ -4,10 +4,10 @@
     "port": 5678,
     "type": "socks4",
     "country": "EU",
-    "score": 81.99,
+    "score": 88.9,
     "tier": "gold",
-    "latency": 196,
-    "last_checked": "2026-12-19T05:59:57+00:00",
+    "latency": 161,
+    "last_checked": "2026-12-19T11:30:12+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

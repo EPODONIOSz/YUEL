@@ -1,5 +1,4 @@
-# YUEL · SN · 4 proxies · generated 2026-12-19T06:08:06 UTC
-http://196.1.93.10:80
-http://196.1.93.16:80
+# YUEL · SN · 3 proxies · generated 2026-12-19T11:37:15 UTC
 http://196.1.97.198:80
 http://154.65.39.8:80
+http://196.1.93.10:80

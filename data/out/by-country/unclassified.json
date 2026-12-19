@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "ip": "195.5.168.131",
+    "port": 8080,
+    "type": "http",
+    "country": "unclassified",
+    "score": 71.44,
+    "tier": "silver",
+    "latency": 247,
+    "last_checked": "2026-12-19T11:30:12+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

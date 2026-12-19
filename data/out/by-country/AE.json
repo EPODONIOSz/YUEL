@@ -4,22 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "AE",
-    "score": 91.0,
+    "score": 92.49,
     "tier": "gold",
-    "latency": 151,
-    "last_checked": "2026-12-19T05:59:57+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "91.73.223.206",
-    "port": 1080,
-    "type": "socks5",
-    "country": "AE",
-    "score": 30.96,
-    "tier": "bronze",
-    "latency": 3608,
-    "last_checked": "2026-12-19T05:59:57+00:00",
+    "latency": 153,
+    "last_checked": "2026-12-19T11:30:12+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
