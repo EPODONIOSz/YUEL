@@ -1,13 +1,13 @@
 [
   {
-    "ip": "213.169.33.12",
-    "port": 8001,
+    "ip": "88.87.6.135",
+    "port": 3030,
     "type": "http",
     "country": "BG",
-    "score": 27.62,
+    "score": 36.15,
     "tier": "bronze",
-    "latency": 6638,
-    "last_checked": "2026-12-20T01:44:46+00:00",
+    "latency": 1866,
+    "last_checked": "2026-12-20T07:37:14+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

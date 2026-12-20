@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "185.43.189.253",
+    "port": 3629,
+    "type": "socks4",
+    "country": "AZ",
+    "score": 71.18,
+    "tier": "silver",
+    "latency": 235,
+    "last_checked": "2026-12-20T07:37:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.129.0.78",
+    "port": 8080,
+    "type": "http",
+    "country": "AZ",
+    "score": 28.2,
+    "tier": "bronze",
+    "latency": 4918,
+    "last_checked": "2026-12-20T07:37:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

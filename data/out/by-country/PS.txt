@@ -1,2 +1,4 @@
-# YUEL · PS · 1 proxies · generated 2026-12-20T01:52:28 UTC
+# YUEL · PS · 3 proxies · generated 2026-12-20T07:44:34 UTC
+socks5://213.6.193.90:1080
+socks4://213.6.181.70:1080
 socks5://213.6.193.82:1080

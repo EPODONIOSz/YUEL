@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "197.157.194.10",
+    "port": 1080,
+    "type": "socks4",
+    "country": "BI",
+    "score": 62.24,
+    "tier": "silver",
+    "latency": 304,
+    "last_checked": "2026-12-20T07:37:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "197.157.192.168",
+    "port": 1080,
+    "type": "socks4",
+    "country": "BI",
+    "score": 61.26,
+    "tier": "silver",
+    "latency": 316,
+    "last_checked": "2026-12-20T07:37:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

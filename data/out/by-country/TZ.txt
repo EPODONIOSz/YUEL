@@ -1,3 +1,2 @@
-# YUEL · TZ · 2 proxies · generated 2026-12-20T01:52:28 UTC
+# YUEL · TZ · 1 proxies · generated 2026-12-20T07:44:34 UTC
 http://154.0.157.196:8080
-http://41.220.138.55:8080
