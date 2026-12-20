@@ -1,13 +1,25 @@
 [
   {
-    "ip": "122.116.125.115",
-    "port": 8888,
+    "ip": "182.155.254.159",
+    "port": 80,
     "type": "http",
     "country": "TW",
-    "score": 86.78,
+    "score": 80.83,
     "tier": "gold",
-    "latency": 182,
-    "last_checked": "2026-12-19T22:49:58+00:00",
+    "latency": 201,
+    "last_checked": "2026-12-20T01:44:46+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "210.61.216.63",
+    "port": 60808,
+    "type": "http",
+    "country": "TW",
+    "score": 78.28,
+    "tier": "silver",
+    "latency": 251,
+    "last_checked": "2026-12-20T01:44:46+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

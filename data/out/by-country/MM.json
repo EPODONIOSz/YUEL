@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "103.233.207.34",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 47.59,
+    "tier": "bronze",
+    "latency": 2442,
+    "last_checked": "2026-12-20T01:44:46+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

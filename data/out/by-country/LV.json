@@ -4,22 +4,10 @@
     "port": 443,
     "type": "socks5",
     "country": "LV",
-    "score": 91.47,
+    "score": 90.0,
     "tier": "gold",
-    "latency": 154,
-    "last_checked": "2026-12-19T22:49:58+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "195.13.182.211",
-    "port": 8080,
-    "type": "socks5",
-    "country": "LV",
-    "score": 89.22,
-    "tier": "gold",
-    "latency": 152,
-    "last_checked": "2026-12-19T22:49:58+00:00",
+    "latency": 134,
+    "last_checked": "2026-12-20T01:44:46+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

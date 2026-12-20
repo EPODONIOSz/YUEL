@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "213.6.193.82",
+    "port": 1080,
+    "type": "socks5",
+    "country": "PS",
+    "score": 86.77,
+    "tier": "gold",
+    "latency": 139,
+    "last_checked": "2026-12-20T01:44:46+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

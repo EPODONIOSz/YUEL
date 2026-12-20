@@ -1,3 +1,2 @@
-# YUEL · RS · http · 2 proxies · generated 2026-12-19T22:57:47 UTC
+# YUEL · RS · http · 1 proxies · generated 2026-12-20T01:52:28 UTC
 http://212.200.223.89:8080
-http://95.140.113.74:6666

@@ -1,2 +1,3 @@
-# YUEL · TW · 1 proxies · generated 2026-12-19T22:57:47 UTC
-http://122.116.125.115:8888
+# YUEL · TW · 2 proxies · generated 2026-12-20T01:52:28 UTC
+http://182.155.254.159:80
+http://210.61.216.63:60808
