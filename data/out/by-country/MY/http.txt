@@ -1,7 +1,2 @@
-# YUEL · MY · http · 6 proxies · generated 2026-12-20T14:14:58 UTC
-http://175.138.92.182:8080
+# YUEL · MY · http · 1 proxies · generated 2026-12-20T19:01:27 UTC
 http://175.138.231.145:80
-http://175.138.75.83:8080
-http://219.93.101.62:80
-http://219.93.101.60:80
-http://219.93.101.63:80

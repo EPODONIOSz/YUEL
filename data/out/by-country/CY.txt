@@ -1,3 +1,0 @@
-# YUEL · CY · 2 proxies · generated 2026-12-20T14:14:58 UTC
-http://141.136.42.164:80
-http://93.127.163.52:80

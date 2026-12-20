@@ -1,2 +1,4 @@
-# YUEL · MG · 1 proxies · generated 2026-12-20T14:14:58 UTC
+# YUEL · MG · 3 proxies · generated 2026-12-20T19:01:27 UTC
 socks4://102.18.59.225:1080
+socks5://102.17.234.216:1080
+socks5://102.17.10.186:1080

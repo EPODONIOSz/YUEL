@@ -1,0 +1,2 @@
+# YUEL · LT · 1 proxies · generated 2026-12-20T19:01:27 UTC
+socks4://93.93.61.153:1080

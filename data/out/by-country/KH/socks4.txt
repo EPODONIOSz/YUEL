@@ -1,3 +1,2 @@
-# YUEL · KH · socks4 · 2 proxies · generated 2026-12-20T14:14:58 UTC
-socks4://203.189.136.174:1080
-socks4://202.84.76.190:5678
+# YUEL · KH · socks4 · 1 proxies · generated 2026-12-20T19:01:27 UTC
+socks4://96.9.77.71:51080
