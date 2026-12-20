@@ -6,7 +6,7 @@
   <image x="24" y="24" width="48" height="36" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAMAAAB2Mu6sAAAA0lBMVEVHcEyaJjMTK16PGSSdJjQRKFmYIi4TLmAULmKUHiqYIS0VMmgQKFmRHCYXM2eaJDGZJDCkLTuLLi6gKTcXLl3///8YN3gcP4MaOn2xICyuGycUL2gfQ4i3KDa5LDumGSW0JDEiR4yeHioVM3KhJzX5+PitKTfCxMcbPHQPJVXNbnf29PRieajV1dWGExy4SlS5O0ZNaJ1IY5bt19hRb6XY3ul3jrg0UYzBUlzdpauOFSDks7fDWGGWp8bYkpjIXWehss42SG/m6vHT09OeqsKVRUuZOLYbAAAAFXRSTlMAIyPK1dVvwqq0wl1y5uadVbsLoQs9WUVZAAAA2klEQVQY063R2XaCMBSF4cOY4NiqRFCpKCgQUMBZO9g6vP8rmQAtulYv/e7y73MXAEFtV2RZ1prqi9CCnKBK8Oq604w7ZuqSpmmV+uEwB/eNsxjbtk2Tr0OmGIrOF9PsMcVwn/POB8uKj5TSXfKXWR9eId6Hem6yfP+iH3GS7Oh+6cFsov8j9OD8xGH9vVmli1W0+fTWv0enyw8sRtyA6TLbNIqidEucAPy73DU4QojTz4aHTnjPBhYNnz+NsmeD7zQQxhg1+qUgQICqYvE7HbFaw0hRFIRrItwAgIMuSTrAA+kAAAAASUVORK5CYII="/>
   <text x="86" y="46" font-size="17" font-weight="700" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#080806">Netherlands</text>
   <text x="86" y="66" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#545242">NL</text>
-  <text x="24" y="112" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#080806">29</text>
+  <text x="24" y="112" font-size="40" font-weight="800" font-family="Space Grotesk, Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#080806">28</text>
   <text x="87.6" y="112" font-size="10.5" font-weight="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="2.4" fill="#545242">ALIVE</text>
   <rect x="24" y="122" width="28" height="3" rx="1.5" fill="url(#brand-light)" opacity="0.35"/>
 </svg>
