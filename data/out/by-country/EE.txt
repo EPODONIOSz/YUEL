@@ -1,0 +1,2 @@
+# YUEL · EE · 1 proxies · generated 2026-12-20T14:14:58 UTC
+socks4://185.157.111.3:5678

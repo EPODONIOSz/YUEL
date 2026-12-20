@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.213.91.24",
+    "port": 9100,
+    "type": "socks5",
+    "country": "AI",
+    "score": 77.3,
+    "tier": "silver",
+    "latency": 219,
+    "last_checked": "2026-12-20T14:06:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,2 +1,2 @@
-# YUEL · GE · 1 proxies · generated 2026-12-20T07:44:34 UTC
-http://2.27.29.96:3128
+# YUEL · GE · 1 proxies · generated 2026-12-20T14:14:58 UTC
+socks4://149.3.104.46:1080

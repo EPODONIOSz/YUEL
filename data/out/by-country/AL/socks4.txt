@@ -1,0 +1,2 @@
+# YUEL · AL · socks4 · 1 proxies · generated 2026-12-20T14:14:58 UTC
+socks4://82.114.68.218:1080

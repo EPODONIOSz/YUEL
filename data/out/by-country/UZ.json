@@ -4,10 +4,22 @@
     "port": 3128,
     "type": "http",
     "country": "UZ",
-    "score": 57.51,
+    "score": 75.56,
     "tier": "silver",
-    "latency": 643,
-    "last_checked": "2026-12-20T07:37:14+00:00",
+    "latency": 327,
+    "last_checked": "2026-12-20T14:06:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "89.104.102.209",
+    "port": 58080,
+    "type": "http",
+    "country": "UZ",
+    "score": 69.54,
+    "tier": "silver",
+    "latency": 311,
+    "last_checked": "2026-12-20T14:06:25+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

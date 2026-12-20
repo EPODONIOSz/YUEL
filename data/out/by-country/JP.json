@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "116.80.49.152",
+    "port": 6000,
+    "type": "http",
+    "country": "JP",
+    "score": 86.79,
+    "tier": "gold",
+    "latency": 161,
+    "last_checked": "2026-12-20T14:06:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "160.248.7.177",
+    "port": 80,
+    "type": "http",
+    "country": "JP",
+    "score": 86.67,
+    "tier": "gold",
+    "latency": 162,
+    "last_checked": "2026-12-20T14:06:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

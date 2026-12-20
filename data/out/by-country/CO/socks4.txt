@@ -1,2 +1,3 @@
-# YUEL · CO · socks4 · 1 proxies · generated 2026-12-20T07:44:34 UTC
+# YUEL · CO · socks4 · 2 proxies · generated 2026-12-20T14:14:58 UTC
+socks4://181.143.31.242:1080
 socks4://181.236.221.138:4145

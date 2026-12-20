@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "41.216.57.75",
+    "port": 8080,
+    "type": "http",
+    "country": "BJ",
+    "score": 32.71,
+    "tier": "bronze",
+    "latency": 2866,
+    "last_checked": "2026-12-20T14:06:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
