@@ -1,3 +1,4 @@
-# YUEL · PL · http · 2 proxies · generated 2026-12-20T19:01:27 UTC
-http://83.168.74.163:8080
+# YUEL · PL · http · 3 proxies · generated 2026-12-20T22:22:35 UTC
 http://79.110.202.131:8081
+http://83.168.74.163:8080
+http://80.51.61.1:8080

@@ -1,3 +1,2 @@
-# YUEL · NL · http · 2 proxies · generated 2026-12-20T19:01:27 UTC
+# YUEL · NL · http · 1 proxies · generated 2026-12-20T22:22:35 UTC
 http://185.218.204.146:80
-http://62.84.245.79:80

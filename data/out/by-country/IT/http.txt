@@ -1,0 +1,3 @@
+# YUEL · IT · http · 2 proxies · generated 2026-12-20T22:22:35 UTC
+http://93.55.126.190:8080
+http://77.242.177.57:3128

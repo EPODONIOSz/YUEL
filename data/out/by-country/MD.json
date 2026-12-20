@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "77.89.198.166",
+    "port": 1080,
+    "type": "socks5",
+    "country": "MD",
+    "score": 75.37,
+    "tier": "silver",
+    "latency": 234,
+    "last_checked": "2026-12-20T22:10:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "89.28.81.217",
+    "port": 8443,
+    "type": "http",
+    "country": "MD",
+    "score": 30.02,
+    "tier": "bronze",
+    "latency": 4092,
+    "last_checked": "2026-12-20T22:10:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
