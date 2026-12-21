@@ -1,13 +1,13 @@
 [
   {
-    "ip": "213.6.181.70",
+    "ip": "213.6.193.90",
     "port": 1080,
-    "type": "socks4",
+    "type": "socks5",
     "country": "PS",
-    "score": 88.81,
+    "score": 88.61,
     "tier": "gold",
-    "latency": 154,
-    "last_checked": "2026-12-21T17:35:28+00:00",
+    "latency": 141,
+    "last_checked": "2026-12-21T23:52:25+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 4145,
     "type": "socks4",
     "country": "PS",
-    "score": 85.38,
+    "score": 88.49,
     "tier": "gold",
-    "latency": 156,
-    "last_checked": "2026-12-21T17:35:28+00:00",
+    "latency": 142,
+    "last_checked": "2026-12-21T23:52:25+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

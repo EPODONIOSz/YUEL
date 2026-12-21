@@ -1,3 +1,4 @@
-# YUEL · PK · http · 2 proxies · generated 2026-12-21T17:42:03 UTC
-http://103.79.16.44:50009
-http://110.93.244.217:8080
+# YUEL · PK · http · 3 proxies · generated 2026-12-21T23:59:34 UTC
+http://103.103.42.89:8080
+http://160.187.127.151:3128
+http://119.73.109.210:8080

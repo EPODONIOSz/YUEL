@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "188.129.8.242",
+    "port": 81,
+    "type": "http",
+    "country": "HR",
+    "score": 46.84,
+    "tier": "bronze",
+    "latency": 2538,
+    "last_checked": "2026-12-21T23:52:25+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

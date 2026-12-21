@@ -1,0 +1,2 @@
+# YUEL · IQ · socks4 · 1 proxies · generated 2026-12-21T23:59:34 UTC
+socks4://109.224.22.34:51372
