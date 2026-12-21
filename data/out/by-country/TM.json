@@ -4,10 +4,10 @@
     "port": 1080,
     "type": "socks5",
     "country": "TM",
-    "score": 28.15,
+    "score": 28.66,
     "tier": "bronze",
-    "latency": 5070,
-    "last_checked": "2026-12-21T01:32:02+00:00",
+    "latency": 4603,
+    "last_checked": "2026-12-21T07:44:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

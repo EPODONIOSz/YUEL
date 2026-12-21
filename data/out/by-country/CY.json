@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "CY",
-    "score": 91.08,
+    "score": 91.3,
     "tier": "gold",
-    "latency": 103,
-    "last_checked": "2026-12-21T01:32:02+00:00",
+    "latency": 115,
+    "last_checked": "2026-12-21T07:44:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 80,
     "type": "http",
     "country": "CY",
-    "score": 90.86,
+    "score": 90.13,
     "tier": "gold",
-    "latency": 105,
-    "last_checked": "2026-12-21T01:32:02+00:00",
+    "latency": 123,
+    "last_checked": "2026-12-21T07:44:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

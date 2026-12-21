@@ -1,13 +1,13 @@
 [
   {
-    "ip": "185.196.182.29",
-    "port": 8080,
+    "ip": "217.24.245.58",
+    "port": 8079,
     "type": "http",
     "country": "AL",
-    "score": 77.46,
-    "tier": "silver",
-    "latency": 182,
-    "last_checked": "2026-12-21T01:32:02+00:00",
+    "score": 28.0,
+    "tier": "bronze",
+    "latency": 4889,
+    "last_checked": "2026-12-21T07:44:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

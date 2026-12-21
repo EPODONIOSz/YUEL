@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "203.23.238.21",
+    "port": 80,
+    "type": "http",
+    "country": "AU",
+    "score": 82.57,
+    "tier": "gold",
+    "latency": 173,
+    "last_checked": "2026-12-21T07:44:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

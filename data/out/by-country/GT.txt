@@ -1,3 +1,2 @@
-# YUEL · GT · 2 proxies · generated 2026-12-21T01:42:03 UTC
-http://168.234.75.168:80
-http://138.118.107.29:999
+# YUEL · GT · 1 proxies · generated 2026-12-21T07:53:44 UTC
+socks4://181.189.132.74:5678

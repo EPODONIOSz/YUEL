@@ -1,25 +1,13 @@
 [
   {
-    "ip": "80.98.239.126",
-    "port": 1080,
-    "type": "socks5",
-    "country": "HU",
-    "score": 79.25,
-    "tier": "silver",
-    "latency": 168,
-    "last_checked": "2026-12-21T01:32:02+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "178.48.13.177",
-    "port": 80,
+    "ip": "91.82.46.156",
+    "port": 56665,
     "type": "socks4",
     "country": "HU",
-    "score": 75.08,
-    "tier": "silver",
-    "latency": 206,
-    "last_checked": "2026-12-21T01:32:02+00:00",
+    "score": 84.1,
+    "tier": "gold",
+    "latency": 183,
+    "last_checked": "2026-12-21T07:44:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

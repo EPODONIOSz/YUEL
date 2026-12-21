@@ -1,2 +1,2 @@
-# YUEL · DO · http · 1 proxies · generated 2026-12-21T01:42:03 UTC
-http://45.153.165.86:999
+# YUEL · DO · http · 1 proxies · generated 2026-12-21T07:53:44 UTC
+http://38.156.238.96:999
