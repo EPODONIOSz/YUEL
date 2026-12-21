@@ -1,2 +1,0 @@
-# YUEL · AZ · 1 proxies · generated 2026-12-20T22:22:35 UTC
-socks4://185.43.189.253:3629

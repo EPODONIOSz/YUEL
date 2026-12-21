@@ -1,13 +1,13 @@
 [
   {
-    "ip": "150.140.148.235",
-    "port": 80,
+    "ip": "81.31.228.10",
+    "port": 1090,
     "type": "http",
     "country": "GR",
-    "score": 46.58,
+    "score": 42.71,
     "tier": "bronze",
-    "latency": 2590,
-    "last_checked": "2026-12-20T22:10:39+00:00",
+    "latency": 1246,
+    "last_checked": "2026-12-21T01:32:02+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

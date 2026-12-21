@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "160.155.90.26",
+    "port": 1080,
+    "type": "socks4",
+    "country": "CI",
+    "score": 68.22,
+    "tier": "silver",
+    "latency": 265,
+    "last_checked": "2026-12-21T01:32:02+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

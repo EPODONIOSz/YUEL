@@ -1,2 +1,2 @@
-# YUEL · GR · http · 1 proxies · generated 2026-12-20T22:22:35 UTC
-http://150.140.148.235:80
+# YUEL · GR · http · 1 proxies · generated 2026-12-21T01:42:03 UTC
+http://81.31.228.10:1090
