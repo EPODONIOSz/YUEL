@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 91.88,
+    "score": 90.51,
     "tier": "gold",
-    "latency": 114,
-    "last_checked": "2026-12-21T07:44:57+00:00",
+    "latency": 115,
+    "last_checked": "2026-12-21T17:35:28+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 1080,
     "type": "socks4",
     "country": "KZ",
-    "score": 67.93,
+    "score": 77.26,
     "tier": "silver",
-    "latency": 270,
-    "last_checked": "2026-12-21T07:44:57+00:00",
+    "latency": 254,
+    "last_checked": "2026-12-21T17:35:28+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

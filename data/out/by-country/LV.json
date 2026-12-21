@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "77.38.244.214",
+    "port": 80,
+    "type": "http",
+    "country": "LV",
+    "score": 83.22,
+    "tier": "gold",
+    "latency": 172,
+    "last_checked": "2026-12-21T17:35:28+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

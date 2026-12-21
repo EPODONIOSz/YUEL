@@ -1,13 +1,13 @@
 [
   {
-    "ip": "202.21.101.37",
-    "port": 8088,
-    "type": "http",
+    "ip": "49.0.156.20",
+    "port": 32000,
+    "type": "socks4",
     "country": "MN",
-    "score": 39.51,
-    "tier": "bronze",
-    "latency": 1024,
-    "last_checked": "2026-12-21T07:44:57+00:00",
+    "score": 68.72,
+    "tier": "silver",
+    "latency": 282,
+    "last_checked": "2026-12-21T17:35:28+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,2 @@
+# YUEL · CA · socks4 · 1 proxies · generated 2026-12-21T17:42:03 UTC
+socks4://50.67.100.178:8080
