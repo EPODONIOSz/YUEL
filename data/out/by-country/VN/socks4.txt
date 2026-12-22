@@ -1,3 +1,5 @@
-# YUEL · VN · socks4 · 2 proxies · generated 2026-12-22T13:18:15 UTC
-socks4://116.97.117.27:4153
-socks4://14.241.182.44:5678
+# YUEL · VN · socks4 · 4 proxies · generated 2026-12-22T20:01:42 UTC
+socks4://116.100.219.59:1080
+socks4://14.0.20.102:1080
+socks4://14.0.16.195:1080
+socks4://171.243.26.242:25522

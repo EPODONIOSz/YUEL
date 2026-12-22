@@ -1,0 +1,2 @@
+# YUEL · KG · socks5 · 1 proxies · generated 2026-12-22T20:01:42 UTC
+socks5://212.112.115.211:1080

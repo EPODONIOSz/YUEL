@@ -1,4 +1,4 @@
-# YUEL · UA · http · 3 proxies · generated 2026-12-22T13:18:15 UTC
-http://31.148.207.153:80
-http://176.101.220.90:8090
+# YUEL · UA · http · 3 proxies · generated 2026-12-22T20:01:42 UTC
 http://94.179.153.218:8081
+http://176.101.220.90:8090
+http://87.120.107.92:3128

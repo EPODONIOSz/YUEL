@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "88.222.65.45",
+    "port": 3128,
+    "type": "http",
+    "country": "LT",
+    "score": 91.83,
+    "tier": "gold",
+    "latency": 132,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

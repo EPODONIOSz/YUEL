@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "79.106.44.66",
+    "port": 2095,
+    "type": "http",
+    "country": "AL",
+    "score": 60.69,
+    "tier": "silver",
+    "latency": 843,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "217.24.245.58",
+    "port": 8079,
+    "type": "http",
+    "country": "AL",
+    "score": 36.25,
+    "tier": "bronze",
+    "latency": 2216,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "ip": "103.23.134.130",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 73.28,
+    "tier": "silver",
+    "latency": 373,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "103.204.178.120",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 66.69,
+    "tier": "silver",
+    "latency": 334,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "74.50.211.62",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 60.92,
+    "tier": "silver",
+    "latency": 798,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "202.165.92.206",
+    "port": 8080,
+    "type": "http",
+    "country": "MM",
+    "score": 28.04,
+    "tier": "bronze",
+    "latency": 5767,
+    "last_checked": "2026-12-22T19:52:58+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
