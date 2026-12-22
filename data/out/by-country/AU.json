@@ -1,25 +1,13 @@
 [
   {
-    "ip": "203.23.238.21",
-    "port": 80,
-    "type": "http",
-    "country": "AU",
-    "score": 80.29,
-    "tier": "gold",
-    "latency": 203,
-    "last_checked": "2026-12-22T05:22:29+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "114.111.151.41",
     "port": 80,
     "type": "http",
     "country": "AU",
-    "score": 28.65,
+    "score": 43.0,
     "tier": "bronze",
-    "latency": 4416,
-    "last_checked": "2026-12-22T05:22:29+00:00",
+    "latency": 6747,
+    "last_checked": "2026-12-22T12:59:19+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,2 @@
+# YUEL · CY · socks5 · 1 proxies · generated 2026-12-22T13:18:15 UTC
+socks5://213.7.200.177:1080

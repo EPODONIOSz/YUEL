@@ -4,10 +4,34 @@
     "port": 1080,
     "type": "socks4",
     "country": "NG",
-    "score": 66.14,
+    "score": 73.52,
     "tier": "silver",
-    "latency": 265,
-    "last_checked": "2026-12-22T05:22:29+00:00",
+    "latency": 301,
+    "last_checked": "2026-12-22T12:59:19+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "197.156.240.66",
+    "port": 5678,
+    "type": "socks4",
+    "country": "NG",
+    "score": 72.32,
+    "tier": "silver",
+    "latency": 346,
+    "last_checked": "2026-12-22T12:59:19+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "196.1.182.130",
+    "port": 1080,
+    "type": "socks4",
+    "country": "NG",
+    "score": 72.29,
+    "tier": "silver",
+    "latency": 346,
+    "last_checked": "2026-12-22T12:59:19+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

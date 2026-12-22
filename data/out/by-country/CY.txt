@@ -1,4 +1,5 @@
-# YUEL · CY · 3 proxies · generated 2026-12-22T05:29:49 UTC
+# YUEL · CY · 4 proxies · generated 2026-12-22T13:18:15 UTC
 http://141.136.42.164:80
 http://93.127.163.52:80
 socks4://87.228.228.101:4145
+socks5://213.7.200.177:1080

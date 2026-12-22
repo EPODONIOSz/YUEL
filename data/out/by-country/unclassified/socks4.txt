@@ -1,2 +1,0 @@
-# YUEL · unclassified · socks4 · 1 proxies · generated 2026-12-22T05:29:49 UTC
-socks4://102.0.44.46:1080
