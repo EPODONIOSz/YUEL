@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "105.27.180.194",
+    "port": 1080,
+    "type": "socks4",
+    "country": "MU",
+    "score": 69.31,
+    "tier": "silver",
+    "latency": 245,
+    "last_checked": "2026-12-22T05:22:29+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

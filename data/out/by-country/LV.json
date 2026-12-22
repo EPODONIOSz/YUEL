@@ -1,13 +1,13 @@
 [
   {
-    "ip": "195.13.182.211",
-    "port": 20612,
-    "type": "http",
+    "ip": "31.170.18.1",
+    "port": 4153,
+    "type": "socks4",
     "country": "LV",
-    "score": 85.62,
+    "score": 88.0,
     "tier": "gold",
-    "latency": 138,
-    "last_checked": "2026-12-21T23:52:25+00:00",
+    "latency": 123,
+    "last_checked": "2026-12-22T05:22:29+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 80,
     "type": "http",
     "country": "LV",
-    "score": 59.64,
-    "tier": "silver",
-    "latency": 509,
-    "last_checked": "2026-12-21T23:52:25+00:00",
+    "score": 85.67,
+    "tier": "gold",
+    "latency": 149,
+    "last_checked": "2026-12-22T05:22:29+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

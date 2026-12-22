@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "185.196.178.238",
+    "port": 60606,
+    "type": "socks4",
+    "country": "AT",
+    "score": 87.89,
+    "tier": "gold",
+    "latency": 124,
+    "last_checked": "2026-12-22T05:22:29+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "178.115.242.199",
+    "port": 8080,
+    "type": "http",
+    "country": "AT",
+    "score": 80.48,
+    "tier": "gold",
+    "latency": 202,
+    "last_checked": "2026-12-22T05:22:29+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
