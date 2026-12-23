@@ -1,2 +1,0 @@
-# YUEL · GQ · socks4 · 1 proxies · generated 2026-12-23T14:25:43 UTC
-socks4://102.164.251.242:4153

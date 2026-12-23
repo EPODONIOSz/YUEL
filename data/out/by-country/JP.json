@@ -1,13 +1,13 @@
 [
   {
-    "ip": "116.80.49.179",
+    "ip": "116.80.49.78",
     "port": 6000,
     "type": "http",
     "country": "JP",
-    "score": 96.34,
+    "score": 87.61,
     "tier": "gold",
-    "latency": 114,
-    "last_checked": "2026-12-23T14:16:50+00:00",
+    "latency": 159,
+    "last_checked": "2026-12-23T20:09:27+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

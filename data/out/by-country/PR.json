@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "204.77.11.13",
+    "port": 999,
+    "type": "http",
+    "country": "PR",
+    "score": 57.31,
+    "tier": "silver",
+    "latency": 734,
+    "last_checked": "2026-12-23T20:09:27+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

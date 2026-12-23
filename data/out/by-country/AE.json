@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "AE",
-    "score": 95.66,
+    "score": 96.48,
     "tier": "gold",
-    "latency": 134,
-    "last_checked": "2026-12-23T14:16:50+00:00",
+    "latency": 88,
+    "last_checked": "2026-12-23T20:09:27+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "131.222.244.3",
+    "port": 8888,
+    "type": "http",
+    "country": "AE",
+    "score": 68.52,
+    "tier": "silver",
+    "latency": 275,
+    "last_checked": "2026-12-23T20:09:27+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
