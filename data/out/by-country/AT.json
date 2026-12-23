@@ -4,10 +4,22 @@
     "port": 60606,
     "type": "socks4",
     "country": "AT",
-    "score": 91.31,
+    "score": 93.52,
     "tier": "gold",
-    "latency": 136,
-    "last_checked": "2026-12-23T06:28:52+00:00",
+    "latency": 147,
+    "last_checked": "2026-12-23T14:16:50+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "89.26.83.25",
+    "port": 8080,
+    "type": "http",
+    "country": "AT",
+    "score": 43.6,
+    "tier": "bronze",
+    "latency": 2094,
+    "last_checked": "2026-12-23T14:16:50+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

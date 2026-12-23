@@ -1,3 +1,2 @@
-# YUEL · UZ · 2 proxies · generated 2026-12-23T06:36:48 UTC
-http://87.192.243.177:8080
+# YUEL · UZ · 1 proxies · generated 2026-12-23T14:25:43 UTC
 http://195.158.8.123:3128

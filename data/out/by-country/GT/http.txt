@@ -1,3 +1,2 @@
-# YUEL · GT · http · 2 proxies · generated 2026-12-23T06:36:48 UTC
+# YUEL · GT · http · 1 proxies · generated 2026-12-23T14:25:43 UTC
 http://168.234.75.168:80
-http://200.119.141.114:999

@@ -1,5 +1,4 @@
-# YUEL · MN · 4 proxies · generated 2026-12-23T06:36:48 UTC
+# YUEL · MN · 3 proxies · generated 2026-12-23T14:25:43 UTC
 socks4://49.0.156.20:32000
+socks4://180.149.95.214:4153
 socks5://43.231.114.52:1080
-http://202.179.2.250:8080
-socks4://202.131.235.138:4153

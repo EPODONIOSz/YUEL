@@ -1,2 +1,2 @@
-# YUEL · IT · http · 1 proxies · generated 2026-12-23T06:36:48 UTC
-http://77.242.177.57:3128
+# YUEL · IT · http · 1 proxies · generated 2026-12-23T14:25:43 UTC
+http://78.134.20.48:8080

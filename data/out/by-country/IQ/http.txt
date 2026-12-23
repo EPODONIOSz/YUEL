@@ -1,2 +1,3 @@
-# YUEL · IQ · http · 1 proxies · generated 2026-12-23T06:36:48 UTC
+# YUEL · IQ · http · 2 proxies · generated 2026-12-23T14:25:43 UTC
 http://185.135.69.34:80
+http://185.166.24.221:1981

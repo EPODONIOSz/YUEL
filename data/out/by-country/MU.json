@@ -1,13 +1,13 @@
 [
   {
-    "ip": "102.134.19.170",
-    "port": 8080,
-    "type": "http",
+    "ip": "105.27.180.194",
+    "port": 1080,
+    "type": "socks4",
     "country": "MU",
-    "score": 31.43,
-    "tier": "bronze",
-    "latency": 3193,
-    "last_checked": "2026-12-23T06:28:52+00:00",
+    "score": 78.45,
+    "tier": "silver",
+    "latency": 278,
+    "last_checked": "2026-12-23T14:16:50+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
