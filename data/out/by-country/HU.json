@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.47.162.118",
+    "port": 1080,
+    "type": "socks5",
+    "country": "HU",
+    "score": 91.93,
+    "tier": "gold",
+    "latency": 127,
+    "last_checked": "2026-12-23T00:13:11+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

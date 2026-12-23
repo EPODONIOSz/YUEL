@@ -1,4 +1,3 @@
-# YUEL · IR · socks5 · 3 proxies · generated 2026-12-22T20:01:42 UTC
+# YUEL · IR · socks5 · 2 proxies · generated 2026-12-23T00:21:32 UTC
 socks5://94.183.150.152:1080
 socks5://5.200.77.186:1080
-socks5://93.118.116.54:1080

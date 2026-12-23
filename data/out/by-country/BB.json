@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "63.175.157.2",
+    "port": 30005,
+    "type": "http",
+    "country": "BB",
+    "score": 94.25,
+    "tier": "gold",
+    "latency": 118,
+    "last_checked": "2026-12-23T00:13:11+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
