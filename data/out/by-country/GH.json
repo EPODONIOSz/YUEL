@@ -4,22 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "GH",
-    "score": 85.68,
+    "score": 84.93,
     "tier": "gold",
-    "latency": 181,
-    "last_checked": "2026-12-23T00:13:11+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "41.189.171.186",
-    "port": 8080,
-    "type": "http",
-    "country": "GH",
-    "score": 28.61,
-    "tier": "bronze",
-    "latency": 5016,
-    "last_checked": "2026-12-23T00:13:11+00:00",
+    "latency": 196,
+    "last_checked": "2026-12-23T06:28:52+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

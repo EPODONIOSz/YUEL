@@ -4,10 +4,22 @@
     "port": 1080,
     "type": "socks5",
     "country": "HU",
-    "score": 91.93,
+    "score": 90.33,
     "tier": "gold",
-    "latency": 127,
-    "last_checked": "2026-12-23T00:13:11+00:00",
+    "latency": 147,
+    "last_checked": "2026-12-23T06:28:52+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "78.131.12.138",
+    "port": 1080,
+    "type": "socks5",
+    "country": "HU",
+    "score": 89.88,
+    "tier": "gold",
+    "latency": 151,
+    "last_checked": "2026-12-23T06:28:52+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

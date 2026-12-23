@@ -4,34 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 91.69,
+    "score": 94.63,
     "tier": "gold",
-    "latency": 130,
-    "last_checked": "2026-12-23T00:13:11+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "95.56.242.36",
-    "port": 1080,
-    "type": "socks5",
-    "country": "KZ",
-    "score": 78.35,
-    "tier": "silver",
-    "latency": 295,
-    "last_checked": "2026-12-23T00:13:11+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "37.221.202.30",
-    "port": 8080,
-    "type": "http",
-    "country": "KZ",
-    "score": 74.51,
-    "tier": "silver",
-    "latency": 276,
-    "last_checked": "2026-12-23T00:13:11+00:00",
+    "latency": 112,
+    "last_checked": "2026-12-23T06:28:52+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

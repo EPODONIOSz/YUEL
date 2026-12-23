@@ -1,3 +1,0 @@
-# YUEL · MM · http · 2 proxies · generated 2026-12-23T00:21:32 UTC
-http://103.226.26.225:8080
-http://204.157.171.42:8080

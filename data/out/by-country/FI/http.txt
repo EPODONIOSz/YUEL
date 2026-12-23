@@ -1,2 +1,3 @@
-# YUEL · FI · http · 1 proxies · generated 2026-12-23T00:21:32 UTC
+# YUEL · FI · http · 2 proxies · generated 2026-12-23T06:36:48 UTC
+http://94.237.73.206:80
 http://94.237.73.206:443

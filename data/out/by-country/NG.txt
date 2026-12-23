@@ -1,2 +1,4 @@
-# YUEL · NG · 1 proxies · generated 2026-12-23T00:21:32 UTC
-socks5://102.207.252.20:1080
+# YUEL · NG · 3 proxies · generated 2026-12-23T06:36:48 UTC
+socks5://102.208.114.108:1080
+http://155.93.96.210:8080
+http://154.113.18.189:9779
