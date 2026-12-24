@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "202.78.167.58",
+    "port": 9050,
+    "type": "socks5",
+    "country": "LU",
+    "score": 61.65,
+    "tier": "silver",
+    "latency": 599,
+    "last_checked": "2026-12-24T20:32:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

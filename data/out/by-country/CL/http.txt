@@ -1,2 +1,2 @@
-# YUEL · CL · http · 1 proxies · generated 2026-12-24T14:57:21 UTC
-http://190.96.1.172:999
+# YUEL · CL · http · 1 proxies · generated 2026-12-24T20:41:04 UTC
+http://152.230.215.123:80

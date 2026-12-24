@@ -1,13 +1,13 @@
 [
   {
-    "ip": "91.185.20.162",
-    "port": 8080,
+    "ip": "72.56.73.23",
+    "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 30.42,
-    "tier": "bronze",
-    "latency": 3854,
-    "last_checked": "2026-12-24T14:49:54+00:00",
+    "score": 90.42,
+    "tier": "gold",
+    "latency": 143,
+    "last_checked": "2026-12-24T20:32:21+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

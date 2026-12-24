@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "103.212.160.142",
+    "port": 1080,
+    "type": "socks4",
+    "country": "AF",
+    "score": 62.9,
+    "tier": "silver",
+    "latency": 477,
+    "last_checked": "2026-12-24T20:32:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

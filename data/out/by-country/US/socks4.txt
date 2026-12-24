@@ -1,5 +1,5 @@
-# YUEL · US · socks4 · 4 proxies · generated 2026-12-24T14:57:21 UTC
-socks4://64.49.67.164:5678
+# YUEL · US · socks4 · 4 proxies · generated 2026-12-24T20:41:04 UTC
 socks4://64.64.152.248:39593
-socks4://86.53.111.199:1080
-socks4://51.16.4.39:26375
+socks4://172.245.21.34:34159
+socks4://99.56.147.242:53096
+socks4://64.49.67.166:5678
