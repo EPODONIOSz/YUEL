@@ -1,3 +1,4 @@
-# YUEL · AU · 2 proxies · generated 2026-12-24T00:50:11 UTC
+# YUEL · AU · 3 proxies · generated 2026-12-24T07:14:39 UTC
+socks5://103.248.47.230:1080
 http://203.23.238.21:80
 http://114.111.151.41:80

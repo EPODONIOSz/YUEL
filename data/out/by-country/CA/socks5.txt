@@ -1,4 +1,2 @@
-# YUEL · CA · socks5 · 3 proxies · generated 2026-12-24T00:50:11 UTC
-socks5://70.38.101.182:40000
+# YUEL · CA · socks5 · 1 proxies · generated 2026-12-24T07:14:39 UTC
 socks5://104.36.66.80:40000
-socks5://80.76.49.244:60001

@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "ip": "45.177.16.136",
+    "port": 999,
+    "type": "http",
+    "country": "unclassified",
+    "score": 43.16,
+    "tier": "bronze",
+    "latency": 1082,
+    "last_checked": "2026-12-24T07:05:01+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "45.177.16.131",
+    "port": 999,
+    "type": "http",
+    "country": "unclassified",
+    "score": 35.55,
+    "tier": "bronze",
+    "latency": 2064,
+    "last_checked": "2026-12-24T07:05:01+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "45.177.16.130",
+    "port": 999,
+    "type": "http",
+    "country": "unclassified",
+    "score": 34.82,
+    "tier": "bronze",
+    "latency": 2145,
+    "last_checked": "2026-12-24T07:05:01+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

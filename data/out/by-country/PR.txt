@@ -1,2 +1,0 @@
-# YUEL · PR · 1 proxies · generated 2026-12-24T00:50:11 UTC
-socks4://67.206.213.202:55555

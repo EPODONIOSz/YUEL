@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "103.215.216.13",
+    "port": 9050,
+    "type": "socks5",
+    "country": "LU",
+    "score": 67.19,
+    "tier": "silver",
+    "latency": 635,
+    "last_checked": "2026-12-24T07:05:01+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
