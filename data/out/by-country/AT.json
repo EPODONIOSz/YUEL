@@ -4,10 +4,10 @@
     "port": 8080,
     "type": "http",
     "country": "AT",
-    "score": 86.23,
-    "tier": "gold",
-    "latency": 169,
-    "last_checked": "2026-12-23T20:09:27+00:00",
+    "score": 77.46,
+    "tier": "silver",
+    "latency": 243,
+    "last_checked": "2026-12-24T00:43:23+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

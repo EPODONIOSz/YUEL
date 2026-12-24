@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "203.23.238.21",
+    "port": 80,
+    "type": "http",
+    "country": "AU",
+    "score": 81.21,
+    "tier": "gold",
+    "latency": 208,
+    "last_checked": "2026-12-24T00:43:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "114.111.151.41",
+    "port": 80,
+    "type": "http",
+    "country": "AU",
+    "score": 47.77,
+    "tier": "bronze",
+    "latency": 3136,
+    "last_checked": "2026-12-24T00:43:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "196.0.111.194",
+    "port": 48009,
+    "type": "socks4",
+    "country": "UG",
+    "score": 69.29,
+    "tier": "silver",
+    "latency": 310,
+    "last_checked": "2026-12-24T00:43:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "160.119.151.50",
+    "port": 1080,
+    "type": "socks5",
+    "country": "UG",
+    "score": 63.73,
+    "tier": "silver",
+    "latency": 572,
+    "last_checked": "2026-12-24T00:43:23+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
