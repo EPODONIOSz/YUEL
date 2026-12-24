@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "90.178.216.215",
+    "port": 4153,
+    "type": "socks4",
+    "country": "CZ",
+    "score": 90.15,
+    "tier": "gold",
+    "latency": 158,
+    "last_checked": "2026-12-24T14:49:54+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

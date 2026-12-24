@@ -1,3 +1,3 @@
-# YUEL · MD · 2 proxies · generated 2026-12-24T07:14:39 UTC
-socks5://77.89.198.166:1080
-socks5://89.28.16.242:1080
+# YUEL · MD · 2 proxies · generated 2026-12-24T14:57:21 UTC
+http://89.28.81.217:8443
+socks5://5.181.158.54:1080

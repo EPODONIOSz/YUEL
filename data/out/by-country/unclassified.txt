@@ -1,4 +1,3 @@
-# YUEL · unclassified · 3 proxies · generated 2026-12-24T07:14:39 UTC
-http://45.177.16.136:999
-http://45.177.16.131:999
-http://45.177.16.130:999
+# YUEL · unclassified · 2 proxies · generated 2026-12-24T14:57:21 UTC
+http://45.177.16.129:999
+http://45.177.16.137:999

@@ -1,0 +1,2 @@
+# YUEL · MM · socks4 · 1 proxies · generated 2026-12-24T14:57:21 UTC
+socks4://136.228.163.150:5678

@@ -1,3 +1,0 @@
-# YUEL · NG · http · 2 proxies · generated 2026-12-24T07:14:39 UTC
-http://41.203.83.242:8080
-http://41.203.76.166:8080

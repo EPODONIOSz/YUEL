@@ -1,5 +1,2 @@
-# YUEL · GE · 4 proxies · generated 2026-12-24T07:14:39 UTC
-http://85.117.61.120:8080
+# YUEL · GE · 1 proxies · generated 2026-12-24T14:57:21 UTC
 socks4://149.3.104.46:1080
-http://85.117.62.70:8080
-http://85.117.63.207:8080

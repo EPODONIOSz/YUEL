@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "45.190.13.12",
+    "port": 1080,
+    "type": "socks4",
+    "country": "HN",
+    "score": 97.74,
+    "tier": "gold",
+    "latency": 74,
+    "last_checked": "2026-12-24T14:49:54+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "200.107.239.218",
+    "port": 999,
+    "type": "http",
+    "country": "HN",
+    "score": 33.83,
+    "tier": "bronze",
+    "latency": 2997,
+    "last_checked": "2026-12-24T14:49:54+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
