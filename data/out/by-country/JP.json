@@ -4,10 +4,10 @@
     "port": 6000,
     "type": "http",
     "country": "JP",
-    "score": 95.72,
+    "score": 93.09,
     "tier": "gold",
-    "latency": 127,
-    "last_checked": "2026-12-25T15:05:05+00:00",
+    "latency": 133,
+    "last_checked": "2026-12-25T20:34:37+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

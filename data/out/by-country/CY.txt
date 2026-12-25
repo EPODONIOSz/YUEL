@@ -1,2 +1,0 @@
-# YUEL · CY · 1 proxies · generated 2026-12-25T15:14:21 UTC
-socks4://212.31.100.138:4153

@@ -1,13 +1,13 @@
 [
   {
-    "ip": "196.1.93.10",
+    "ip": "196.1.97.198",
     "port": 80,
     "type": "http",
     "country": "SN",
-    "score": 42.52,
-    "tier": "bronze",
-    "latency": 1502,
-    "last_checked": "2026-12-25T15:05:05+00:00",
+    "score": 62.16,
+    "tier": "silver",
+    "latency": 874,
+    "last_checked": "2026-12-25T20:34:37+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

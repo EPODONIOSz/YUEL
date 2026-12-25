@@ -1,3 +1,2 @@
-# YUEL · RS · 2 proxies · generated 2026-12-25T15:14:21 UTC
-socks4://95.140.118.34:1080
-http://212.200.223.89:8080
+# YUEL · RS · 1 proxies · generated 2026-12-25T20:43:24 UTC
+socks4://109.245.110.145:4145

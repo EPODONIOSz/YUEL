@@ -1,25 +1,13 @@
 [
   {
-    "ip": "31.44.5.192",
-    "port": 1081,
+    "ip": "5.255.97.22",
+    "port": 1080,
     "type": "socks5",
     "country": "NL",
-    "score": 97.5,
+    "score": 94.13,
     "tier": "gold",
-    "latency": 87,
-    "last_checked": "2026-12-25T15:05:05+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "77.163.47.213",
-    "port": 3128,
-    "type": "http",
-    "country": "NL",
-    "score": 93.03,
-    "tier": "gold",
-    "latency": 148,
-    "last_checked": "2026-12-25T15:05:05+00:00",
+    "latency": 147,
+    "last_checked": "2026-12-25T20:34:37+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -28,34 +16,10 @@
     "port": 80,
     "type": "http",
     "country": "NL",
-    "score": 92.25,
-    "tier": "gold",
-    "latency": 153,
-    "last_checked": "2026-12-25T15:05:05+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "45.87.184.77",
-    "port": 8080,
-    "type": "http",
-    "country": "NL",
-    "score": 27.43,
+    "score": 46.72,
     "tier": "bronze",
-    "latency": 7311,
-    "last_checked": "2026-12-25T15:05:05+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "62.84.245.79",
-    "port": 80,
-    "type": "http",
-    "country": "NL",
-    "score": 27.16,
-    "tier": "bronze",
-    "latency": 7910,
-    "last_checked": "2026-12-25T15:05:05+00:00",
+    "latency": 1432,
+    "last_checked": "2026-12-25T20:34:37+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

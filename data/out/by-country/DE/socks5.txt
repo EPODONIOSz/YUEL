@@ -1,6 +1,4 @@
-# YUEL · DE · socks5 · 5 proxies · generated 2026-12-25T15:14:21 UTC
+# YUEL · DE · socks5 · 3 proxies · generated 2026-12-25T20:43:24 UTC
 socks5://91.107.179.68:10809
-socks5://5.78.181.0:9052
 socks5://161.97.78.86:1080
-socks5://161.97.106.223:9050
-socks5://157.90.113.23:9052
+socks5://5.78.181.0:9052

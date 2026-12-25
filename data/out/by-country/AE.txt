@@ -1,2 +1,3 @@
-# YUEL · AE · 1 proxies · generated 2026-12-25T15:14:21 UTC
-http://85.137.90.190:80
+# YUEL · AE · 2 proxies · generated 2026-12-25T20:43:24 UTC
+http://131.222.213.76:8080
+http://212.34.138.245:3128

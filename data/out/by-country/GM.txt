@@ -1,2 +1,2 @@
-# YUEL · GM · 1 proxies · generated 2026-12-25T15:14:21 UTC
-socks5://196.223.144.241:1080
+# YUEL · GM · 1 proxies · generated 2026-12-25T20:43:24 UTC
+http://102.213.223.46:83

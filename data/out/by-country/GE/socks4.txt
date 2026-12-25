@@ -1,2 +1,0 @@
-# YUEL · GE · socks4 · 1 proxies · generated 2026-12-25T15:14:21 UTC
-socks4://31.146.32.94:1080
