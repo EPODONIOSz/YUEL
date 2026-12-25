@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "85.132.42.228",
+    "port": 1080,
+    "type": "socks5",
+    "country": "AZ",
+    "score": 67.5,
+    "tier": "silver",
+    "latency": 426,
+    "last_checked": "2026-12-25T07:25:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

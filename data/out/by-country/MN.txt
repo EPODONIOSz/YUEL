@@ -1,3 +1,2 @@
-# YUEL · MN · 2 proxies · generated 2026-12-25T00:46:07 UTC
-http://202.179.2.250:8080
+# YUEL · MN · 1 proxies · generated 2026-12-25T07:34:52 UTC
 socks5://43.231.114.52:1080

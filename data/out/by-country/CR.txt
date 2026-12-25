@@ -1,2 +1,0 @@
-# YUEL · CR · 1 proxies · generated 2026-12-25T00:46:07 UTC
-socks4://200.192.236.242:1080

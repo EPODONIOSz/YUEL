@@ -1,3 +1,0 @@
-# YUEL · KE · socks5 · 2 proxies · generated 2026-12-25T00:46:07 UTC
-socks5://102.0.22.208:1080
-socks5://102.0.22.178:1080

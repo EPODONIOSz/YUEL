@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "41.242.119.123",
+    "port": 50003,
+    "type": "http",
+    "country": "YT",
+    "score": 30.16,
+    "tier": "bronze",
+    "latency": 3825,
+    "last_checked": "2026-12-25T07:25:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

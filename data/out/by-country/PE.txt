@@ -1,2 +1,4 @@
-# YUEL · PE · 1 proxies · generated 2026-12-25T00:46:07 UTC
-http://200.39.152.161:999
+# YUEL · PE · 3 proxies · generated 2026-12-25T07:34:52 UTC
+socks4://190.119.41.162:1080
+http://170.81.243.59:999
+http://38.225.34.109:999

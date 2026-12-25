@@ -1,3 +1,4 @@
-# YUEL · LT · 2 proxies · generated 2026-12-25T00:46:07 UTC
-http://93.127.163.52:80
+# YUEL · LT · 3 proxies · generated 2026-12-25T07:34:52 UTC
 http://141.136.42.164:80
+http://93.127.163.52:80
+http://88.119.139.237:53281

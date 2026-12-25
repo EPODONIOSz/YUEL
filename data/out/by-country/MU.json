@@ -1,13 +1,13 @@
 [
   {
-    "ip": "105.22.37.218",
-    "port": 8080,
+    "ip": "105.27.130.22",
+    "port": 9812,
     "type": "http",
     "country": "MU",
-    "score": 81.61,
-    "tier": "gold",
-    "latency": 232,
-    "last_checked": "2026-12-25T00:38:40+00:00",
+    "score": 29.71,
+    "tier": "bronze",
+    "latency": 4103,
+    "last_checked": "2026-12-25T07:25:48+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
