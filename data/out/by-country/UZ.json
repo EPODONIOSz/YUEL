@@ -4,10 +4,10 @@
     "port": 3128,
     "type": "http",
     "country": "UZ",
-    "score": 60.09,
+    "score": 66.47,
     "tier": "silver",
-    "latency": 852,
-    "last_checked": "2026-12-24T20:32:21+00:00",
+    "latency": 599,
+    "last_checked": "2026-12-25T00:38:40+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

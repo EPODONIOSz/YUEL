@@ -1,2 +1,2 @@
-# YUEL · CR · 1 proxies · generated 2026-12-24T20:41:04 UTC
-http://38.210.160.159:8080
+# YUEL · CR · 1 proxies · generated 2026-12-25T00:46:07 UTC
+socks4://200.192.236.242:1080

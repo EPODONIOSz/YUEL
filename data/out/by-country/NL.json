@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "NL",
-    "score": 86.02,
+    "score": 93.45,
     "tier": "gold",
-    "latency": 174,
-    "last_checked": "2026-12-24T20:32:21+00:00",
+    "latency": 107,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "62.84.245.79",
+    "port": 80,
+    "type": "http",
+    "country": "NL",
+    "score": 27.71,
+    "tier": "bronze",
+    "latency": 6317,
+    "last_checked": "2026-12-25T00:38:40+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

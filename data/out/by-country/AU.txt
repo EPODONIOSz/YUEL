@@ -1,3 +1,4 @@
-# YUEL · AU · 2 proxies · generated 2026-12-24T20:41:04 UTC
+# YUEL · AU · 3 proxies · generated 2026-12-25T00:46:07 UTC
 http://203.23.238.21:80
 http://210.8.69.106:808
+http://114.111.151.41:80

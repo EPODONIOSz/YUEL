@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 90.42,
+    "score": 95.65,
     "tier": "gold",
-    "latency": 143,
-    "last_checked": "2026-12-24T20:32:21+00:00",
+    "latency": 89,
+    "last_checked": "2026-12-25T00:38:40+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "196.251.240.122",
+    "port": 1080,
+    "type": "socks4",
+    "country": "GQ",
+    "score": 71.21,
+    "tier": "silver",
+    "latency": 345,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

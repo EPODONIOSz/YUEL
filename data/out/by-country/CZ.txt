@@ -1,3 +1,4 @@
-# YUEL · CZ · 2 proxies · generated 2026-12-24T20:41:04 UTC
+# YUEL · CZ · 3 proxies · generated 2026-12-25T00:46:07 UTC
+http://77.240.102.149:800
 socks5://37.44.209.68:1080
 http://95.129.101.73:80

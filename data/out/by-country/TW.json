@@ -1,13 +1,85 @@
 [
   {
+    "ip": "182.155.254.159",
+    "port": 80,
+    "type": "http",
+    "country": "TW",
+    "score": 87.73,
+    "tier": "gold",
+    "latency": 199,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "type": "socks4",
+    "country": "TW",
+    "score": 84.63,
+    "tier": "gold",
+    "latency": 242,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "220.128.223.136",
+    "port": 8082,
+    "type": "http",
+    "country": "TW",
+    "score": 79.62,
+    "tier": "silver",
+    "latency": 250,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "220.128.223.136",
+    "port": 8085,
+    "type": "http",
+    "country": "TW",
+    "score": 78.23,
+    "tier": "silver",
+    "latency": 258,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "210.61.216.63",
+    "port": 60808,
+    "type": "http",
+    "country": "TW",
+    "score": 74.83,
+    "tier": "silver",
+    "latency": 287,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "220.128.223.136",
+    "port": 8084,
+    "type": "http",
+    "country": "TW",
+    "score": 73.98,
+    "tier": "silver",
+    "latency": 296,
+    "last_checked": "2026-12-25T00:38:40+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
     "ip": "114.34.205.21",
     "port": 1080,
     "type": "socks5",
     "country": "TW",
-    "score": 73.45,
+    "score": 54.82,
     "tier": "silver",
-    "latency": 329,
-    "last_checked": "2026-12-24T20:32:21+00:00",
+    "latency": 1399,
+    "last_checked": "2026-12-25T00:38:40+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

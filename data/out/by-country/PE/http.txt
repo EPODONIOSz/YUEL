@@ -1,3 +1,2 @@
-# YUEL · PE · http · 2 proxies · generated 2026-12-24T20:41:04 UTC
-http://38.172.129.23:8800
-http://38.10.107.117:999
+# YUEL · PE · http · 1 proxies · generated 2026-12-25T00:46:07 UTC
+http://200.39.152.161:999
