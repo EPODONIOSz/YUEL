@@ -1,2 +1,0 @@
-# YUEL · CL · socks5 · 1 proxies · generated 2026-12-25T07:34:52 UTC
-socks5://200.114.66.176:1080

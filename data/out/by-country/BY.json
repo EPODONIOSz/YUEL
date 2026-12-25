@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "80.249.81.179",
+    "port": 9050,
+    "type": "socks5",
+    "country": "BY",
+    "score": 63.51,
+    "tier": "silver",
+    "latency": 708,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

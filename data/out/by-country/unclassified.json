@@ -1,14 +1,1 @@
-[
-  {
-    "ip": "45.177.16.135",
-    "port": 999,
-    "type": "http",
-    "country": "unclassified",
-    "score": 83.96,
-    "tier": "gold",
-    "latency": 209,
-    "last_checked": "2026-12-25T07:25:48+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  }
-]
+[]

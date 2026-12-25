@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.138.114.111",
+    "port": 8080,
+    "type": "http",
+    "country": "IE",
+    "score": 28.63,
+    "tier": "bronze",
+    "latency": 5151,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

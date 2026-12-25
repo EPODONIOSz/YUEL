@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "185.114.89.74",
+    "port": 1080,
+    "type": "socks4",
+    "country": "LB",
+    "score": 79.88,
+    "tier": "silver",
+    "latency": 232,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.82.99.101",
+    "port": 92,
+    "type": "http",
+    "country": "LB",
+    "score": 67.42,
+    "tier": "silver",
+    "latency": 415,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

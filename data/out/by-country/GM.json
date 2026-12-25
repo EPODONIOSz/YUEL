@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "196.223.144.241",
+    "port": 1080,
+    "type": "socks5",
+    "country": "GM",
+    "score": 74.2,
+    "tier": "silver",
+    "latency": 428,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

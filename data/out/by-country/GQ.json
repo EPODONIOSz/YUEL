@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "196.251.240.122",
+    "port": 1080,
+    "type": "socks4",
+    "country": "GQ",
+    "score": 74.86,
+    "tier": "silver",
+    "latency": 390,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.164.251.242",
+    "port": 4153,
+    "type": "socks4",
+    "country": "GQ",
+    "score": 65.78,
+    "tier": "silver",
+    "latency": 522,
+    "last_checked": "2026-12-25T15:05:05+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

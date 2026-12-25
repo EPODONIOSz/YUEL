@@ -1,2 +1,0 @@
-# YUEL · MN · socks5 · 1 proxies · generated 2026-12-25T07:34:52 UTC
-socks5://43.231.114.52:1080
