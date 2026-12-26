@@ -1,2 +1,0 @@
-# YUEL · TM · 1 proxies · generated 2026-12-26T06:39:52 UTC
-socks5://216.250.14.220:1080

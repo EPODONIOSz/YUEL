@@ -1,3 +1,2 @@
-# YUEL · PR · 2 proxies · generated 2026-12-26T06:39:52 UTC
-http://192.92.193.18:999
-http://192.203.0.210:999
+# YUEL · PR · 1 proxies · generated 2026-12-26T13:50:51 UTC
+socks4://67.206.213.202:55555

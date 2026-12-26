@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "45.170.34.154",
+    "port": 999,
+    "type": "http",
+    "country": "HN",
+    "score": 89.99,
+    "tier": "gold",
+    "latency": 101,
+    "last_checked": "2026-12-26T13:42:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "200.115.96.50",
+    "port": 999,
+    "type": "http",
+    "country": "HN",
+    "score": 37.42,
+    "tier": "bronze",
+    "latency": 2152,
+    "last_checked": "2026-12-26T13:42:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
