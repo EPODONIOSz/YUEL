@@ -1,3 +1,4 @@
-# YUEL · CA · http · 2 proxies · generated 2026-12-26T00:38:37 UTC
-http://209.97.204.2:8080
-http://72.10.173.106:8118
+# YUEL · CA · http · 3 proxies · generated 2026-12-26T06:39:52 UTC
+http://70.38.101.182:40000
+http://184.70.113.34:3128
+http://96.1.101.113:80
