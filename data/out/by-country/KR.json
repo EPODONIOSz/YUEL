@@ -1,13 +1,13 @@
 [
   {
-    "ip": "183.106.215.208",
-    "port": 1080,
-    "type": "socks5",
+    "ip": "220.116.142.217",
+    "port": 80,
+    "type": "http",
     "country": "KR",
-    "score": 83.08,
+    "score": 85.8,
     "tier": "gold",
-    "latency": 190,
-    "last_checked": "2026-12-26T13:42:30+00:00",
+    "latency": 176,
+    "last_checked": "2026-12-26T18:42:27+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 1090,
     "type": "socks5",
     "country": "KR",
-    "score": 82.79,
-    "tier": "gold",
-    "latency": 195,
-    "last_checked": "2026-12-26T13:42:30+00:00",
+    "score": 70.74,
+    "tier": "silver",
+    "latency": 747,
+    "last_checked": "2026-12-26T18:42:27+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

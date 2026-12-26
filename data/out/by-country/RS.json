@@ -1,13 +1,13 @@
 [
   {
-    "ip": "109.245.110.145",
-    "port": 4145,
-    "type": "socks4",
+    "ip": "77.46.138.38",
+    "port": 8080,
+    "type": "http",
     "country": "RS",
-    "score": 81.48,
-    "tier": "gold",
-    "latency": 212,
-    "last_checked": "2026-12-26T13:42:30+00:00",
+    "score": 41.63,
+    "tier": "bronze",
+    "latency": 1918,
+    "last_checked": "2026-12-26T18:42:27+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

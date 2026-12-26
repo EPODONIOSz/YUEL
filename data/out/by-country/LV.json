@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "195.13.182.211",
+    "port": 20612,
+    "type": "http",
+    "country": "LV",
+    "score": 90.01,
+    "tier": "gold",
+    "latency": 139,
+    "last_checked": "2026-12-26T18:42:27+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
