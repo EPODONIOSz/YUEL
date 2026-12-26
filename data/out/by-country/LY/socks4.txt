@@ -1,2 +1,0 @@
-# YUEL · LY · socks4 · 1 proxies · generated 2026-12-26T18:52:02 UTC
-socks4://102.38.6.151:1080

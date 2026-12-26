@@ -1,2 +1,0 @@
-# YUEL · AI · socks5 · 1 proxies · generated 2026-12-26T18:52:02 UTC
-socks5://185.213.91.24:9100

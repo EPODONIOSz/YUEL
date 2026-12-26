@@ -1,0 +1,2 @@
+# YUEL · PA · socks5 · 1 proxies · generated 2026-12-26T22:51:17 UTC
+socks5://201.182.226.190:1080

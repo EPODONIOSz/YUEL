@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "192.141.165.131",
+    "port": 999,
+    "type": "http",
+    "country": "HN",
+    "score": 31.01,
+    "tier": "bronze",
+    "latency": 3539,
+    "last_checked": "2026-12-26T22:42:31+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

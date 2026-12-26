@@ -4,22 +4,10 @@
     "port": 3128,
     "type": "http",
     "country": "UZ",
-    "score": 64.2,
+    "score": 56.68,
     "tier": "silver",
-    "latency": 635,
-    "last_checked": "2026-12-26T18:42:27+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "87.192.243.177",
-    "port": 8080,
-    "type": "http",
-    "country": "UZ",
-    "score": 46.89,
-    "tier": "bronze",
-    "latency": 1167,
-    "last_checked": "2026-12-26T18:42:27+00:00",
+    "latency": 1166,
+    "last_checked": "2026-12-26T22:42:31+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

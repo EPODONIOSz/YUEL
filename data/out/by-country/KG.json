@@ -4,34 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "KG",
-    "score": 86.46,
+    "score": 88.78,
     "tier": "gold",
     "latency": 166,
-    "last_checked": "2026-12-26T18:42:27+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "178.217.168.164",
-    "port": 55443,
-    "type": "http",
-    "country": "KG",
-    "score": 43.37,
-    "tier": "bronze",
-    "latency": 1582,
-    "last_checked": "2026-12-26T18:42:27+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "212.112.106.79",
-    "port": 3128,
-    "type": "http",
-    "country": "KG",
-    "score": 34.71,
-    "tier": "bronze",
-    "latency": 2656,
-    "last_checked": "2026-12-26T18:42:27+00:00",
+    "last_checked": "2026-12-26T22:42:31+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
