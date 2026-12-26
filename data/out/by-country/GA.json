@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "41.159.154.43",
+    "port": 3128,
+    "type": "http",
+    "country": "GA",
+    "score": 27.26,
+    "tier": "bronze",
+    "latency": 7483,
+    "last_checked": "2026-12-26T00:31:19+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

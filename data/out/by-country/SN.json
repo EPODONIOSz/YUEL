@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "SN",
-    "score": 62.16,
+    "score": 62.74,
     "tier": "silver",
-    "latency": 874,
-    "last_checked": "2026-12-25T20:34:37+00:00",
+    "latency": 330,
+    "last_checked": "2026-12-26T00:31:19+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "196.1.93.16",
+    "port": 80,
+    "type": "http",
+    "country": "SN",
+    "score": 62.71,
+    "tier": "silver",
+    "latency": 331,
+    "last_checked": "2026-12-26T00:31:19+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

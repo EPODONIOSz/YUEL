@@ -1,25 +1,25 @@
 [
   {
-    "ip": "103.226.26.26",
-    "port": 8080,
+    "ip": "103.153.202.201",
+    "port": 8181,
     "type": "http",
     "country": "MM",
-    "score": 77.38,
+    "score": 66.21,
     "tier": "silver",
-    "latency": 258,
-    "last_checked": "2026-12-25T20:34:37+00:00",
+    "latency": 276,
+    "last_checked": "2026-12-26T00:31:19+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
   {
-    "ip": "204.157.171.42",
+    "ip": "103.226.26.225",
     "port": 8080,
     "type": "http",
     "country": "MM",
-    "score": 48.22,
+    "score": 29.19,
     "tier": "bronze",
-    "latency": 1215,
-    "last_checked": "2026-12-25T20:34:37+00:00",
+    "latency": 4251,
+    "last_checked": "2026-12-26T00:31:19+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

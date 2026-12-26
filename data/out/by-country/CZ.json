@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "95.129.101.73",
+    "port": 80,
+    "type": "http",
+    "country": "CZ",
+    "score": 44.91,
+    "tier": "bronze",
+    "latency": 4043,
+    "last_checked": "2026-12-26T00:31:19+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
