@@ -1,2 +1,0 @@
-# YUEL · CI · 1 proxies · generated 2026-12-27T16:42:24 UTC
-socks5://154.68.1.3:1080

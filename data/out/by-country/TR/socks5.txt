@@ -1,2 +1,0 @@
-# YUEL · TR · socks5 · 1 proxies · generated 2026-12-27T16:42:24 UTC
-socks5://38.10.71.218:1080
