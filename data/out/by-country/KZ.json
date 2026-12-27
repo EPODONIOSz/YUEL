@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "72.56.73.23",
+    "port": 80,
+    "type": "http",
+    "country": "KZ",
+    "score": 91.94,
+    "tier": "gold",
+    "latency": 117,
+    "last_checked": "2026-12-27T16:32:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "95.56.242.36",
+    "port": 1080,
+    "type": "socks5",
+    "country": "KZ",
+    "score": 69.86,
+    "tier": "silver",
+    "latency": 319,
+    "last_checked": "2026-12-27T16:32:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

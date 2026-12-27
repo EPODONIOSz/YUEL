@@ -1,5 +1,2 @@
-# YUEL · PE · http · 4 proxies · generated 2026-12-27T09:24:45 UTC
-http://209.14.109.211:999
-http://181.176.68.118:8443
-http://181.67.114.147:999
-http://190.12.95.170:47029
+# YUEL · PE · http · 1 proxies · generated 2026-12-27T16:42:24 UTC
+http://200.49.241.146:999

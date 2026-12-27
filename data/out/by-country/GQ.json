@@ -4,10 +4,10 @@
     "port": 8080,
     "type": "http",
     "country": "GQ",
-    "score": 63.33,
+    "score": 67.15,
     "tier": "silver",
-    "latency": 929,
-    "last_checked": "2026-12-27T09:15:39+00:00",
+    "latency": 631,
+    "last_checked": "2026-12-27T16:32:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

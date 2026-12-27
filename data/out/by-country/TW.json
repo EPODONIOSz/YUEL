@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "220.128.223.136",
+    "port": 8081,
+    "type": "http",
+    "country": "TW",
+    "score": 84.82,
+    "tier": "gold",
+    "latency": 187,
+    "last_checked": "2026-12-27T16:32:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,25 +1,13 @@
 [
   {
-    "ip": "70.38.101.182",
-    "port": 40000,
-    "type": "http",
-    "country": "CA",
-    "score": 44.17,
-    "tier": "bronze",
-    "latency": 4963,
-    "last_checked": "2026-12-27T09:15:39+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "104.36.66.80",
     "port": 40000,
-    "type": "http",
+    "type": "socks5",
     "country": "CA",
-    "score": 28.26,
-    "tier": "bronze",
-    "latency": 5520,
-    "last_checked": "2026-12-27T09:15:39+00:00",
+    "score": 50.93,
+    "tier": "silver",
+    "latency": 2590,
+    "last_checked": "2026-12-27T16:32:57+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "102.223.120.93",
+    "port": 3128,
+    "type": "http",
+    "country": "KM",
+    "score": 31.11,
+    "tier": "bronze",
+    "latency": 4082,
+    "last_checked": "2026-12-27T16:32:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "164.160.137.40",
+    "port": 3128,
+    "type": "http",
+    "country": "KM",
+    "score": 30.79,
+    "tier": "bronze",
+    "latency": 4198,
+    "last_checked": "2026-12-27T16:32:57+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
