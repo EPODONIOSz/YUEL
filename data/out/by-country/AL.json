@@ -1,13 +1,61 @@
 [
   {
-    "ip": "185.196.182.29",
+    "ip": "84.22.48.28",
     "port": 8080,
     "type": "http",
     "country": "AL",
-    "score": 89.66,
+    "score": 81.02,
     "tier": "gold",
-    "latency": 146,
-    "last_checked": "2026-12-26T22:42:31+00:00",
+    "latency": 199,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "217.24.245.58",
+    "port": 8079,
+    "type": "http",
+    "country": "AL",
+    "score": 78.68,
+    "tier": "silver",
+    "latency": 216,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "79.106.165.246",
+    "port": 8989,
+    "type": "http",
+    "country": "AL",
+    "score": 61.45,
+    "tier": "silver",
+    "latency": 807,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.196.182.22",
+    "port": 8080,
+    "type": "http",
+    "country": "AL",
+    "score": 37.93,
+    "tier": "bronze",
+    "latency": 2122,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "79.106.229.208",
+    "port": 8989,
+    "type": "http",
+    "country": "AL",
+    "score": 27.83,
+    "tier": "bronze",
+    "latency": 5640,
+    "last_checked": "2026-12-27T02:17:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

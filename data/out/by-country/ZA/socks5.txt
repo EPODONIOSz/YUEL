@@ -1,3 +1,0 @@
-# YUEL · ZA · socks5 · 2 proxies · generated 2026-12-26T22:51:17 UTC
-socks5://168.253.92.93:10808
-socks5://165.16.246.189:1080

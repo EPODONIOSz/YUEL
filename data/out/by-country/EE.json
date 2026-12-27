@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "83.97.79.114",
+    "port": 8443,
+    "type": "socks5",
+    "country": "EE",
+    "score": 70.87,
+    "tier": "silver",
+    "latency": 569,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

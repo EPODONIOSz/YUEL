@@ -4,10 +4,22 @@
     "port": 8080,
     "type": "http",
     "country": "GQ",
-    "score": 69.04,
+    "score": 63.93,
     "tier": "silver",
-    "latency": 397,
-    "last_checked": "2026-12-26T22:42:31+00:00",
+    "latency": 398,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.164.251.242",
+    "port": 4153,
+    "type": "socks4",
+    "country": "GQ",
+    "score": 63.9,
+    "tier": "silver",
+    "latency": 406,
+    "last_checked": "2026-12-27T02:17:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

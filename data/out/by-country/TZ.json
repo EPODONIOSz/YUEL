@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "165.16.192.202",
+    "port": 1080,
+    "type": "socks4",
+    "country": "TZ",
+    "score": 72.01,
+    "tier": "silver",
+    "latency": 266,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "41.78.170.178",
+    "port": 8040,
+    "type": "http",
+    "country": "TZ",
+    "score": 34.29,
+    "tier": "bronze",
+    "latency": 2259,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

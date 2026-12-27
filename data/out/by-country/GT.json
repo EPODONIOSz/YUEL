@@ -1,13 +1,25 @@
 [
   {
-    "ip": "168.234.75.168",
-    "port": 80,
+    "ip": "190.14.5.164",
+    "port": 5678,
+    "type": "socks4",
+    "country": "GT",
+    "score": 87.21,
+    "tier": "gold",
+    "latency": 172,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "181.115.67.3",
+    "port": 999,
     "type": "http",
     "country": "GT",
-    "score": 97.74,
-    "tier": "gold",
-    "latency": 49,
-    "last_checked": "2026-12-26T22:42:31+00:00",
+    "score": 32.61,
+    "tier": "bronze",
+    "latency": 2542,
+    "last_checked": "2026-12-27T02:17:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

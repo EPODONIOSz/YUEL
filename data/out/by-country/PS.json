@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "213.6.181.70",
+    "port": 1080,
+    "type": "socks4",
+    "country": "PS",
+    "score": 86.52,
+    "tier": "gold",
+    "latency": 191,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "213.6.193.82",
+    "port": 1080,
+    "type": "socks5",
+    "country": "PS",
+    "score": 82.49,
+    "tier": "gold",
+    "latency": 193,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

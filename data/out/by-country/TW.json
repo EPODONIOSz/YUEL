@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "114.32.45.96",
+    "port": 80,
+    "type": "http",
+    "country": "TW",
+    "score": 90.18,
+    "tier": "gold",
+    "latency": 141,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "122.116.180.77",
+    "port": 8080,
+    "type": "http",
+    "country": "TW",
+    "score": 89.41,
+    "tier": "gold",
+    "latency": 146,
+    "last_checked": "2026-12-27T02:17:39+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
