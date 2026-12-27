@@ -4,10 +4,10 @@
     "port": 80,
     "type": "http",
     "country": "LT",
-    "score": 91.09,
+    "score": 92.2,
     "tier": "gold",
-    "latency": 138,
-    "last_checked": "2026-12-27T02:17:39+00:00",
+    "latency": 136,
+    "last_checked": "2026-12-27T09:15:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,10 +16,10 @@
     "port": 80,
     "type": "http",
     "country": "LT",
-    "score": 89.31,
+    "score": 89.89,
     "tier": "gold",
-    "latency": 147,
-    "last_checked": "2026-12-27T02:17:39+00:00",
+    "latency": 146,
+    "last_checked": "2026-12-27T09:15:39+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

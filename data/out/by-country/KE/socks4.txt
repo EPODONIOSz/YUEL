@@ -1,2 +1,0 @@
-# YUEL · KE · socks4 · 1 proxies · generated 2026-12-27T02:25:23 UTC
-socks4://102.0.44.46:1080

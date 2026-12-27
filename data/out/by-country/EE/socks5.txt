@@ -1,2 +1,0 @@
-# YUEL · EE · socks5 · 1 proxies · generated 2026-12-27T02:25:23 UTC
-socks5://83.97.79.114:8443

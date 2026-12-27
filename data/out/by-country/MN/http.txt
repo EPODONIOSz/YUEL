@@ -1,3 +1,2 @@
-# YUEL · MN · http · 2 proxies · generated 2026-12-27T02:25:23 UTC
-http://202.21.106.35:8080
-http://43.242.241.47:8080
+# YUEL · MN · http · 1 proxies · generated 2026-12-27T09:24:45 UTC
+http://202.179.2.250:8080

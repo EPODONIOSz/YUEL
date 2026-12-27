@@ -1,2 +1,2 @@
-# YUEL · PR · 1 proxies · generated 2026-12-27T02:25:23 UTC
-http://192.203.0.198:999
+# YUEL · PR · 1 proxies · generated 2026-12-27T09:24:45 UTC
+http://200.5.26.3:8087
