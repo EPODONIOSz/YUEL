@@ -1,2 +1,2 @@
-# YUEL · NE · 1 proxies · generated 2026-12-27T21:07:57 UTC
-socks5://154.127.93.126:1080
+# YUEL · NE · 1 proxies · generated 2026-12-28T00:45:20 UTC
+http://154.127.83.187:3128

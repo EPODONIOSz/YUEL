@@ -4,22 +4,10 @@
     "port": 55555,
     "type": "socks4",
     "country": "PR",
-    "score": 93.01,
+    "score": 91.94,
     "tier": "gold",
-    "latency": 135,
-    "last_checked": "2026-12-27T20:58:32+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "192.203.0.166",
-    "port": 999,
-    "type": "http",
-    "country": "PR",
-    "score": 32.72,
-    "tier": "bronze",
-    "latency": 2935,
-    "last_checked": "2026-12-27T20:58:32+00:00",
+    "latency": 140,
+    "last_checked": "2026-12-28T00:37:31+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

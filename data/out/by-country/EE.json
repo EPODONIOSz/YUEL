@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "178.18.147.109",
+    "port": 9050,
+    "type": "socks5",
+    "country": "EE",
+    "score": 69.58,
+    "tier": "silver",
+    "latency": 344,
+    "last_checked": "2026-12-28T00:37:31+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "83.97.79.114",
+    "port": 8443,
+    "type": "socks5",
+    "country": "EE",
+    "score": 59.5,
+    "tier": "silver",
+    "latency": 1256,
+    "last_checked": "2026-12-28T00:37:31+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

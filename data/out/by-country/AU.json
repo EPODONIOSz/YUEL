@@ -1,13 +1,25 @@
 [
   {
+    "ip": "114.111.151.41",
+    "port": 80,
+    "type": "http",
+    "country": "AU",
+    "score": 86.89,
+    "tier": "gold",
+    "latency": 220,
+    "last_checked": "2026-12-28T00:37:31+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
     "ip": "203.23.238.21",
     "port": 80,
     "type": "http",
     "country": "AU",
-    "score": 90.0,
+    "score": 86.52,
     "tier": "gold",
-    "latency": 170,
-    "last_checked": "2026-12-27T20:58:32+00:00",
+    "latency": 185,
+    "last_checked": "2026-12-28T00:37:31+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -16,22 +28,10 @@
     "port": 808,
     "type": "http",
     "country": "AU",
-    "score": 42.11,
-    "tier": "bronze",
-    "latency": 1910,
-    "last_checked": "2026-12-27T20:58:32+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "114.111.151.41",
-    "port": 80,
-    "type": "http",
-    "country": "AU",
-    "score": 33.51,
-    "tier": "bronze",
-    "latency": 2733,
-    "last_checked": "2026-12-27T20:58:32+00:00",
+    "score": 59.58,
+    "tier": "silver",
+    "latency": 1239,
+    "last_checked": "2026-12-28T00:37:31+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
