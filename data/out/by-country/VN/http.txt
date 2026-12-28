@@ -1,4 +1,2 @@
-# YUEL · VN · http · 3 proxies · generated 2026-12-28T00:45:20 UTC
-http://113.161.185.238:3128
-http://113.176.46.96:8080
+# YUEL · VN · http · 1 proxies · generated 2026-12-28T07:47:04 UTC
 http://14.225.240.23:8562

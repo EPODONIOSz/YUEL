@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "173.181.142.228",
+    "port": 80,
+    "type": "http",
+    "country": "CA",
+    "score": 28.46,
+    "tier": "bronze",
+    "latency": 5107,
+    "last_checked": "2026-12-28T07:43:45+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
