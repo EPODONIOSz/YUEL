@@ -1,3 +1,4 @@
-# YUEL · ZA · http · 2 proxies · generated 2026-12-28T07:47:04 UTC
+# YUEL · ZA · http · 3 proxies · generated 2026-12-28T18:41:43 UTC
 http://196.223.129.21:80
-http://102.66.242.7:8080
+http://196.251.213.192:8081
+http://154.117.154.194:8080

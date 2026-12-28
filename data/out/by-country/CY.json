@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "170.168.4.132",
+    "port": 80,
+    "type": "http",
+    "country": "CY",
+    "score": 82.07,
+    "tier": "gold",
+    "latency": 201,
+    "last_checked": "2026-12-28T18:33:34+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

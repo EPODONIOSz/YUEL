@@ -1,4 +1,4 @@
-# YUEL · VE · http · 3 proxies · generated 2026-12-28T07:47:04 UTC
-http://161.22.33.124:999
-http://45.234.61.52:80
-http://45.175.39.64:8080
+# YUEL · VE · http · 3 proxies · generated 2026-12-28T18:41:43 UTC
+http://38.252.110.183:999
+http://38.183.184.249:999
+http://38.41.0.60:11201
