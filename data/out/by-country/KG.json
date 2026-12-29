@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "KG",
-    "score": 87.46,
+    "score": 88.84,
     "tier": "gold",
-    "latency": 188,
-    "last_checked": "2026-12-29T09:56:06+00:00",
+    "latency": 164,
+    "last_checked": "2026-12-29T17:46:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "212.112.106.210",
+    "port": 1080,
+    "type": "socks4",
+    "country": "KG",
+    "score": 83.13,
+    "tier": "gold",
+    "latency": 229,
+    "last_checked": "2026-12-29T17:46:30+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "195.13.182.211",
+    "port": 443,
+    "type": "socks5",
+    "country": "LV",
+    "score": 91.21,
+    "tier": "gold",
+    "latency": 140,
+    "last_checked": "2026-12-29T17:46:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

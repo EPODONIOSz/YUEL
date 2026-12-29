@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "213.6.68.210",
+    "port": 4145,
+    "type": "socks4",
+    "country": "PS",
+    "score": 91.24,
+    "tier": "gold",
+    "latency": 139,
+    "last_checked": "2026-12-29T17:46:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

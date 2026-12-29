@@ -1,2 +1,2 @@
-# YUEL · PY · 1 proxies · generated 2026-12-29T10:05:13 UTC
-http://181.94.197.37:8080
+# YUEL · PY · 1 proxies · generated 2026-12-29T17:55:04 UTC
+socks4://179.189.219.98:4145

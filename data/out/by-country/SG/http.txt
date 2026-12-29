@@ -1,5 +1,5 @@
-# YUEL · SG · http · 4 proxies · generated 2026-12-29T10:05:13 UTC
-http://211.188.50.146:80
+# YUEL · SG · http · 4 proxies · generated 2026-12-29T17:55:04 UTC
 http://217.217.254.94:80
+http://211.188.50.146:80
 http://143.42.66.91:80
 http://96.126.118.190:8090
