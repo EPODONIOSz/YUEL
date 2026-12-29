@@ -1,2 +1,2 @@
-# YUEL · KE · http · 1 proxies · generated 2026-12-29T02:15:46 UTC
-http://102.0.27.66:8080
+# YUEL · KE · http · 1 proxies · generated 2026-12-29T10:05:13 UTC
+http://41.139.201.211:8080

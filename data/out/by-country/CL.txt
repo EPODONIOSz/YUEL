@@ -1,4 +1,5 @@
-# YUEL · CL · 3 proxies · generated 2026-12-29T02:15:46 UTC
-socks5://200.114.67.26:1080
+# YUEL · CL · 4 proxies · generated 2026-12-29T10:05:13 UTC
+http://38.7.206.186:999
 http://152.230.215.123:80
 socks5://164.77.99.83:1080
+http://164.77.99.83:808

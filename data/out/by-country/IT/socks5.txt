@@ -1,0 +1,2 @@
+# YUEL · IT · socks5 · 1 proxies · generated 2026-12-29T10:05:13 UTC
+socks5://77.81.230.90:9050

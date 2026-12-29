@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "SE",
-    "score": 37.16,
+    "score": 47.62,
     "tier": "bronze",
-    "latency": 2133,
-    "last_checked": "2026-12-29T02:08:17+00:00",
+    "latency": 2716,
+    "last_checked": "2026-12-29T09:56:06+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "194.14.207.87",
+    "port": 8001,
+    "type": "http",
+    "country": "SE",
+    "score": 35.32,
+    "tier": "bronze",
+    "latency": 2358,
+    "last_checked": "2026-12-29T09:56:06+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

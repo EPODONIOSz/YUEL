@@ -1,3 +1,5 @@
-# YUEL · VN · http · 2 proxies · generated 2026-12-29T02:15:46 UTC
+# YUEL · VN · http · 4 proxies · generated 2026-12-29T10:05:13 UTC
 http://36.50.135.41:443
-http://123.20.131.191:8080
+http://113.176.46.96:8080
+http://103.82.20.76:8080
+http://14.225.240.23:8562
