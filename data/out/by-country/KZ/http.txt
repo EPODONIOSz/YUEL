@@ -1,2 +1,4 @@
-# YUEL · KZ · http · 1 proxies · generated 2026-12-29T17:55:04 UTC
+# YUEL · KZ · http · 3 proxies · generated 2026-12-29T23:12:40 UTC
 http://72.56.73.23:80
+http://92.240.243.117:81
+http://85.116.179.6:8080

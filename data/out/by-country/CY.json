@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "CY",
-    "score": 91.0,
+    "score": 87.75,
     "tier": "gold",
-    "latency": 146,
-    "last_checked": "2026-12-29T17:46:30+00:00",
+    "latency": 204,
+    "last_checked": "2026-12-29T23:05:59+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "170.168.4.66",
+    "port": 10808,
+    "type": "socks5",
+    "country": "CY",
+    "score": 74.4,
+    "tier": "silver",
+    "latency": 404,
+    "last_checked": "2026-12-29T23:05:59+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

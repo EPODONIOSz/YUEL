@@ -1,13 +1,13 @@
 [
   {
-    "ip": "168.234.75.168",
-    "port": 80,
+    "ip": "200.119.141.114",
+    "port": 999,
     "type": "http",
     "country": "GT",
-    "score": 98.92,
-    "tier": "gold",
-    "latency": 52,
-    "last_checked": "2026-12-29T17:46:30+00:00",
+    "score": 74.97,
+    "tier": "silver",
+    "latency": 264,
+    "last_checked": "2026-12-29T23:05:59+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

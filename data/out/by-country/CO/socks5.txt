@@ -1,2 +1,2 @@
-# YUEL · CO · socks5 · 1 proxies · generated 2026-12-29T17:55:04 UTC
-socks5://177.253.134.154:1080
+# YUEL · CO · socks5 · 1 proxies · generated 2026-12-29T23:12:40 UTC
+socks5://181.129.84.158:1080
