@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "KZ",
-    "score": 86.43,
+    "score": 96.07,
     "tier": "gold",
-    "latency": 169,
-    "last_checked": "2026-12-28T18:33:34+00:00",
+    "latency": 98,
+    "last_checked": "2026-12-29T02:08:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "91.185.20.162",
+    "port": 8080,
+    "type": "http",
+    "country": "KZ",
+    "score": 81.57,
+    "tier": "gold",
+    "latency": 218,
+    "last_checked": "2026-12-29T02:08:17+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

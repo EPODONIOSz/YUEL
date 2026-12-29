@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "94.26.106.100",
+    "port": 3128,
+    "type": "socks5",
+    "country": "SC",
+    "score": 94.32,
+    "tier": "gold",
+    "latency": 111,
+    "last_checked": "2026-12-29T02:08:17+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
