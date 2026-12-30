@@ -1,3 +1,4 @@
-# YUEL · ES · http · 2 proxies · generated 2026-12-30T03:37:56 UTC
+# YUEL · ES · http · 3 proxies · generated 2026-12-30T11:17:59 UTC
 http://195.114.209.50:80
-http://81.34.115.5:3128
+http://194.224.186.253:8000
+http://194.224.186.252:8000

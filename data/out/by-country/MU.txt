@@ -1,0 +1,2 @@
+# YUEL · MU · 1 proxies · generated 2026-12-30T11:17:59 UTC
+socks4://105.27.180.194:1080

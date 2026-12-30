@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "202.21.115.178",
+    "port": 8080,
+    "type": "http",
+    "country": "MN",
+    "score": 72.18,
+    "tier": "silver",
+    "latency": 392,
+    "last_checked": "2026-12-30T11:09:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "203.174.26.141",
+    "port": 4153,
+    "type": "socks4",
+    "country": "MN",
+    "score": 71.73,
+    "tier": "silver",
+    "latency": 425,
+    "last_checked": "2026-12-30T11:09:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

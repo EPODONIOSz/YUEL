@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "102.207.176.52",
+    "port": 1080,
+    "type": "socks5",
+    "country": "KM",
+    "score": 77.76,
+    "tier": "silver",
+    "latency": 428,
+    "last_checked": "2026-12-30T11:09:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.223.123.27",
+    "port": 3128,
+    "type": "http",
+    "country": "KM",
+    "score": 38.61,
+    "tier": "bronze",
+    "latency": 1691,
+    "last_checked": "2026-12-30T11:09:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

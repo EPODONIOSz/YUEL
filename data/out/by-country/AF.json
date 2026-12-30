@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "203.171.115.116",
+    "port": 8080,
+    "type": "http",
+    "country": "AF",
+    "score": 70.03,
+    "tier": "silver",
+    "latency": 634,
+    "last_checked": "2026-12-30T11:09:21+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

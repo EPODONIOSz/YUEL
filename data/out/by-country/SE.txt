@@ -1,2 +1,2 @@
-# YUEL · SE · 1 proxies · generated 2026-12-30T03:37:56 UTC
-http://194.14.207.87:80
+# YUEL · SE · 1 proxies · generated 2026-12-30T11:17:59 UTC
+http://46.39.105.157:8080
