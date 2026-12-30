@@ -1,5 +1,4 @@
-# YUEL · CL · http · 4 proxies · generated 2026-12-30T11:17:59 UTC
+# YUEL · CL · http · 3 proxies · generated 2026-12-30T18:52:31 UTC
 http://152.230.215.123:80
-http://190.96.1.172:999
-http://164.77.99.83:808
-http://45.232.211.130:999
+http://200.111.104.59:3128
+http://38.7.195.110:999

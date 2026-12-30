@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "type": "socks4",
+    "country": "TW",
+    "score": 96.09,
+    "tier": "gold",
+    "latency": 139,
+    "last_checked": "2026-12-30T18:44:18+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

@@ -1,2 +1,2 @@
-# YUEL · LY · http · 1 proxies · generated 2026-12-30T11:17:59 UTC
-http://102.38.30.24:8080
+# YUEL · LY · http · 1 proxies · generated 2026-12-30T18:52:31 UTC
+http://102.68.128.212:8080

@@ -1,2 +1,0 @@
-# YUEL · MW · socks4 · 1 proxies · generated 2026-12-30T11:17:59 UTC
-socks4://41.190.92.50:60606

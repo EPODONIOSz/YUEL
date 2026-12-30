@@ -1,4 +1,4 @@
-# YUEL · AR · http · 3 proxies · generated 2026-12-30T11:17:59 UTC
-http://190.120.186.15:999
+# YUEL · AR · http · 3 proxies · generated 2026-12-30T18:52:31 UTC
+http://190.123.83.137:999
+http://200.70.35.2:8080
 http://45.186.23.2:8080
-http://131.221.65.109:8090
