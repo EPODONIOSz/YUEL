@@ -1,2 +1,0 @@
-# YUEL · MG · socks5 · 1 proxies · generated 2026-12-29T23:12:40 UTC
-socks5://102.18.12.102:1080

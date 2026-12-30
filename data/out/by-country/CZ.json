@@ -1,13 +1,13 @@
 [
   {
-    "ip": "185.199.85.91",
+    "ip": "185.199.85.54",
     "port": 1080,
-    "type": "socks5",
+    "type": "socks4",
     "country": "CZ",
-    "score": 82.83,
+    "score": 93.0,
     "tier": "gold",
-    "latency": 233,
-    "last_checked": "2026-12-29T23:05:59+00:00",
+    "latency": 127,
+    "last_checked": "2026-12-30T03:30:46+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

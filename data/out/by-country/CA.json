@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "70.38.101.182",
+    "port": 40000,
+    "type": "socks5",
+    "country": "CA",
+    "score": 99.11,
+    "tier": "gold",
+    "latency": 72,
+    "last_checked": "2026-12-30T03:30:46+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "209.97.204.27",
+    "port": 8080,
+    "type": "http",
+    "country": "CA",
+    "score": 62.43,
+    "tier": "silver",
+    "latency": 965,
+    "last_checked": "2026-12-30T03:30:46+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
