@@ -1,4 +1,4 @@
-# YUEL · DO · 3 proxies · generated 2026-12-31T00:29:59 UTC
-socks4://190.93.188.195:1080
-http://154.88.164.160:999
+# YUEL · DO · 3 proxies · generated 2026-12-31T07:18:20 UTC
 http://38.76.251.238:999
+http://152.0.42.77:8080
+http://154.88.132.50:8080

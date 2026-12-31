@@ -1,2 +1,2 @@
-# YUEL · NG · http · 1 proxies · generated 2026-12-31T00:29:59 UTC
-http://45.222.97.238:3128
+# YUEL · NG · http · 1 proxies · generated 2026-12-31T07:18:20 UTC
+http://102.212.41.100:3128

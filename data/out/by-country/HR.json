@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "178.254.186.1",
+    "port": 6666,
+    "type": "http",
+    "country": "HR",
+    "score": 30.69,
+    "tier": "bronze",
+    "latency": 3411,
+    "last_checked": "2026-12-31T07:06:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

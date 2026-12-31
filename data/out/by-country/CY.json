@@ -4,10 +4,22 @@
     "port": 80,
     "type": "http",
     "country": "CY",
-    "score": 89.68,
+    "score": 87.89,
     "tier": "gold",
-    "latency": 155,
-    "last_checked": "2026-12-31T00:22:48+00:00",
+    "latency": 153,
+    "last_checked": "2026-12-31T07:06:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "212.31.100.138",
+    "port": 4153,
+    "type": "socks4",
+    "country": "CY",
+    "score": 85.95,
+    "tier": "gold",
+    "latency": 163,
+    "last_checked": "2026-12-31T07:06:30+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

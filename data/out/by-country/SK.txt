@@ -1,2 +1,2 @@
-# YUEL · SK · 1 proxies · generated 2026-12-31T00:29:59 UTC
-http://45.129.141.174:3128
+# YUEL · SK · 1 proxies · generated 2026-12-31T07:18:20 UTC
+socks4://185.110.142.164:1080

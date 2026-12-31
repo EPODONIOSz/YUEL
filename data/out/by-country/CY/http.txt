@@ -1,2 +1,2 @@
-# YUEL · CY · http · 1 proxies · generated 2026-12-31T00:29:59 UTC
+# YUEL · CY · http · 1 proxies · generated 2026-12-31T07:18:20 UTC
 http://170.168.4.132:80
