@@ -1,25 +1,13 @@
 [
   {
-    "ip": "109.224.22.35",
+    "ip": "109.224.22.34",
     "port": 51372,
     "type": "socks4",
     "country": "IQ",
-    "score": 76.12,
-    "tier": "silver",
-    "latency": 253,
-    "last_checked": "2026-12-31T15:40:50+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "31.7.86.35",
-    "port": 1080,
-    "type": "socks4",
-    "country": "IQ",
-    "score": 73.39,
-    "tier": "silver",
-    "latency": 273,
-    "last_checked": "2026-12-31T15:40:50+00:00",
+    "score": 84.81,
+    "tier": "gold",
+    "latency": 211,
+    "last_checked": "2026-12-31T21:47:33+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

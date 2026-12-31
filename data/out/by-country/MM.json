@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "103.153.202.201",
+    "port": 8181,
+    "type": "http",
+    "country": "MM",
+    "score": 42.25,
+    "tier": "bronze",
+    "latency": 1672,
+    "last_checked": "2026-12-31T21:47:33+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

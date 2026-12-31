@@ -1,2 +1,0 @@
-# YUEL · SC · socks5 · 1 proxies · generated 2026-12-31T15:49:55 UTC
-socks5://94.26.106.100:3128

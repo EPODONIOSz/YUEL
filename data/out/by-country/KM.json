@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "102.223.120.77",
+    "port": 3128,
+    "type": "http",
+    "country": "KM",
+    "score": 69.11,
+    "tier": "silver",
+    "latency": 439,
+    "last_checked": "2026-12-31T21:47:33+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

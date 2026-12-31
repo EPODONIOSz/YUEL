@@ -1,13 +1,13 @@
 [
   {
-    "ip": "77.240.102.149",
-    "port": 800,
+    "ip": "95.129.101.73",
+    "port": 80,
     "type": "http",
     "country": "CZ",
-    "score": 83.05,
-    "tier": "gold",
-    "latency": 206,
-    "last_checked": "2026-12-31T15:40:50+00:00",
+    "score": 27.38,
+    "tier": "bronze",
+    "latency": 6985,
+    "last_checked": "2026-12-31T21:47:33+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
