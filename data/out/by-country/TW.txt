@@ -1,2 +1,4 @@
-# YUEL · TW · 1 proxies · generated 2026-12-30T18:52:31 UTC
-socks4://211.22.151.163:60909
+# YUEL · TW · 3 proxies · generated 2026-12-31T00:29:59 UTC
+http://220.128.223.136:8082
+http://220.128.223.136:8083
+http://60.251.191.5:80

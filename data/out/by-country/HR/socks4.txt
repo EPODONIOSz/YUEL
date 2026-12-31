@@ -1,2 +1,0 @@
-# YUEL · HR · socks4 · 1 proxies · generated 2026-12-30T18:52:31 UTC
-socks4://212.92.204.54:1080

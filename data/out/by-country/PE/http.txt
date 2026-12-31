@@ -1,3 +1,0 @@
-# YUEL · PE · http · 2 proxies · generated 2026-12-30T18:52:31 UTC
-http://200.60.102.51:8080
-http://64.76.73.131:999

@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "217.215.74.95",
+    "port": 1080,
+    "type": "socks4",
+    "country": "SE",
+    "score": 89.55,
+    "tier": "gold",
+    "latency": 156,
+    "last_checked": "2026-12-31T00:22:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "194.14.207.87",
+    "port": 8001,
+    "type": "http",
+    "country": "SE",
+    "score": 46.26,
+    "tier": "bronze",
+    "latency": 2480,
+    "last_checked": "2026-12-31T00:22:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

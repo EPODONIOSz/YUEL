@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "208.163.39.218",
+    "port": 53281,
+    "type": "http",
+    "country": "JM",
+    "score": 95.76,
+    "tier": "gold",
+    "latency": 108,
+    "last_checked": "2026-12-31T00:22:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

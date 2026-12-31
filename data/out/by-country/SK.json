@@ -1,13 +1,13 @@
 [
   {
-    "ip": "213.81.159.123",
-    "port": 8080,
+    "ip": "45.129.141.174",
+    "port": 3128,
     "type": "http",
     "country": "SK",
-    "score": 43.6,
+    "score": 39.74,
     "tier": "bronze",
-    "latency": 1950,
-    "last_checked": "2026-12-30T18:44:18+00:00",
+    "latency": 1592,
+    "last_checked": "2026-12-31T00:22:48+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

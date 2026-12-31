@@ -1,2 +1,2 @@
-# YUEL · CL · socks4 · 1 proxies · generated 2026-12-30T18:52:31 UTC
+# YUEL · CL · socks4 · 1 proxies · generated 2026-12-31T00:29:59 UTC
 socks4://200.114.67.27:1080

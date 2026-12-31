@@ -1,13 +1,13 @@
 [
   {
-    "ip": "131.222.213.79",
+    "ip": "131.222.213.76",
     "port": 8080,
     "type": "http",
     "country": "AE",
-    "score": 32.47,
-    "tier": "bronze",
-    "latency": 2983,
-    "last_checked": "2026-12-30T18:44:18+00:00",
+    "score": 65.01,
+    "tier": "silver",
+    "latency": 465,
+    "last_checked": "2026-12-31T00:22:48+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

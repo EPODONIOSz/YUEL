@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "45.229.168.118",
+    "port": 1080,
+    "type": "socks4",
+    "country": "PY",
+    "score": 83.09,
+    "tier": "gold",
+    "latency": 193,
+    "last_checked": "2026-12-31T00:22:48+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
