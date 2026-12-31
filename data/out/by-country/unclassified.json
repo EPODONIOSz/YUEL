@@ -1,14 +1,1 @@
-[
-  {
-    "ip": "103.175.84.2",
-    "port": 80,
-    "type": "http",
-    "country": "unclassified",
-    "score": 40.33,
-    "tier": "bronze",
-    "latency": 1843,
-    "last_checked": "2026-12-31T07:06:30+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  }
-]
+[]

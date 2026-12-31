@@ -1,2 +1,0 @@
-# YUEL · WS · 1 proxies · generated 2026-12-31T07:18:20 UTC
-socks4://202.87.210.20:57833

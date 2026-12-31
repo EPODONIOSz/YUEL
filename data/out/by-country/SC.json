@@ -1,13 +1,13 @@
 [
   {
-    "ip": "102.220.91.62",
-    "port": 1081,
+    "ip": "94.26.106.100",
+    "port": 3128,
     "type": "socks5",
     "country": "SC",
-    "score": 72.55,
-    "tier": "silver",
-    "latency": 421,
-    "last_checked": "2026-12-31T07:06:30+00:00",
+    "score": 93.3,
+    "tier": "gold",
+    "latency": 136,
+    "last_checked": "2026-12-31T15:40:50+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

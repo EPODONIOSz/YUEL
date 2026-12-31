@@ -4,10 +4,22 @@
     "port": 1080,
     "type": "socks5",
     "country": "MW",
-    "score": 73.08,
+    "score": 67.99,
     "tier": "silver",
-    "latency": 361,
-    "last_checked": "2026-12-31T07:06:30+00:00",
+    "latency": 366,
+    "last_checked": "2026-12-31T15:40:50+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "41.190.92.50",
+    "port": 60606,
+    "type": "socks4",
+    "country": "MW",
+    "score": 66.26,
+    "tier": "silver",
+    "latency": 414,
+    "last_checked": "2026-12-31T15:40:50+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

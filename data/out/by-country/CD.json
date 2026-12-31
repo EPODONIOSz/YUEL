@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "102.222.231.25",
+    "port": 2333,
+    "type": "http",
+    "country": "CD",
+    "score": 63.0,
+    "tier": "silver",
+    "latency": 552,
+    "last_checked": "2026-12-31T15:40:50+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
