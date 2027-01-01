@@ -1,2 +1,0 @@
-# YUEL · MX · socks5 · 1 proxies · generated 2026-12-31T21:55:35 UTC
-socks5://187.251.233.237:1080

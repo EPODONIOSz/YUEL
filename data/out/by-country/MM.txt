@@ -1,2 +1,2 @@
-# YUEL · MM · 1 proxies · generated 2026-12-31T21:55:35 UTC
-http://103.153.202.201:8181
+# YUEL · MM · 1 proxies · generated 2027-01-01T02:35:28 UTC
+socks4://136.228.163.150:5678
