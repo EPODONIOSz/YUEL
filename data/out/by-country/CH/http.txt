@@ -1,5 +1,5 @@
-# YUEL · CH · http · 4 proxies · generated 2027-01-01T10:12:42 UTC
-http://185.85.111.18:80
+# YUEL · CH · http · 4 proxies · generated 2027-01-01T18:19:06 UTC
 http://165.225.66.40:11588
 http://165.225.66.42:11589
 http://165.225.66.42:11588
+http://165.225.66.41:11589

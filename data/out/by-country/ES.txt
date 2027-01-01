@@ -1,4 +1,2 @@
-# YUEL · ES · 3 proxies · generated 2027-01-01T10:12:42 UTC
-socks4://185.130.219.11:4153
+# YUEL · ES · 1 proxies · generated 2027-01-01T18:19:06 UTC
 http://195.114.209.50:80
-socks5://91.126.220.227:1080

@@ -1,13 +1,13 @@
 [
   {
-    "ip": "45.5.57.58",
+    "ip": "209.14.108.103",
     "port": 999,
     "type": "http",
     "country": "PE",
-    "score": 39.64,
-    "tier": "bronze",
-    "latency": 1823,
-    "last_checked": "2027-01-01T10:05:09+00:00",
+    "score": 86.35,
+    "tier": "gold",
+    "latency": 203,
+    "last_checked": "2027-01-01T18:09:18+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

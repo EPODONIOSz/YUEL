@@ -1,2 +1,2 @@
-# YUEL · LV · 1 proxies · generated 2027-01-01T10:12:42 UTC
-socks5://195.13.182.211:8080
+# YUEL · LV · 1 proxies · generated 2027-01-01T18:19:06 UTC
+http://77.38.244.214:80

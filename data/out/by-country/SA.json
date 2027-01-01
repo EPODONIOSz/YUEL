@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "206.245.166.167",
+    "port": 8443,
+    "type": "socks5",
+    "country": "SA",
+    "score": 43.72,
+    "tier": "bronze",
+    "latency": 1292,
+    "last_checked": "2027-01-01T18:09:18+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

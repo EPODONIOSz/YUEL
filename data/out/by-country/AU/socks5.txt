@@ -1,0 +1,2 @@
+# YUEL · AU · socks5 · 1 proxies · generated 2027-01-01T18:19:06 UTC
+socks5://103.248.47.230:1080

@@ -1,25 +1,13 @@
 [
   {
-    "ip": "220.116.142.217",
-    "port": 80,
-    "type": "http",
-    "country": "KR",
-    "score": 90.62,
-    "tier": "gold",
-    "latency": 152,
-    "last_checked": "2027-01-01T10:05:09+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
     "ip": "183.106.215.208",
     "port": 1080,
     "type": "socks5",
     "country": "KR",
-    "score": 89.51,
+    "score": 92.73,
     "tier": "gold",
-    "latency": 191,
-    "last_checked": "2027-01-01T10:05:09+00:00",
+    "latency": 172,
+    "last_checked": "2027-01-01T18:09:18+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -28,10 +16,10 @@
     "port": 1090,
     "type": "socks5",
     "country": "KR",
-    "score": 89.04,
+    "score": 91.98,
     "tier": "gold",
-    "latency": 198,
-    "last_checked": "2027-01-01T10:05:09+00:00",
+    "latency": 179,
+    "last_checked": "2027-01-01T18:09:18+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   },
@@ -40,10 +28,10 @@
     "port": 80,
     "type": "http",
     "country": "KR",
-    "score": 84.57,
+    "score": 87.31,
     "tier": "gold",
-    "latency": 220,
-    "last_checked": "2027-01-01T10:05:09+00:00",
+    "latency": 194,
+    "last_checked": "2027-01-01T18:09:18+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
