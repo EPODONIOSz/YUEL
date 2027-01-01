@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.43.189.253",
+    "port": 3629,
+    "type": "socks4",
+    "country": "AZ",
+    "score": 76.51,
+    "tier": "silver",
+    "latency": 290,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

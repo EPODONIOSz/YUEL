@@ -1,2 +1,2 @@
-# YUEL · KH · http · 1 proxies · generated 2027-01-01T02:35:28 UTC
-http://203.95.198.154:8080
+# YUEL · KH · http · 1 proxies · generated 2027-01-01T10:12:42 UTC
+http://50.114.33.224:8080

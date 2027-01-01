@@ -1,2 +1,2 @@
-# YUEL · IR · http · 1 proxies · generated 2027-01-01T02:35:28 UTC
-http://185.142.156.203:80
+# YUEL · IR · http · 1 proxies · generated 2027-01-01T10:12:42 UTC
+http://5.160.126.125:3128

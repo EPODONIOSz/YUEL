@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "102.38.13.135",
+    "port": 1080,
+    "type": "socks4",
+    "country": "LY",
+    "score": 74.85,
+    "tier": "silver",
+    "latency": 345,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "102.68.129.54",
+    "port": 8080,
+    "type": "http",
+    "country": "LY",
+    "score": 71.0,
+    "tier": "silver",
+    "latency": 598,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

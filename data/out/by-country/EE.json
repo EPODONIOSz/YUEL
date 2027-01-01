@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "185.28.119.138",
+    "port": 443,
+    "type": "http",
+    "country": "EE",
+    "score": 86.29,
+    "tier": "gold",
+    "latency": 234,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.157.111.3",
+    "port": 5678,
+    "type": "socks4",
+    "country": "EE",
+    "score": 85.64,
+    "tier": "gold",
+    "latency": 204,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

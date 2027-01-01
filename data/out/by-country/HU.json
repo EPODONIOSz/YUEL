@@ -1,13 +1,13 @@
 [
   {
-    "ip": "91.82.46.156",
-    "port": 56665,
+    "ip": "178.48.13.177",
+    "port": 80,
     "type": "socks4",
     "country": "HU",
-    "score": 82.18,
+    "score": 84.98,
     "tier": "gold",
-    "latency": 216,
-    "last_checked": "2027-01-01T02:29:03+00:00",
+    "latency": 215,
+    "last_checked": "2027-01-01T10:05:09+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

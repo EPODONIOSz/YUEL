@@ -1,2 +1,0 @@
-# YUEL · PS · socks4 · 1 proxies · generated 2027-01-01T02:35:28 UTC
-socks4://93.184.7.26:1080

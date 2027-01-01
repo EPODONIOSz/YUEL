@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "170.168.4.132",
+    "port": 80,
+    "type": "http",
+    "country": "CY",
+    "score": 87.18,
+    "tier": "gold",
+    "latency": 184,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "93.115.18.235",
+    "port": 8008,
+    "type": "socks5",
+    "country": "CY",
+    "score": 76.42,
+    "tier": "silver",
+    "latency": 290,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

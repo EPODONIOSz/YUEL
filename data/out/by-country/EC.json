@@ -1,37 +1,61 @@
 [
   {
+    "ip": "190.12.150.244",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 95.09,
+    "tier": "gold",
+    "latency": 109,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "177.234.217.89",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 93.14,
+    "tier": "gold",
+    "latency": 128,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "177.234.217.43",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 90.82,
+    "tier": "gold",
+    "latency": 150,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "45.229.17.146",
+    "port": 999,
+    "type": "http",
+    "country": "EC",
+    "score": 71.06,
+    "tier": "silver",
+    "latency": 595,
+    "last_checked": "2027-01-01T10:05:09+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
     "ip": "177.234.217.83",
     "port": 999,
     "type": "http",
     "country": "EC",
-    "score": 91.69,
-    "tier": "gold",
-    "latency": 137,
-    "last_checked": "2027-01-01T02:29:03+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "177.234.217.92",
-    "port": 999,
-    "type": "http",
-    "country": "EC",
-    "score": 91.35,
-    "tier": "gold",
-    "latency": 144,
-    "last_checked": "2027-01-01T02:29:03+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "186.5.94.207",
-    "port": 999,
-    "type": "http",
-    "country": "EC",
-    "score": 27.95,
+    "score": 46.25,
     "tier": "bronze",
-    "latency": 6461,
-    "last_checked": "2027-01-01T02:29:03+00:00",
+    "latency": 1208,
+    "last_checked": "2027-01-01T10:05:09+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }
