@@ -1,0 +1,2 @@
+# YUEL · BT · socks4 · 1 proxies · generated 2027-01-02T00:11:08 UTC
+socks4://202.144.134.150:5678

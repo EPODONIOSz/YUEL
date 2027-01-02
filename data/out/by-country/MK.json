@@ -1,13 +1,13 @@
 [
   {
-    "ip": "62.162.215.250",
-    "port": 1080,
-    "type": "socks5",
+    "ip": "185.226.0.97",
+    "port": 8081,
+    "type": "http",
     "country": "MK",
-    "score": 85.79,
+    "score": 81.05,
     "tier": "gold",
-    "latency": 207,
-    "last_checked": "2027-01-01T18:09:18+00:00",
+    "latency": 192,
+    "last_checked": "2027-01-02T00:02:14+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

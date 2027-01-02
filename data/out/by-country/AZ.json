@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "94.20.247.34",
+    "port": 8080,
+    "type": "http",
+    "country": "AZ",
+    "score": 70.34,
+    "tier": "silver",
+    "latency": 275,
+    "last_checked": "2027-01-02T00:02:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

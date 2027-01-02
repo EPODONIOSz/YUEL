@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "45.114.63.131",
+    "port": 9100,
+    "type": "socks5",
+    "country": "AE",
+    "score": 63.97,
+    "tier": "silver",
+    "latency": 704,
+    "last_checked": "2027-01-02T00:02:14+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

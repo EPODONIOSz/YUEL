@@ -1,5 +1,2 @@
-# YUEL · AR · socks4 · 4 proxies · generated 2027-01-01T18:19:06 UTC
-socks4://45.172.176.1:59341
-socks4://200.43.43.118:4145
-socks4://200.43.43.126:4145
-socks4://198.12.37.25:1080
+# YUEL · AR · socks4 · 1 proxies · generated 2027-01-02T00:11:08 UTC
+socks4://200.16.211.68:4153
