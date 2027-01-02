@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "198.105.123.120",
+    "port": 8443,
+    "type": "socks5",
+    "country": "SA",
+    "score": 86.34,
+    "tier": "gold",
+    "latency": 191,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "206.245.166.167",
+    "port": 8443,
+    "type": "socks5",
+    "country": "SA",
+    "score": 64.72,
+    "tier": "silver",
+    "latency": 599,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

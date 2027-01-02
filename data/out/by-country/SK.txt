@@ -1,2 +1,0 @@
-# YUEL · SK · 1 proxies · generated 2027-01-02T00:11:08 UTC
-socks4://185.110.142.164:1080

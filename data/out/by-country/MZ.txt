@@ -1,2 +1,0 @@
-# YUEL · MZ · 1 proxies · generated 2027-01-02T00:11:08 UTC
-socks4://160.119.159.98:1080

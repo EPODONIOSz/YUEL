@@ -1,2 +1,0 @@
-# YUEL · QA · 1 proxies · generated 2027-01-02T00:11:08 UTC
-http://78.101.222.196:8080

@@ -4,10 +4,22 @@
     "port": 3128,
     "type": "http",
     "country": "IT",
-    "score": 31.02,
+    "score": 87.78,
+    "tier": "gold",
+    "latency": 159,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "66.71.134.178",
+    "port": 3128,
+    "type": "http",
+    "country": "IT",
+    "score": 29.78,
     "tier": "bronze",
-    "latency": 3505,
-    "last_checked": "2027-01-02T00:02:14+00:00",
+    "latency": 3477,
+    "last_checked": "2027-01-02T05:00:03+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

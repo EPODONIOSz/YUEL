@@ -1,2 +1,4 @@
-# YUEL · AZ · 1 proxies · generated 2027-01-02T00:11:08 UTC
+# YUEL · AZ · 3 proxies · generated 2027-01-02T05:09:42 UTC
 http://94.20.247.34:8080
+http://185.129.0.78:8080
+socks4://185.43.189.253:3629

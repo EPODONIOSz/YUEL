@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "102.220.91.62",
+    "port": 1080,
+    "type": "socks5",
+    "country": "SC",
+    "score": 73.32,
+    "tier": "silver",
+    "latency": 465,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

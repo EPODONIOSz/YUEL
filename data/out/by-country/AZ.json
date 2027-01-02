@@ -4,10 +4,34 @@
     "port": 8080,
     "type": "http",
     "country": "AZ",
-    "score": 70.34,
+    "score": 76.44,
     "tier": "silver",
-    "latency": 275,
-    "last_checked": "2027-01-02T00:02:14+00:00",
+    "latency": 316,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.129.0.78",
+    "port": 8080,
+    "type": "http",
+    "country": "AZ",
+    "score": 72.36,
+    "tier": "silver",
+    "latency": 274,
+    "last_checked": "2027-01-02T05:00:03+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "185.43.189.253",
+    "port": 3629,
+    "type": "socks4",
+    "country": "AZ",
+    "score": 71.92,
+    "tier": "silver",
+    "latency": 281,
+    "last_checked": "2027-01-02T05:00:03+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

@@ -1,0 +1,3 @@
+# YUEL · SA · socks5 · 2 proxies · generated 2027-01-02T05:09:42 UTC
+socks5://198.105.123.120:8443
+socks5://206.245.166.167:8443
