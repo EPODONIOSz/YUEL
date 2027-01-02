@@ -1,2 +1,2 @@
-# YUEL · MU · 1 proxies · generated 2027-01-02T12:11:25 UTC
-http://102.134.19.170:8080
+# YUEL · MU · 1 proxies · generated 2027-01-02T18:10:07 UTC
+http://105.22.37.218:8080

@@ -1,2 +1,0 @@
-# YUEL · KZ · socks4 · 1 proxies · generated 2027-01-02T12:11:25 UTC
-socks4://95.182.107.210:1080

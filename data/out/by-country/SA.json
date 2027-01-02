@@ -1,13 +1,13 @@
 [
   {
-    "ip": "206.245.166.167",
-    "port": 8443,
-    "type": "socks5",
+    "ip": "103.68.111.162",
+    "port": 80,
+    "type": "http",
     "country": "SA",
-    "score": 95.18,
+    "score": 95.5,
     "tier": "gold",
-    "latency": 101,
-    "last_checked": "2027-01-02T12:01:37+00:00",
+    "latency": 103,
+    "last_checked": "2027-01-02T17:58:30+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

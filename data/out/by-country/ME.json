@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "62.4.52.68",
+    "port": 1080,
+    "type": "socks5",
+    "country": "ME",
+    "score": 76.31,
+    "tier": "silver",
+    "latency": 372,
+    "last_checked": "2027-01-02T17:58:30+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

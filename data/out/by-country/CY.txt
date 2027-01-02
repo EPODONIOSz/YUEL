@@ -1,3 +1,2 @@
-# YUEL · CY · 2 proxies · generated 2027-01-02T12:11:25 UTC
+# YUEL · CY · 1 proxies · generated 2027-01-02T18:10:07 UTC
 http://170.168.4.132:80
-socks4://212.31.100.138:4153

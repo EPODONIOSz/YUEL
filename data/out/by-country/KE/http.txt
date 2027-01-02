@@ -1,4 +1,3 @@
-# YUEL · KE · http · 3 proxies · generated 2027-01-02T12:11:25 UTC
-http://102.210.154.230:8080
-http://102.0.28.78:8083
-http://102.215.79.167:8080
+# YUEL · KE · http · 2 proxies · generated 2027-01-02T18:10:07 UTC
+http://102.213.179.113:8080
+http://41.139.215.77:8080

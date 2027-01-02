@@ -1,3 +1,2 @@
-# YUEL · PE · 2 proxies · generated 2027-01-02T12:11:25 UTC
-http://190.43.92.156:999
-http://179.63.6.239:999
+# YUEL · PE · 1 proxies · generated 2027-01-02T18:10:07 UTC
+http://200.121.48.105:999

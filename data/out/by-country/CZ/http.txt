@@ -1,3 +1,2 @@
-# YUEL · CZ · http · 2 proxies · generated 2027-01-02T12:11:25 UTC
-http://185.160.20.215:8080
+# YUEL · CZ · http · 1 proxies · generated 2027-01-02T18:10:07 UTC
 http://95.129.101.73:80

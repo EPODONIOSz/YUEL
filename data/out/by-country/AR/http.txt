@@ -1,6 +1,3 @@
-# YUEL · AR · http · 5 proxies · generated 2027-01-02T12:11:25 UTC
+# YUEL · AR · http · 2 proxies · generated 2027-01-02T18:10:07 UTC
 http://45.186.23.2:8080
-http://190.15.194.72:8080
-http://45.65.225.17:999
-http://181.111.164.211:999
-http://152.169.106.145:8080
+http://190.123.83.137:999
