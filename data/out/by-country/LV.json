@@ -1,0 +1,26 @@
+[
+  {
+    "ip": "195.13.182.211",
+    "port": 443,
+    "type": "socks5",
+    "country": "LV",
+    "score": 88.77,
+    "tier": "gold",
+    "latency": 149,
+    "last_checked": "2027-01-02T12:01:37+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
+    "ip": "195.13.182.211",
+    "port": 20612,
+    "type": "http",
+    "country": "LV",
+    "score": 87.76,
+    "tier": "gold",
+    "latency": 156,
+    "last_checked": "2027-01-02T12:01:37+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]

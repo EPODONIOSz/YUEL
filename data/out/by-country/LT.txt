@@ -1,4 +1,6 @@
-# YUEL · LT · 3 proxies · generated 2027-01-02T05:09:42 UTC
+# YUEL · LT · 5 proxies · generated 2027-01-02T12:11:25 UTC
 http://141.136.42.164:80
 http://93.127.163.52:80
+socks4://81.7.112.174:4145
+http://84.55.46.85:8080
 socks5://80.209.227.196:8443

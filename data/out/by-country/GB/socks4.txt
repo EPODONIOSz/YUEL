@@ -1,0 +1,2 @@
+# YUEL · GB · socks4 · 1 proxies · generated 2027-01-02T12:11:25 UTC
+socks4://41.220.240.58:1080

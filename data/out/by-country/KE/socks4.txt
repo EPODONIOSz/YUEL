@@ -1,2 +1,4 @@
-# YUEL · KE · socks4 · 1 proxies · generated 2027-01-02T05:09:42 UTC
+# YUEL · KE · socks4 · 3 proxies · generated 2027-01-02T12:11:25 UTC
+socks4://41.139.159.185:1080
 socks4://102.0.35.254:1080
+socks4://154.79.246.102:1080

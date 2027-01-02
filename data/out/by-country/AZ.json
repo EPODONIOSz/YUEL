@@ -1,37 +1,25 @@
 [
   {
+    "ip": "185.220.183.102",
+    "port": 1080,
+    "type": "socks5",
+    "country": "AZ",
+    "score": 84.92,
+    "tier": "gold",
+    "latency": 209,
+    "last_checked": "2027-01-02T12:01:37+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  },
+  {
     "ip": "94.20.247.34",
     "port": 8080,
     "type": "http",
     "country": "AZ",
-    "score": 76.44,
-    "tier": "silver",
-    "latency": 316,
-    "last_checked": "2027-01-02T05:00:03+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "185.129.0.78",
-    "port": 8080,
-    "type": "http",
-    "country": "AZ",
-    "score": 72.36,
-    "tier": "silver",
-    "latency": 274,
-    "last_checked": "2027-01-02T05:00:03+00:00",
-    "consecutive_successes": 1,
-    "consecutive_failures": 0
-  },
-  {
-    "ip": "185.43.189.253",
-    "port": 3629,
-    "type": "socks4",
-    "country": "AZ",
-    "score": 71.92,
-    "tier": "silver",
-    "latency": 281,
-    "last_checked": "2027-01-02T05:00:03+00:00",
+    "score": 46.65,
+    "tier": "bronze",
+    "latency": 2552,
+    "last_checked": "2027-01-02T12:01:37+00:00",
     "consecutive_successes": 1,
     "consecutive_failures": 0
   }

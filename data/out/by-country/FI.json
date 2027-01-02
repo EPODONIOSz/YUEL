@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "45.149.115.116",
+    "port": 443,
+    "type": "http",
+    "country": "FI",
+    "score": 86.53,
+    "tier": "gold",
+    "latency": 165,
+    "last_checked": "2027-01-02T12:01:37+00:00",
+    "consecutive_successes": 1,
+    "consecutive_failures": 0
+  }
+]
